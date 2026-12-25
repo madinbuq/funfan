@@ -72,6 +72,12 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .laci{position:fixed;z-index:21;top:0;bottom:0;right:0;width:min(82%,320px);padding:20px;background:var(--bg);overflow:auto}
 .saklar{display:flex;justify-content:space-between}
 .saklar[aria-pressed=true] b{color:#1e8e5a}.saklar[aria-pressed=false] b{opacity:.55}
+.toast{position:fixed;z-index:30;left:50%;bottom:110px;transform:translateX(-50%);width:max-content;max-width:90%;background:#000c;color:#fff;border-radius:20px;padding:8px 16px;font-size:.9rem}
+.orang{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0;padding:8px;background:var(--card);border:2px solid var(--line);border-radius:18px}
+.orang.pilih{border-color:var(--gold)}
+.orang button{margin:0}
+.orang .menu{grid-column:1/-1;border:0;border-left:8px solid var(--gold)}
+.orang .aksi{padding:6px;font-size:.95rem;border-width:2px}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -99,12 +105,23 @@ const totalBintang=p=>Object.values(p.best).reduce((a,n)=>a+bintang(n),0);
 const LENCANA=[['🌱','Langkah pertama',p=>p.main>=1],['🔥','Main 10 kali',p=>p.main>=10],['💯','Nilai sempurna',p=>Object.values(p.best).includes(100)],['🏆','Raih 500 poin',p=>p.poin>=500]];
 const bersih=()=>{document.querySelector('.dock')?.setAttribute('hidden','');app.textContent='';scrollTo(0,0)};
 
-function profil(){
-  bersih();el('h1','Siapa yang main?');
-  db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\n${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
-  el('h2','Buat profil baru');
+function profil(ubah){
+  bersih();if(me())menu('profil');
+  layar(ubah?3:me()?2:1,ubah?()=>profil():me()?home:null);
+  el('h1',ubah?'Ubah profil':'Siapa yang main?');
+  if(!ubah){
+    db.list.forEach(p=>{
+      const kotak=el('div','',p.id===db.aktif?'orang pilih':'orang');
+      const lencana=LENCANA.filter(x=>x[2](p)).map(x=>x[0]).join(' ');
+      const buat=(cls,text,fn)=>{const t=document.createElement('button');t.className=cls;t.textContent=text;t.onclick=fn;kotak.append(t)};
+      buat('menu',`${p.avatar}  ${p.nama}\n${p.poin} poin  ${lencana}`,()=>{db.aktif=p.id;simpan();home()});
+      buat('aksi','✏️ Ubah',()=>profil(p));
+      buat('aksi','🗑️ Hapus',()=>{if(confirm(`Hapus profil ${p.nama}?`)){db.list=db.list.filter(x=>x!==p);if(db.aktif===p.id)db.aktif=null;simpan();profil()}});
+    });
+  }
   const tema=Object.keys(RODA),acak=x=>x[Math.floor(Math.random()*x.length)];
   const pilihan=tema.map(t=>acak(RODA[t]));let aktif=1,mekar=false,av,x0=null,geser=false;
+  if(ubah){const i=tema.findIndex(t=>RODA[t].includes(ubah.avatar));if(i>=0){aktif=i;pilihan[i]=ubah.avatar}}
   el('p','Geser untuk ganti tema, ketuk untuk memilih','petunjuk');
   const panggung=el('div','','panggung'),label=el('small','','tema');
   const buat=(cls,text,fn)=>{const e=document.createElement('button');e.type='button';e.className=cls;e.textContent=text;e.onclick=fn;panggung.append(e);return e};
@@ -129,9 +146,10 @@ function profil(){
   panggung.onpointercancel=()=>x0=null;
   panggung.addEventListener('click',e=>{if(geser){e.stopPropagation();geser=false}},true);
   gambar();
-  const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;
-  btn('Simpan profil',()=>{
+  const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;if(ubah)nama.value=ubah.nama;
+  btn(ubah?'Simpan perubahan':'Simpan profil',()=>{
     if(!nama.value.trim())return nama.focus();
+    if(ubah){ubah.nama=nama.value.trim();ubah.avatar=av;simpan();return profil()}
     const p={id:Date.now(),nama:nama.value.trim(),avatar:av,poin:0,main:0,best:{}};
     db.list.push(p);db.aktif=p.id;simpan();home();
   },'utama');
@@ -141,18 +159,29 @@ const atur=read('atur')||{gelap:matchMedia('(prefers-color-scheme:dark)').matche
 const tema=()=>document.documentElement.dataset.tema=atur.gelap?'gelap':'terang';
 let audio;
 function bunyi(benar){
-  if(atur.getar&&navigator.vibrate)navigator.vibrate(benar?40:[80,60,80]);
+  if(atur.getar&&navigator.vibrate)navigator.vibrate(benar?60:[250,100,250]);
   if(!atur.suara)return;
   try{audio=audio||new AudioContext();audio.resume();const o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;
-    o.frequency.setValueAtTime(benar?660:220,t);if(benar)o.frequency.setValueAtTime(990,t+.1);
-    g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g).connect(audio.destination);o.start(t);o.stop(t+.3)}catch{}
+    o.type='square';o.frequency.setValueAtTime(benar?660:440,t);o.frequency.setValueAtTime(benar?990:311,t+.16);
+    g.gain.setValueAtTime(.2,t);g.gain.setValueAtTime(.2,t+.3);g.gain.exponentialRampToValueAtTime(.001,t+.45);o.connect(g).connect(audio.destination);o.start(t);o.stop(t+.45)}catch{}
 }
+let atas=null,dalam=1;
+const posisi=()=>history.state?.n||0;
+const isiRiwayat=()=>{for(let n=posisi();n<dalam;)history.pushState({n:++n},'')};
+const layar=(d,induk)=>{dalam=d;atas=induk;isiRiwayat()};
+addEventListener('click',isiRiwayat);
+addEventListener('popstate',()=>{
+  if(!laci.hidden)return tutup();
+  if(atas)return atas();
+  if(posisi()>0)return history.back();
+  const t=node('div','toast','Tekan kembali sekali lagi untuk keluar',document.body);setTimeout(()=>t.remove(),2000);
+});
 const dock=node('nav','dock','',document.body),tirai=node('div','tirai','',document.body),laci=node('aside','laci','',document.body);
 tirai.hidden=laci.hidden=true;
 const tutup=()=>{tirai.hidden=laci.hidden=true};tirai.onclick=tutup;
 addEventListener('keydown',e=>{if(e.key==='Escape')tutup()});
 function pengaturan(){
-  laci.textContent='';tirai.hidden=laci.hidden=false;node('h2','','Pengaturan',laci);
+  laci.textContent='';tirai.hidden=laci.hidden=false;history.pushState({n:posisi()+1},'');node('h2','','Pengaturan',laci);
   [['gelap','🌙 Mode malam'],['suara','🔊 Suara'],['getar','📳 Getar']].forEach(([k,t])=>{
     const b=node('button','saklar','',laci);node('span','',t,b);const s=node('b','','',b);
     const isi=()=>{s.textContent=atur[k]?'Aktif':'Mati';b.setAttribute('aria-pressed',atur[k])};
@@ -160,13 +189,13 @@ function pengaturan(){
   });
   node('button','','Tutup',laci).onclick=tutup;
 }
-[['profil','👤','Profil',()=>profilSaya()],['beranda','🏠','Beranda',()=>home()],['atur','⚙️','Pengaturan',pengaturan]].forEach(([id,i,t,fn])=>{
+[['profil','👤','Profil',()=>profil()],['beranda','🏠','Beranda',()=>home()],['atur','⚙️','Pengaturan',pengaturan]].forEach(([id,i,t,fn])=>{
   const b=node('button','','',dock);b.dataset.id=id;node('span','',i,b);node('small','',t,b);b.onclick=fn;
 });
 const menu=id=>{dock.hidden=false;[...dock.children].forEach(b=>b.className=b.dataset.id===id?'pilih':'')};
 function kepala(u){
   const k=node('header','kepala','');const s=node('div','','',k);node('strong','','Main Kuis',s);node('small','',"Assalamu'alaikum, "+u.nama,s);
-  node('span','pil','💎 '+u.poin,k);node('button','foto',u.avatar,k).onclick=profilSaya;
+  node('span','pil','💎 '+u.poin,k);node('button','foto',u.avatar,k).onclick=()=>profil();
 }
 async function data(){
   const idx=await load('data/index.json');
@@ -177,7 +206,7 @@ const WARNA=['#3d9b12','#e8702a','#2487d6','#c98d00','#d94367','#7d52e0'];
 async function home(){
   const u=me();if(!u)return profil();
   try{
-    const d=await data();bersih();menu('beranda');kepala(u);
+    const d=await data();bersih();menu('beranda');kepala(u);layar(1,null);
     const nilai=Object.values(u.best),kpi=node('div','kpi','');
     [[u.poin,'Poin'],[totalBintang(u),'Bintang'],[u.main,'Kali main'],[nilai.length?Math.round(nilai.reduce((a,b)=>a+b,0)/nilai.length):0,'Rata-rata']]
       .forEach(([v,t])=>{const c=node('div','','',kpi);node('b','',v,c);node('small','',t,c)});
@@ -191,26 +220,16 @@ async function home(){
 async function bukaLevel(n){
   const u=me(),d=await data(),files=d.level[n-1].pelajaran;
   const list=(await Promise.all(files.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
-  bersih();menu('beranda');kepala(u);node('button','keluar','‹ Semua level').onclick=home;
+  bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua level').onclick=home;
   node('h2','','Level '+n+': mau belajar apa?');const g=node('div','grid','');
   list.forEach((p,i)=>{const b=node('button','ubin','',g),skor=u.best[p.id]??0;b.style.background=p.warna||WARNA[i%6];
     node('span','',p.ikon||'📘',b);node('b','',p.judul,b);node('small','','★'.repeat(bintang(skor))+'☆'.repeat(3-bintang(skor)),b);
     b.onclick=()=>start(p,n)});
   if(!list.length)node('p','kartu','Pelajaran level ini segera hadir.');
 }
-function profilSaya(){
-  const u=me();if(!u)return profil();
-  bersih();menu('profil');el('h1',`${u.avatar}\n${u.nama}`);
-  el('h2','Lencana');const l=el('div','','lencana');
-  LENCANA.forEach(([i,t,ok])=>{node('div',ok(u)?'':'kunci',`${i}\n${t}`,l)});
-  el('h2','Peringkat di HP ini');
-  [...db.list].sort((a,b)=>b.poin-a.poin).forEach((p,i)=>el('p',`${i+1}. ${p.avatar} ${p.nama}: ${p.poin} poin`,'kartu'));
-  btn('Ganti atau tambah profil',profil,'utama');
-  btn('Hapus profil ini',()=>{if(confirm(`Hapus profil ${u.nama}?`)){db.list=db.list.filter(p=>p!==u);db.aktif=null;simpan();profil()}});
-}
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
 function start(p,lv){
-  const balik=()=>bukaLevel(lv);
+  const balik=()=>bukaLevel(lv);layar(3,balik);
   const soal=shuffle(p.soal.filter(valid)).slice(0,10),salah=[];let i=0,skor=0;
   function show(){
     bersih();
