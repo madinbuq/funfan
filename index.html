@@ -40,6 +40,14 @@ input{text-align:center}
 .roda button:active:enabled{transform:translate(-50%,-50%) scale(.92);border-bottom-width:2px}
 .roda .pilih{background:var(--a);border-color:var(--gold);box-shadow:0 0 0 3px var(--gold)}
 .tengah{position:absolute;inset:28%;display:grid;place-items:center;background:var(--card);border-radius:50%;font-size:4rem}
+[hidden]{display:none!important}
+button.pratinjau{width:104px;height:104px;margin:8px auto 16px;padding:0;border:2px dashed var(--gold);border-radius:50%;font-size:3.4rem;line-height:1}
+.tab{display:flex;gap:8px}
+.tab button{margin:0;padding:6px;font-size:.95rem}
+.tab .pilih{background:var(--a);border-color:var(--gold);color:#fff}
+.geser{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.geser::-webkit-scrollbar{display:none}
+.halaman{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:4px 6px}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -54,7 +62,11 @@ async function load(url){
   try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();save(url,d);return d}
   catch(e){const d=read(url);if(d)return d;throw new Error('Gagal memuat '+url)}
 }
-const AVATAR=['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬','🐰','🐯','🚀','🌟'];
+const RODA={
+  Hewan:['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬','🐰','🐯','🐨','🐧'],
+  Wajah:['🙂','😀','😄','😁','😆','😊','😎','🤓','🥳','😇','🤩','😉'],
+  Bunga:['🌸','🌺','🌻','🌹','🌷','🌼','💐','🪷','🏵️','💮','🍀','🌿']
+};
 const db=read('profil')||{aktif:null,list:[]};
 const me=()=>db.list.find(p=>p.id===db.aktif);
 const simpan=()=>save('profil',db);
@@ -68,16 +80,28 @@ function profil(){
   bersih();el('h1','Siapa yang main?');
   db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\nLevel ${level(p)}, ${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
   el('h2','Buat profil baru');
-  let av=AVATAR[Math.floor(Math.random()*AVATAR.length)];
-  el('p','Ketuk avatar pilihanmu','petunjuk');
-  const roda=el('div','','roda'),tengah=document.createElement('div');tengah.className='tengah';roda.append(tengah);
-  const tombol=AVATAR.map((a,i)=>{
-    const t=document.createElement('button'),r=i/AVATAR.length*2*Math.PI;t.type='button';t.textContent=a;
-    t.style.left=50+39*Math.sin(r)+'%';t.style.top=50-39*Math.cos(r)+'%';
-    t.onclick=()=>set(a);roda.append(t);return t;
+  const semua=Object.values(RODA).flat();let av=semua[Math.floor(Math.random()*semua.length)];
+  const buat=(tag,cls,text,induk)=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;induk.append(e);return e};
+  el('p','Ketuk avatar untuk ganti','petunjuk');
+  const utama=btn(av,()=>buka(panel.hidden),'pratinjau');
+  utama.setAttribute('aria-label','Ganti avatar');
+  const panel=el('div','','');panel.hidden=true;
+  const tab=buat('div','tab','',panel),geser=buat('div','geser','',panel),semuaTombol=[],tengah=[];
+  const buka=y=>{panel.hidden=!y;utama.setAttribute('aria-expanded',y);if(y)tandai()};
+  const tandai=()=>{const i=Math.round(geser.scrollLeft/(geser.clientWidth||1));[...tab.children].forEach((t,n)=>t.className=n===i?'pilih':'')};
+  geser.onscroll=tandai;
+  const set=a=>{av=a;utama.textContent=a;tengah.forEach(t=>t.textContent=a);semuaTombol.forEach(t=>t.className=t.textContent===a?'pilih':'')};
+  Object.entries(RODA).forEach(([judul,isi],n)=>{
+    const t=buat('button','',judul,tab);t.onclick=()=>geser.scrollTo({left:n*geser.clientWidth,behavior:'smooth'});
+    const roda=buat('div','roda','',buat('div','halaman','',geser));
+    tengah.push(buat('div','tengah','',roda));
+    isi.forEach((x,i)=>{
+      const k=buat('button','',x,roda),r=i/isi.length*2*Math.PI;
+      k.style.left=50+39*Math.sin(r)+'%';k.style.top=50-39*Math.cos(r)+'%';
+      k.onclick=()=>{set(x);buka(false)};semuaTombol.push(k);
+    });
   });
-  const set=a=>{av=a;tengah.textContent=a;tombol.forEach(t=>{const y=t.textContent===a;t.className=y?'pilih':'';t.setAttribute('aria-pressed',y)})};
-  set(av);
+  buka(false);set(av);
   const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;
   btn('Simpan profil',()=>{
     if(!nama.value.trim())return nama.focus();
