@@ -16,7 +16,7 @@ p{text-align:center}
 .q{margin:16px 0;padding:26px 18px;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;font:700 1.45rem/1.9 Nunito,Amiri,serif}
 button{display:block;width:100%;margin:12px 0;padding:14px 16px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-bottom-width:5px;border-radius:14px;font:700 1.1rem/1.7 Nunito,Amiri,sans-serif;cursor:pointer;white-space:pre-line}
 button:hover:enabled{border-color:var(--a)}
-button:active:enabled{transform:translateY(2px);border-bottom-width:3px}
+button:active:enabled{translate:0 2px;border-bottom-width:3px}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 button:disabled{cursor:default;opacity:.6}
 .menu{text-align:left;border-left:8px solid var(--gold)}
@@ -35,19 +35,24 @@ input{width:100%;padding:14px;border:2px solid var(--line);border-radius:12px;ba
 .lencana .kunci{filter:grayscale(1);opacity:.45;border-color:var(--line)}
 .petunjuk{width:max-content;margin:8px auto;padding:2px 14px;border-radius:20px;background:var(--a);color:#fff;font-size:.85rem;font-weight:700}
 input{text-align:center}
-.roda{position:relative;width:min(100%,300px);aspect-ratio:1;margin:12px auto 18px;border:2px dashed var(--gold);border-radius:50%}
-.roda button{position:absolute;width:17%;height:17%;margin:0;padding:0;border-width:2px;border-radius:50%;font-size:1.6rem;line-height:1;transform:translate(-50%,-50%)}
-.roda button:active:enabled{transform:translate(-50%,-50%) scale(.92);border-bottom-width:2px}
-.roda .pilih{background:var(--a);border-color:var(--gold);box-shadow:0 0 0 3px var(--gold)}
-.tengah{position:absolute;inset:28%;display:grid;place-items:center;background:var(--card);border-radius:50%;font-size:4rem}
 [hidden]{display:none!important}
-button.pratinjau{width:104px;height:104px;margin:8px auto 16px;padding:0;border:2px dashed var(--gold);border-radius:50%;font-size:3.4rem;line-height:1}
-.tab{display:flex;gap:8px}
-.tab button{margin:0;padding:6px;font-size:.95rem}
-.tab .pilih{background:var(--a);border-color:var(--gold);color:#fff}
-.geser{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.geser::-webkit-scrollbar{display:none}
-.halaman{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:4px 6px}
+.tema{text-align:center;margin-bottom:12px}
+.panggung{position:relative;height:150px;touch-action:pan-y;user-select:none;transition:height .35s}
+.panggung.mekar{height:324px}
+.panggung button{position:absolute;left:50%;top:50%;margin:0;padding:0;line-height:1;border-radius:50%}
+.panggung .bingkai{width:112px;height:112px;font-size:3.6rem;border:3px dashed var(--gold);transition:transform .35s,opacity .35s}
+.bingkai[data-pos=tengah]{z-index:3;transform:translate(-50%,-50%)}
+.bingkai[data-pos=kiri]{z-index:2;opacity:.6;transform:translate(-138%,-50%) scale(.66)}
+.bingkai[data-pos=kanan]{z-index:2;opacity:.6;transform:translate(38%,-50%) scale(.66)}
+.panggung .kelopak{z-index:1;width:52px;height:52px;font-size:1.7rem;border:2px solid var(--gold);border-radius:50% 50% 6px 50%;opacity:0;visibility:hidden;transform:translate(-50%,-50%) rotate(var(--s)) scale(.2);transition:transform .45s cubic-bezier(.2,1.4,.4,1),opacity .3s,visibility .45s}
+.kelopak span{display:block;transform:rotate(calc(-1 * var(--s)))}
+.panggung.mekar .kelopak{opacity:1;visibility:visible;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--s))}
+.panggung .kelopak.pilih{background:var(--a)}
+.panggung.mekar .bingkai:not([data-pos=tengah]),.panggung.mekar .panah{opacity:0;visibility:hidden}
+.panggung .panah{z-index:4;width:36px;height:36px;font-size:1.8rem;border-width:2px}
+.panggung .kiri.panah{left:0;transform:translateY(-50%)}
+.panggung .kanan.panah{left:auto;right:0;transform:translateY(-50%)}
+@media(prefers-reduced-motion:reduce){.panggung,.panggung button{transition:none!important}}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -80,28 +85,32 @@ function profil(){
   bersih();el('h1','Siapa yang main?');
   db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\nLevel ${level(p)}, ${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
   
-  const semua=Object.values(RODA).flat();let av=semua[Math.floor(Math.random()*semua.length)];
-  const buat=(tag,cls,text,induk)=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;induk.append(e);return e};
-  el('p','Ketuk avatar untuk ganti','petunjuk');
-  const utama=btn(av,()=>buka(panel.hidden),'pratinjau');
-  utama.setAttribute('aria-label','Ganti avatar');
-  const panel=el('div','','');panel.hidden=true;
-  const tab=buat('div','tab','',panel),geser=buat('div','geser','',panel),semuaTombol=[],tengah=[];
-  const buka=y=>{panel.hidden=!y;utama.setAttribute('aria-expanded',y);if(y)tandai()};
-  const tandai=()=>{const i=Math.round(geser.scrollLeft/(geser.clientWidth||1));[...tab.children].forEach((t,n)=>t.className=n===i?'pilih':'')};
-  geser.onscroll=tandai;
-  const set=a=>{av=a;utama.textContent=a;tengah.forEach(t=>t.textContent=a);semuaTombol.forEach(t=>t.className=t.textContent===a?'pilih':'')};
-  Object.entries(RODA).forEach(([judul,isi],n)=>{
-    const t=buat('button','',judul,tab);t.onclick=()=>geser.scrollTo({left:n*geser.clientWidth,behavior:'smooth'});
-    const roda=buat('div','roda','',buat('div','halaman','',geser));
-    tengah.push(buat('div','tengah','',roda));
-    isi.forEach((x,i)=>{
-      const k=buat('button','',x,roda),r=i/isi.length*2*Math.PI;
-      k.style.left=50+39*Math.sin(r)+'%';k.style.top=50-39*Math.cos(r)+'%';
-      k.onclick=()=>{set(x);buka(false)};semuaTombol.push(k);
-    });
+  const tema=Object.keys(RODA),acak=x=>x[Math.floor(Math.random()*x.length)];
+  const pilihan=tema.map(t=>acak(RODA[t]));let aktif=1,mekar=false,av,x0=null,geser=false;
+  el('p','Geser untuk ganti tema, ketuk untuk memilih','petunjuk');
+  const panggung=el('div','','panggung'),label=el('small','','tema');
+  const buat=(cls,text,fn)=>{const e=document.createElement('button');e.type='button';e.className=cls;e.textContent=text;e.onclick=fn;panggung.append(e);return e};
+  const bingkai=tema.map((t,i)=>buat('bingkai','',()=>{if(i===aktif){mekar=!mekar;gambar()}else pindah(i)}));
+  const kelopak=Array.from({length:12},(_,i)=>{
+    const k=buat('kelopak','',()=>{pilihan[aktif]=k.textContent;mekar=false;gambar()});
+    const luar=i%2,sudut=i*30,r=luar?128:84,rad=sudut*Math.PI/180;
+    k.style.cssText=`--x:${r*Math.sin(rad)}px;--y:${-r*Math.cos(rad)}px;--s:${sudut+45}deg;transition-delay:${i*25}ms`;
+    k.append(document.createElement('span'));return k;
   });
-  buka(false);set(av);
+  const pindah=i=>{aktif=(i+3)%3;mekar=false;gambar()};
+  buat('panah kiri','‹',()=>pindah(aktif-1)).setAttribute('aria-label','Tema sebelumnya');
+  buat('panah kanan','›',()=>pindah(aktif+1)).setAttribute('aria-label','Tema berikutnya');
+  function gambar(){
+    av=pilihan[aktif];panggung.classList.toggle('mekar',mekar);
+    bingkai.forEach((f,i)=>{f.textContent=pilihan[i];f.dataset.pos=['tengah','kanan','kiri'][(i-aktif+3)%3];f.setAttribute('aria-label',tema[i]+' '+pilihan[i])});
+    kelopak.forEach((k,i)=>{const e=RODA[tema[aktif]][i];k.firstChild.textContent=e;k.classList.toggle('pilih',e===av);k.setAttribute('aria-expanded',mekar)});
+    label.textContent='Tema '+tema[aktif];
+  }
+  panggung.onpointerdown=e=>{x0=e.clientX;geser=false};
+  panggung.onpointerup=e=>{const d=e.clientX-x0;if(x0!==null&&Math.abs(d)>40){geser=true;pindah(aktif+(d<0?1:-1))}x0=null};
+  panggung.onpointercancel=()=>x0=null;
+  panggung.addEventListener('click',e=>{if(geser){e.stopPropagation();geser=false}},true);
+  gambar();
   const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;
   btn('Simpan profil',()=>{
     if(!nama.value.trim())return nama.focus();
