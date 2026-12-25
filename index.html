@@ -34,8 +34,12 @@ input{width:100%;padding:14px;border:2px solid var(--line);border-radius:12px;ba
 .lencana div{text-align:center;background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:12px;font-weight:700}
 .lencana .kunci{filter:grayscale(1);opacity:.45;border-color:var(--line)}
 .petunjuk{width:max-content;margin:8px auto;padding:2px 14px;border-radius:20px;background:var(--a);color:#fff;font-size:.85rem;font-weight:700}
-input.avatar{display:block;width:104px;height:104px;margin:0 auto 16px;padding:0;border:2px dashed var(--gold);border-radius:50%;text-align:center;font-size:3.2rem;caret-color:transparent;cursor:pointer}
-input:not(.avatar){text-align:center}
+input{text-align:center}
+.roda{position:relative;width:min(100%,300px);aspect-ratio:1;margin:12px auto 18px;border:2px dashed var(--gold);border-radius:50%}
+.roda button{position:absolute;width:17%;height:17%;margin:0;padding:0;border-width:2px;border-radius:50%;font-size:1.6rem;line-height:1;transform:translate(-50%,-50%)}
+.roda button:active:enabled{transform:translate(-50%,-50%) scale(.92);border-bottom-width:2px}
+.roda .pilih{background:var(--a);border-color:var(--gold);box-shadow:0 0 0 3px var(--gold)}
+.tengah{position:absolute;inset:28%;display:grid;place-items:center;background:var(--card);border-radius:50%;font-size:4rem}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -50,7 +54,7 @@ async function load(url){
   try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();save(url,d);return d}
   catch(e){const d=read(url);if(d)return d;throw new Error('Gagal memuat '+url)}
 }
-const AVATAR=['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬'];
+const AVATAR=['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬','🐰','🐯','🚀','🌟'];
 const db=read('profil')||{aktif:null,list:[]};
 const me=()=>db.list.find(p=>p.id===db.aktif);
 const simpan=()=>save('profil',db);
@@ -65,15 +69,15 @@ function profil(){
   db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\nLevel ${level(p)}, ${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
   el('h2','Buat profil baru');
   let av=AVATAR[Math.floor(Math.random()*AVATAR.length)];
-  el('p','Ketuk emoji untuk ganti','petunjuk');
-  const pilih=el('input','','avatar');pilih.value=av;pilih.setAttribute('aria-label','Avatar, isi dengan emoji');
-  pilih.onfocus=()=>pilih.select();
-  pilih.oninput=()=>{
-    const huruf=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(pilih.value)].map(x=>x.segment):Array.from(pilih.value);
-    const baru=huruf.filter(x=>/\p{Extended_Pictographic}|\p{Regional_Indicator}|\u20e3/u.test(x)).pop();
-    if(baru){av=baru;pilih.blur()}
-    pilih.value=av;
-  };
+  el('p','Ketuk avatar pilihanmu','petunjuk');
+  const roda=el('div','','roda'),tengah=document.createElement('div');tengah.className='tengah';roda.append(tengah);
+  const tombol=AVATAR.map((a,i)=>{
+    const t=document.createElement('button'),r=i/AVATAR.length*2*Math.PI;t.type='button';t.textContent=a;
+    t.style.left=50+39*Math.sin(r)+'%';t.style.top=50-39*Math.cos(r)+'%';
+    t.onclick=()=>set(a);roda.append(t);return t;
+  });
+  const set=a=>{av=a;tengah.textContent=a;tombol.forEach(t=>{const y=t.textContent===a;t.className=y?'pilih':'';t.setAttribute('aria-pressed',y)})};
+  set(av);
   const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;
   btn('Simpan profil',()=>{
     if(!nama.value.trim())return nama.focus();
