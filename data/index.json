@@ -11,9 +11,11 @@
    ]
   },
   {
-   "nomor": 2,
-   "pelajaran": []
-  },
+    "nomor": 2,
+    "pelajaran": [
+    "2_imla.json"
+    ]
+    },
   {
    "nomor": 3,
    "pelajaran": []

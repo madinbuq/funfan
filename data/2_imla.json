@@ -1,0 +1,309 @@
+{
+  "id": "imla",
+  "judul": "Imla Pegon",
+  "ikon": "✍️",
+  "warna": "#2487d6",
+  "soal": [
+    {
+      "tipe": "benar_salah",
+      "tanya": "Menurut rumus Pegon, huruf 'c' ditulis menjadi چ.",
+      "jawaban": true,
+      "penjelasan": "Pada mode Pegon, 'c' maupun 'ch' dipetakan ke چ."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'ng' dalam Pegon ditulis ڠ.",
+      "jawaban": true,
+      "penjelasan": "ڠ adalah huruf Pegon untuk bunyi sengau 'ng'."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'p' dalam Pegon ditulis sama seperti 'f' (ف).",
+      "jawaban": false,
+      "penjelasan": "Pada mode Pegon, 'p' ditulis ڤ (bertitik tiga), sedangkan 'f' ditulis ف."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Vokal 'i' di awal kata Pegon ditulis إي.",
+      "jawaban": true,
+      "penjelasan": "Di awal kata: a → أ, i → إي, u/o → أو."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Kata 'susi' dalam Pegon ditulis سوسي.",
+      "jawaban": true,
+      "penjelasan": "s (س) + u (و) + s (س) + i (ي) = سوسي."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Penulisan angka '[123]' di mode Arab menghasilkan ٣٢١.",
+      "jawaban": false,
+      "penjelasan": "Urutan string '[123]' pada mode Arab adalah ١٢٣ (dibaca seratus dua puluh tiga)."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'x' dalam mode Pegon ditulis كس.",
+      "jawaban": true,
+      "penjelasan": "Pada aturan Pegon, 'x' diuraikan menjadi gabungan ك + س (كس)."
+    },
+    {
+      "tipe": "benar_salah",
+      "tanya": "Penulisan 'alloh' pada rumus Pegon berubah menjadi اللّٰه.",
+      "jawaban": true,
+      "penjelasan": "Kata khusus 'allah', 'alloh', dan 'allâh' otomatis menjadi اللّٰه."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Huruf 'g' pada tulisan Pegon ditulis…",
+      "pilihan": [
+        "كٜ",
+        "چ",
+        "ڠ"
+      ],
+      "jawaban": "كٜ",
+      "penjelasan": "Sesuai rumus, 'g' ditulis كٜ, 'c' ditulis چ, dan 'ng' ditulis ڠ."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Huruf 'ny' pada tulisan Pegon ditulis…",
+      "pilihan": [
+        "يٜ",
+        "ڠ",
+        "ۏ"
+      ],
+      "jawaban": "يٜ",
+      "penjelasan": "Rumus Pegon memetakan 'ny' menjadi يٜ."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Huruf 'v' pada tulisan Pegon ditulis…",
+      "pilihan": [
+        "ۏ",
+        "ڤ",
+        "ف"
+      ],
+      "jawaban": "ۏ",
+      "penjelasan": "Pada mode Pegon: v → ۏ, p → ڤ, f → ف."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Huruf 'dh' (da tebal Jawa) dalam mode Pegon ditulis…",
+      "pilihan": [
+        "ڊ",
+        "ذ",
+        "ض"
+      ],
+      "jawaban": "ڊ",
+      "penjelasan": "Pada mode Pegon, 'dh' menjadi ڊ (sedangkan 'dz' → ذ)."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan nama 'Budi' dalam Pegon?",
+      "pilihan": [
+        "بودي",
+        "بادي",
+        "بيدي"
+      ],
+      "jawaban": "بودي",
+      "penjelasan": "b (ب) + u (و) + d (د) + i (ي) = بودي."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan nama 'Ani' dalam Pegon?",
+      "pilihan": [
+        "أني",
+        "إيني",
+        "أوني"
+      ],
+      "jawaban": "أني",
+      "penjelasan": "Vokal 'a' di awal kata menjadi أ, lalu n (ن) dan i (ي)."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan 'Ina' dalam Pegon?",
+      "pilihan": [
+        "إينا",
+        "أينا",
+        "ينا"
+      ],
+      "jawaban": "إينا",
+      "penjelasan": "Vokal 'i' di awal kata menjadi إي, diikuti ن dan ا."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kata Pegon 'كوڤي' dibaca…",
+      "pilihan": [
+        "kopi",
+        "kobi",
+        "kofi"
+      ],
+      "jawaban": "kopi",
+      "penjelasan": "ك (k) + و (o) + ڤ (p) + ي (i) = kopi."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kata Pegon 'ڠاجي' dibaca…",
+      "pilihan": [
+        "ngaji",
+        "nyaji",
+        "gaji"
+      ],
+      "jawaban": "ngaji",
+      "penjelasan": "ڠ adalah 'ng', bukan 'ny' (يٜ) atau 'g' (كٜ)."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Huruf 'saw' dalam rumus Pegon otomatis menjadi simbol…",
+      "pilihan": [
+        "ﷺ",
+        "اللّٰه",
+        "اللّٰهُمَّ"
+      ],
+      "jawaban": "ﷺ",
+      "penjelasan": "Baik 'saw' maupun 'sh.m' diubah menjadi ﷺ."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Tanda e pepet ('e') pada mode Pegon ditulis dengan…",
+      "pilihan": [
+        "ٓ",
+        "َيْ",
+        "ا"
+      ],
+      "jawaban": "ٓ",
+      "penjelasan": "Huruf 'e' (pepet) menjadi ٓ, sedangkan 'ê' menjadi َيْ."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan kata 'ngaji' dalam Pegon?",
+      "pilihan": [
+        "ڠاجي",
+        "يٜاجي",
+        "كٜاجي",
+        "ناجي"
+      ],
+      "jawaban": "ڠاجي",
+      "penjelasan": "ng → ڠ, a → ا, j → ج, i → ي."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan kata 'nyanyi' dalam Pegon?",
+      "pilihan": [
+        "يٜايٜي",
+        "ڠاڠي",
+        "نيايي",
+        "يٜاني"
+      ],
+      "jawaban": "يٜايٜي",
+      "penjelasan": "ny (يٜ) + a (ا) + ny (يٜ) + i (ي) = يٜايٜي."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan kata 'gudang' dalam Pegon?",
+      "pilihan": [
+        "كٜوداڠ",
+        "كوداڠ",
+        "كٜودان",
+        "جوداڠ"
+      ],
+      "jawaban": "كٜوداڠ",
+      "penjelasan": "g (كٜ) + u (و) + d (د) + a (ا) + ng (ڠ) = كٜوداڠ."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Bagaimana penulisan kata 'cangkul' dalam Pegon?",
+      "pilihan": [
+        "چاڠكول",
+        "جاڠكول",
+        "چانكول",
+        "چاڠكٜول"
+      ],
+      "jawaban": "چاڠكول",
+      "penjelasan": "c (چ) + a (ا) + ng (ڠ) + k (ك) + u (و) + l (ل)."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kata Pegon 'ڤادي' dibaca…",
+      "pilihan": [
+        "padi",
+        "fadi",
+        "vadi",
+        "badi"
+      ],
+      "jawaban": "padi",
+      "penjelasan": "ڤ (p) + ا (a) + د (d) + ي (i) = padi."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kata Pegon 'سٓڤٓدا' dibaca…",
+      "pilihan": [
+        "sepeda",
+        "sapeda",
+        "sopeda",
+        "cefeda"
+      ],
+      "jawaban": "sepeda",
+      "penjelasan": "س (s) + ٓ (e) + ڤ (p) + ٓ (e) + د (d) + ا (a) = sepeda."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kata Pegon 'كوچيڠ' dibaca…",
+      "pilihan": [
+        "kucing",
+        "kuning",
+        "kuging",
+        "gucing"
+      ],
+      "jawaban": "kucing",
+      "penjelasan": "ك (k) + و (u) + چ (c) + ي (i) + ڠ (ng) = kucing."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Angka '123' yang ditulis di mode Arab '[123]' menjadi…",
+      "pilihan": [
+        "١٢٣",
+        "٣٢١",
+        "١٣٢",
+        "٢١٣"
+      ],
+      "jawaban": "١٢٣",
+      "penjelasan": "1→١, 2→٢, 3→٣ sehingga urutan angkanya ١٢٣."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Nomor HP '[08123456]' dalam angka Arab-Hindi ditulis…",
+      "pilihan": [
+        "٠٨١٢٣٤٥٦",
+        "٦٥٤٣٢١٨٠",
+        "٠٨١٢٤٣٥٦",
+        "٠٧١٢٣٤٥٦"
+      ],
+      "jawaban": "٠٨١٢٣٤٥٦",
+      "penjelasan": "Setiap digit dikonversi berurutan: 0→٠, 8→٨, 1→١, 2→٢, 3→٣, 4→٤, 5→٥, 6→٦."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kombinasi password 'abc[123]' menurut mesin translator menjadi…",
+      "pilihan": [
+        "أبچ١٢٣",
+        "ابج١٢٣",
+        "أبچ٣٢١",
+        "أبش١٢٣"
+      ],
+      "jawaban": "أبچ١٢٣",
+      "penjelasan": "Mode Pegon: a (أ) + b (ب) + c (چ), lalu mode Arab [123] → ١٢٣."
+    },
+    {
+      "tipe": "pilihan",
+      "tanya": "Kombinasi password 'qw-[324]ab' menurut mesin translator menjadi…",
+      "pilihan": [
+        "قو-٣٢٤أب",
+        "كو-٣٢٤اب",
+        "قو-٤٢٣أب",
+        "قو-٣٢٤ب"
+      ],
+      "jawaban": "قو-٣٢٤أب",
+      "penjelasan": "q→ق, w→و, '-', mode Arab [324]→٣٢٤, lalu setelah ']' huruf 'a' dihitung awal kata (أ) + b (ب)."
+    }
+  ]
+}
