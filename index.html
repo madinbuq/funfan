@@ -127,6 +127,12 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .dialog{width:100%;max-width:340px;max-height:100%;overflow:auto;padding:18px;background:var(--bg);border-radius:20px;text-align:center}
 .dialog h2{margin:0}
 .dialog button.bahaya{background:#b83a2d;border-color:#85271e;color:#fff}
+.atas button.tombol-jeda{padding:5px 10px;border-color:var(--gold)}
+.baris-riwayat{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:28px 0 8px}
+.baris-riwayat h2{margin:0}
+.baris-riwayat button.btn-wa{width:auto;margin:0;padding:6px 12px;font-size:.9rem;background:#1e8e5a;border-color:#146640;color:#fff}
+.peta .jeda-aktif{border-color:var(--gold);border-style:dashed}
+
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -402,6 +408,35 @@ function bagiTahap(p){
   return hasil;
 }
 const lulus=(u,p)=>u.tahap?.[p.id]||0;
+const kunciJeda=(u,p,t)=>`${u.id}__${p.id}#${t}`;
+const bacaJedaSemua=()=>read('jeda_sesi')||{};
+const simpanJeda=(u,p,t,data)=>{const s=bacaJedaSemua();s[kunciJeda(u,p,t)]=data;save('jeda_sesi',s)};
+const ambilJeda=(u,p,t)=>bacaJedaSemua()[kunciJeda(u,p,t)]||null;
+const hapusJeda=(u,p,t)=>{const s=bacaJedaSemua();delete s[kunciJeda(u,p,t)];save('jeda_sesi',s)};
+const hapusJedaPelajaran=(u,p)=>{
+  const s=bacaJedaSemua(),pref=`${u.id}__${p.id}#`;
+  Object.keys(s).forEach(k=>{if(k.startsWith(pref))delete s[k]});
+  save('jeda_sesi',s);
+};
+function kirimRiwayatWA(u,p,total,sudah,riwayat){
+  if(!riwayat.length)return toast('Belum ada riwayat untuk dikirim.');
+  const baris=[
+    `*Laporan Progres Fun Fann*`,
+    `Nama: ${u.nama}`,
+    `Pelajaran: ${p.judul}`,
+    `Progres: ${sudah}/${total} level lulus`,
+    `Nilai terbaik: ${u.best[p.id]??0} | Total poin: ${u.poin}`,
+    ``,
+    `*Riwayat Terakhir:*`
+  ];
+  riwayat.slice(0,15).forEach(r=>{
+    const wkt=new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'short',timeStyle:'short'});
+    baris.push(`- Lv ${r.tahap} (ke-${r.ke}): ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'Lulus':'Game over'} • ${wkt}`);
+  });
+  if(riwayat.length>15)baris.push(`...dan ${riwayat.length-15} riwayat sebelumnya.`);
+  const url=`https://wa.me/?text=${encodeURIComponent(baris.join('\n'))}`;
+  window.open(url,'_blank','noopener');
+}
 function popupReset(u,p,lv){
   history.pushState({n:posisi()+1},'');
   const tirai=node('div','modal','',document.body),kotak=node('div','dialog','',tirai);kotak.setAttribute('role','dialog');
@@ -411,7 +446,7 @@ function popupReset(u,p,lv){
     tombol.forEach(([label,cls,fn])=>node('button',cls,label,kotak).onclick=fn);
   };
   const hapus=semua=>{
-    delete u.tahap?.[p.id];delete u.nilaiTahap?.[p.id];
+    delete u.tahap?.[p.id];delete u.nilaiTahap?.[p.id];hapusJedaPelajaran(u,p);
     if(semua){
       delete u.best[p.id];u.riwayat=(u.riwayat||[]).filter(r=>r.id!==p.id);
       Object.keys(u.coba||{}).forEach(k=>{if(k.startsWith(p.id+'#'))delete u.coba[k]});
@@ -431,7 +466,6 @@ function layarTahap(p,lv){
   const u=me();if(!u)return profil();
   const tahap=bagiTahap(p),total=tahap.length,sudah=Math.min(lulus(u,p),total),kini=Math.min(sudah+1,total);
   bersih();menu('beranda');layar(3,()=>bukaLevel(lv));
-  
   if(!total){node('p','kartu','Belum ada soal valid di pelajaran ini.');return}
   const riwayat=(u.riwayat||[]).filter(r=>r.id===p.id);
   const k=node('div','kartu rapor','');
@@ -439,11 +473,20 @@ function layarTahap(p,lv){
   node('b','',`${u.avatar} ${u.nama}`,k);node('span','',p.judul,k);
   node('strong','',sudah===total?`Tamat ${total} level 🎉`:`Level ${kini} dari ${total}`,k);
   node('span','',`Lulus ${sudah} level • Nilai terbaik ${u.best[p.id]??0} • Total ${u.poin} poin`,k);
-  node('button','utama',`▶ Main Level ${kini}`).onclick=()=>start(p,lv,kini);
+  const sesiKini=ambilJeda(u,p,kini);
+  const labelMain=sesiKini?`▶ Lanjut Level ${kini} (${sesiKini.i+1}/${sesiKini.soal.length})`:`▶ Main Level ${kini}`;
+  node('button','utama',labelMain).onclick=()=>start(p,lv,kini);
   node('h2','','Peta level');const g=node('div','peta','');
-  tahap.forEach((_,i)=>{const n=i+1,b=node('button',n<=sudah?'lewat':'',n<=sudah?`${n}\n${u.nilaiTahap?.[p.id]?.[n]??''}`:n===kini?String(n):'🔒',g);
-    b.disabled=n>kini;b.setAttribute('aria-label','Level '+n);b.onclick=()=>start(p,lv,n)});
-  node('h2','','Riwayat');
+  tahap.forEach((_,i)=>{
+    const n=i+1,adaJeda=!!ambilJeda(u,p,n);
+    const cls=n<=sudah?'lewat':adaJeda?'jeda-aktif':'';
+    const teks=n<=sudah?`${n}\n${adaJeda?'⏸':(u.nilaiTahap?.[p.id]?.[n]??'')}`:n===kini?(adaJeda?`${n}\n⏸`:String(n)):'🔒';
+    const b=node('button',cls,teks,g);
+    b.disabled=n>kini;b.setAttribute('aria-label','Level '+n+(adaJeda?' (dijeda)':''));b.onclick=()=>start(p,lv,n);
+  });
+  const barisR=node('div','baris-riwayat','');
+  node('h2','','Riwayat',barisR);
+  node('button','btn-wa','📲 Kirim riwayat',barisR).onclick=()=>kirimRiwayatWA(u,p,total,sudah,riwayat);
   if(!riwayat.length)node('p','kartu','Belum ada riwayat.');
   riwayat.slice(0,20).forEach(r=>node('p','kartu catat',`Level ${r.tahap}, percobaan ke-${r.ke}: nilai ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'✅ Lulus':'💀 Game over'}\n${new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})}`));
 }
@@ -482,10 +525,40 @@ function start(p,lv,t){
     btn('Kembali ke pelajaran',balik,'utama');
     return;
   }
-  const soal=shuffle(semua),salah=[];let i=0,skor=0,nyawa=3,hint=3;
+  const sesi=ambilJeda(u,p,t);
+  let soal,salah,i,skor,nyawa,hint,detikSimpan=10,batasSimpan=10;
+  if(sesi&&Array.isArray(sesi.soal)&&sesi.soal.length===semua.length&&sesi.i<sesi.soal.length&&sesi.nyawa>0){
+    soal=sesi.soal;salah=sesi.salah||[];i=sesi.i;skor=sesi.skor;nyawa=sesi.nyawa;hint=sesi.hint;
+    detikSimpan=sesi.detik||10;batasSimpan=sesi.batas||10;
+    toast(`Melanjutkan dari soal ${i+1}`);
+  }else{
+    soal=shuffle(semua);salah=[];i=0;skor=0;nyawa=3;hint=3;
+  }
+  let sudahSelesai=false,sisaDetik=detikSimpan,sisaBatas=batasSimpan,sedangJeda=false,mulaiJam=()=>{};
+  const keluarBersih=()=>{hapusJeda(u,p,t);balik()};
+  function bukaJeda(){
+    if(sedangJeda||i===soal.length||nyawa===0)return;
+    sedangJeda=true;
+    clearInterval(jam);
+    if(!sudahSelesai){
+      simpanJeda(u,p,t,{soal,salah,i,skor,nyawa,hint,detik:Math.max(1,sisaDetik),batas:sisaBatas,waktu:Date.now()});
+    }
+    history.pushState({n:posisi()+1},'');
+    const tirai=node('div','modal','',document.body),kotak=node('div','dialog','',tirai);
+    kotak.setAttribute('role','dialog');
+    const tutupJeda=aksi=>{sedangJeda=false;tirai.aksi=aksi;history.back()};
+    tirai.onclick=e=>{if(e.target===tirai)tutupJeda(()=>mulaiJam())};
+    tirai.aksi=()=>{sedangJeda=false;mulaiJam()};
+    node('h2','','⏸ Dijeda',kotak);
+    node('p','',`Progres tersimpan di soal ${i+1} dari ${soal.length}.`,kotak);
+    node('button','utama','▶ Lanjutkan',kotak).onclick=()=>tutupJeda(()=>mulaiJam());
+    node('button','','💾 Keluar & simpan',kotak).onclick=()=>tutupJeda(()=>{balik();toast('Level dijeda, progres tersimpan')});
+  }
   function show(){
     bersih();
+    sudahSelesai=false;
     if(i===soal.length||nyawa===0){
+      hapusJeda(u,p,t);
       const aktif=me(),nilai=Math.round(skor/soal.length*100);
       aktif.poin+=skor*10;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);
       const berhasil=nyawa>0;
@@ -503,20 +576,28 @@ function start(p,lv,t){
       const next=berhasil&&t<tahap.length?t+1:t;
       btn(next>t?`Lanjut ke Level ${next}`:`Ulangi Level ${t}`,()=>start(p,lv,next),'utama');btn('Lihat peta & riwayat',balik);return;
     }
-    const s=soal[i];const atas=el('div','','atas');atas.append(btn('✕ Keluar',balik,'keluar'));const status=node('span','status','',atas);el('small',`${p.judul} • Level ${t} • soal ${i+1} dari ${soal.length}`);
+    const s=soal[i];
+    const atas=el('div','','atas');
+    atas.append(btn('✕ Keluar',keluarBersih,'keluar'));
+    const tombolJeda=btn('⏸ Jeda',bukaJeda,'tombol-jeda');
+    tombolJeda.setAttribute('aria-label','Jeda permainan');
+    atas.append(tombolJeda);
+    const status=node('span','status','',atas);
+    el('small',`${p.judul} • Level ${t} • soal ${i+1} dari ${soal.length}`);
     const bar=el('progress');bar.max=soal.length;bar.value=i;let bantu=null,tombolHint=null;
     const tampil=()=>{status.textContent='❤️'.repeat(nyawa)+'🤍'.repeat(3-nyawa);if(tombolHint)tombolHint.textContent='💡 '+hint};tampil();
     el('p',s.tanya,'q').dir='auto';
     const done=(benar,kunci)=>{
-      clearInterval(jam);if(benar){bunyi(true);skor++}else{nyawa--;salah.push(`${s.tanya}\nJawaban: ${kunci}`);pecah(nyawa?'Nyawa pecah!':'Nyawa habis!')}
+      clearInterval(jam);sudahSelesai=true;
+      if(benar){bunyi(true);skor++}else{nyawa--;salah.push(`${s.tanya}\nJawaban: ${kunci}`);pecah(nyawa?'Nyawa pecah!':'Nyawa habis!')}
       tampil();
       app.querySelectorAll('button:not(.keluar)').forEach(b=>b.disabled=true);
-      if(!nyawa)return gameOver(show);
+      if(!nyawa){hapusJeda(u,p,t);return gameOver(show)}
       const lembar=el('div','',benar?'lembar':'lembar keliru');lembar.setAttribute('role','status');
       node('strong','',benar?'✅ Benar! +10 poin':'❌ Belum tepat',lembar);
       if(!benar)node('p','','Jawaban: \u2068'+kunci+'\u2069',lembar);
       if(s.penjelasan)node('p','',s.penjelasan,lembar).dir='auto';
-      const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;show()},'utama');lembar.append(lanjut);
+      const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;sisaDetik=10;sisaBatas=10;show()},'utama');lembar.append(lanjut);
       // popup menempel di bawah pilihan terakhir, tetapi tidak pernah melewati batas bawah layar
       const batasBawah=lembar.previousElementSibling.getBoundingClientRect().bottom+14;
       const maks=innerHeight-lembar.offsetHeight-20;
@@ -550,7 +631,7 @@ function start(p,lv,t){
     tombolHint.disabled=!hint||!bantu;
     // timer: 10 detik; waktu habis memecahkan 1 nyawa lalu memberi 5 detik
     const kunci=s.tipe==='susun'?s.urutan.join(' '):s.tipe==='benar_salah'?(s.jawaban?'Benar':'Salah'):s.jawaban;
-    let detik=10,batas=10,angka=0;
+    let detik=sisaDetik,batas=sisaBatas,angka=0;
     const waktu=document.createElement('div'),isi=document.createElement('i'),label=document.createElement('b');
     waktu.className='waktu';waktu.append(isi,label);atas.after(waktu);
     const gambar=()=>{
@@ -558,15 +639,20 @@ function start(p,lv,t){
       waktu.classList.toggle('genting',n<=3);if(n!==angka){if(n<=3&&n>0)desis(1100,900,.08,.15);angka=n}
     };
     gambar();
-    jam=setInterval(()=>{
-      if(document.hidden)return;
-      detik-=.1;
-      if(detik<=.001){
-        if(nyawa===1){detik=0;gambar();return done(false,kunci)}
-        nyawa--;tampil();pecah('Waktu habis! +5 detik');detik=batas=5;
-      }
-      gambar();
-    },100);
+    mulaiJam=()=>{
+      clearInterval(jam);
+      if(sudahSelesai)return;
+      jam=setInterval(()=>{
+        if(document.hidden||sedangJeda)return;
+        detik-=.1;sisaDetik=detik;sisaBatas=batas;
+        if(detik<=.001){
+          if(nyawa===1){detik=sisaDetik=0;gambar();return done(false,kunci)}
+          nyawa--;tampil();pecah('Waktu habis! +5 detik');detik=sisaDetik=batas=sisaBatas=5;
+        }
+        gambar();
+      },100);
+    };
+    mulaiJam();
   }
   show();
 }
