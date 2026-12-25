@@ -121,6 +121,12 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .peta button{margin:0;padding:6px 0;min-height:56px;line-height:1.2}
 .peta .lewat{background:var(--a);border-color:var(--gold);color:#fff}
 .catat{white-space:pre-line;font-size:.9rem}
+.rapor{position:relative;padding-top:44px}
+.rapor button.tombol-reset{position:absolute;top:8px;right:8px;width:auto;margin:0;padding:3px 10px;font-size:.85rem;border-color:#b83a2d;color:#b83a2d;border-width:2px}
+.modal{position:fixed;inset:0;z-index:25;display:grid;place-items:center;padding:20px;background:#000a}
+.dialog{width:100%;max-width:340px;max-height:100%;overflow:auto;padding:18px;background:var(--bg);border-radius:20px;text-align:center}
+.dialog h2{margin:0}
+.dialog button.bahaya{background:#b83a2d;border-color:#85271e;color:#fff}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -148,7 +154,7 @@ const bintang=n=>n>=90?3:n>=70?2:n>=50?1:0;
 const totalBintang=p=>Object.values(p.best).reduce((a,n)=>a+bintang(n),0);
 const LENCANA=[['🌱','Langkah pertama',p=>p.main>=1],['🔥','Main 10 kali',p=>p.main>=10],['💯','Nilai sempurna',p=>Object.values(p.best).includes(100)],['🏆','Raih 500 poin',p=>p.poin>=500]];
 let jam,jeda;
-const bersih=()=>{clearInterval(jam);clearTimeout(jeda);document.querySelectorAll('.efek').forEach(e=>e.remove());document.querySelector('.dock')?.setAttribute('hidden','');app.textContent='';scrollTo(0,0)};
+const bersih=()=>{clearInterval(jam);clearTimeout(jeda);document.querySelectorAll('.efek,.modal').forEach(e=>e.remove());document.querySelector('.dock')?.setAttribute('hidden','');app.textContent='';scrollTo(0,0)};
 
 function profil(ubah){
   bersih();if(me())menu('profil');
@@ -313,6 +319,7 @@ const isiRiwayat=()=>{for(let n=posisi();n<dalam;)history.pushState({n:++n},'')}
 const layar=(d,induk)=>{dalam=d;atas=induk;isiRiwayat()};
 addEventListener('click',()=>{if(laci.hidden)isiRiwayat()});
 addEventListener('popstate',()=>{
+  const m=document.querySelector('.modal');if(m){m.remove();m.aksi?.();return}
   if(!laci.hidden)return tutup(true);
   if(atas)return atas();
   if(posisi()>0)return history.back();
@@ -372,7 +379,7 @@ async function bukaLevel(n){
   try{
     const d=await data(),files=d.level[n-1].pelajaran;
     const list=(await Promise.all(files.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
-    bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua tahap').onclick=home;
+    bersih();menu('beranda');kepala(u);layar(2,home);
     node('h2','','Tahap '+n+': mau belajar apa?');const g=node('div','grid','');
     list.forEach((p,i)=>{const b=node('button','ubin','',g),skor=u.best[p.id]??0;b.style.background=p.warna||WARNA[i%6];
       node('span','',p.ikon||'📘',b);node('b','',p.judul,b);node('small','','★'.repeat(bintang(skor))+'☆'.repeat(3-bintang(skor)),b);
@@ -381,7 +388,7 @@ async function bukaLevel(n){
     if(!list.length)node('p','kartu','Pelajaran tahap ini segera hadir.');
   }catch(e){
     bersih();menu('beranda');kepala(u);layar(2,home);
-    node('button','keluar','‹ Semua tahap').onclick=home;
+    
     node('p','kartu',e.message||'Gagal memuat pelajaran.');
   }
 }
@@ -395,14 +402,40 @@ function bagiTahap(p){
   return hasil;
 }
 const lulus=(u,p)=>u.tahap?.[p.id]||0;
+function popupReset(u,p,lv){
+  history.pushState({n:posisi()+1},'');
+  const tirai=node('div','modal','',document.body),kotak=node('div','dialog','',tirai);kotak.setAttribute('role','dialog');
+  const tutupModal=aksi=>{tirai.aksi=aksi;history.back()};tirai.onclick=e=>{if(e.target===tirai)tutupModal()};
+  const isi=(judul,teks,tombol)=>{
+    kotak.textContent='';node('h2','',judul,kotak);node('p','',teks,kotak);
+    tombol.forEach(([label,cls,fn])=>node('button',cls,label,kotak).onclick=fn);
+  };
+  const hapus=semua=>{
+    delete u.tahap?.[p.id];delete u.nilaiTahap?.[p.id];
+    if(semua){
+      delete u.best[p.id];u.riwayat=(u.riwayat||[]).filter(r=>r.id!==p.id);
+      Object.keys(u.coba||{}).forEach(k=>{if(k.startsWith(p.id+'#'))delete u.coba[k]});
+    }
+    simpan();
+    tutupModal(()=>{layarTahap(p,lv);toast(semua?'Pelajaran sudah direset':'Level kembali ke 1')});
+  };
+  const yakin=semua=>isi('Yakin?',semua
+    ?`Level, nilai, dan riwayat ${p.judul} milik ${u.nama} akan dihapus. Tidak bisa dikembalikan.`
+    :`${p.judul} milik ${u.nama} kembali ke Level 1. Riwayat tetap tersimpan.`,
+    [['Ya, reset','bahaya',()=>hapus(semua)],['Batal','',pilih]]);
+  function pilih(){isi('Reset','Pilih yang mau direset.',
+    [['Reset level','',()=>yakin(false)],['Reset pelajaran','',()=>yakin(true)],['Batal','utama',()=>tutupModal()]])}
+  pilih();
+}
 function layarTahap(p,lv){
   const u=me();if(!u)return profil();
   const tahap=bagiTahap(p),total=tahap.length,sudah=Math.min(lulus(u,p),total),kini=Math.min(sudah+1,total);
   bersih();menu('beranda');layar(3,()=>bukaLevel(lv));
-  node('button','keluar','‹ Pelajaran').onclick=()=>bukaLevel(lv);
+  
   if(!total){node('p','kartu','Belum ada soal valid di pelajaran ini.');return}
   const riwayat=(u.riwayat||[]).filter(r=>r.id===p.id);
   const k=node('div','kartu rapor','');
+  node('button','tombol-reset','↺ Reset',k).onclick=()=>popupReset(u,p,lv);
   node('b','',`${u.avatar} ${u.nama}`,k);node('span','',p.judul,k);
   node('strong','',sudah===total?`Tamat ${total} level 🎉`:`Level ${kini} dari ${total}`,k);
   node('span','',`Lulus ${sudah} level • Nilai terbaik ${u.best[p.id]??0} • Total ${u.poin} poin`,k);
