@@ -1,6 +1,6 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Main Kuis</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f5c4d">
+<title>Fun Fann</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><meta name="theme-color" content="#0f5c4d">
 <link rel="preconnect" href="https://fonts.gstatic.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;700;800&display=swap">
 <style>
@@ -8,7 +8,7 @@
 :root[data-tema=gelap]{color-scheme:dark;--bg:#0d1f1a;--card:#16302a;--ink:#eaf3ee;--a:#1f7a66;--line:#2c4d43}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,Amiri,system-ui,sans-serif}
-main{max-width:480px;margin:auto;padding:16px 18px 40px}
+main{max-width:480px;margin:auto;padding:16px 18px 110px}
 h1{margin:0 0 20px;padding:48px 16px 22px;text-align:center;background:var(--a);color:#fff;font-size:2rem;font-weight:800;border-radius:50% 50% 18px 18px/70px 70px 18px 18px;border-bottom:6px solid var(--gold)}
 small{display:block;font-weight:700;opacity:.75}
 progress{width:100%;height:10px;accent-color:var(--gold)}
@@ -27,14 +27,13 @@ button:disabled{cursor:default;opacity:.6}
 h1,.kartu,.lencana div{white-space:pre-line}
 h2{font-size:1.15rem;margin:28px 0 8px}
 .kartu{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:700}
-input{width:100%;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+input{width:100%;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;text-align:center}
 .chips .pilih,.utama{background:var(--a);border-color:var(--gold);color:#fff}
 .keluar{width:auto;margin:0 0 10px;padding:6px 14px;font-size:.9rem}
 .lencana{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .lencana div{text-align:center;background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:12px;font-weight:700}
 .lencana .kunci{filter:grayscale(1);opacity:.45;border-color:var(--line)}
 .petunjuk{width:max-content;margin:8px auto;padding:2px 14px;border-radius:20px;background:var(--a);color:#fff;font-size:.85rem;font-weight:700}
-input{text-align:center}
 [hidden]{display:none!important}
 .tema{text-align:center;margin-bottom:12px}
 .panggung{position:relative;height:150px;touch-action:pan-y;user-select:none;transition:height .35s}
@@ -53,7 +52,6 @@ input{text-align:center}
 .panggung .kiri.panah{left:0;transform:translateY(-50%)}
 .panggung .kanan.panah{left:auto;right:0;transform:translateY(-50%)}
 @media(prefers-reduced-motion:reduce){.panggung,.panggung button{transition:none!important}}
-main{padding-bottom:110px}
 .kepala{display:flex;align-items:center;gap:10px}.kepala div{flex:1}.kepala strong{display:block;font-size:1.6rem;font-weight:800;color:var(--a)}
 .pil{background:var(--card);border:2px solid var(--line);border-radius:30px;padding:4px 12px;font-weight:800}
 button.foto{width:52px;height:52px;margin:0;padding:0;border-radius:50%;font-size:1.8rem}
@@ -73,11 +71,20 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .saklar{display:flex;justify-content:space-between}
 .saklar[aria-pressed=true] b{color:#1e8e5a}.saklar[aria-pressed=false] b{opacity:.55}
 .toast{position:fixed;z-index:30;left:50%;bottom:110px;transform:translateX(-50%);width:max-content;max-width:90%;background:#000c;color:#fff;border-radius:20px;padding:8px 16px;font-size:.9rem}
-.orang{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0;padding:8px;background:var(--card);border:2px solid var(--line);border-radius:18px}
-.orang.pilih{border-color:var(--gold)}
-.orang button{margin:0}
-.orang .menu{grid-column:1/-1;border:0;border-left:8px solid var(--gold)}
-.orang .aksi{padding:6px;font-size:.95rem;border-width:2px}
+.orang{display:flex;align-items:center;gap:10px;margin:10px 0;padding:10px 12px;background:var(--card);border:2px solid var(--line);border-left:6px solid var(--gold);border-radius:16px;cursor:pointer}
+.orang.pilih{border-color:var(--gold);box-shadow:0 2px 10px #d5a63a30}
+.orang .av{flex-shrink:0;width:44px;height:44px;display:grid;place-items:center;font-size:1.7rem;background:var(--bg);border-radius:50%}
+.orang .info-profil{flex:1;min-width:0}
+.orang .baris-nama{display:flex;align-items:center;gap:4px;min-width:0}
+.orang .nama-btn{width:auto;margin:0;padding:0;border:0;background:transparent;font:800 1.05rem/1.3 Nunito,Amiri,sans-serif;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.orang .nama-btn:active:enabled{translate:none;opacity:.75}
+.orang .info-profil small{display:block;font-size:.85rem;line-height:1.3;opacity:.75}
+.orang .aksi{width:auto;height:auto;margin:0;padding:4px 6px;border:0;background:transparent;font-size:.95rem;line-height:1;opacity:.6;border-radius:8px;flex-shrink:0}
+.orang .aksi.hapus{font-size:1.05rem;padding:8px;opacity:.45;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:transform .65s linear,opacity .2s,background-color .2s}
+.orang .aksi.hapus.tahan{opacity:1;background:#b83a2d28;transform:scale(1.18)}
+.orang .aksi:hover:enabled,.orang .aksi:focus-visible{opacity:1;background:var(--bg)}
+.orang .aksi.hapus:hover:enabled{background:#b83a2d18}
+.orang .aksi:active:enabled{translate:none;opacity:1}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -86,6 +93,7 @@ const btn=(text,fn,cls)=>{const b=el('button',text,cls);b.onclick=fn;return b};
 const shuffle=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
 const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const toast=pesan=>{const t=node('div','toast',pesan,document.body);setTimeout(()=>t.remove(),2000)};
 
 // Ambil JSON terbaru; kalau gagal/rusak, pakai salinan terakhir yang baik
 async function load(url){
@@ -113,11 +121,76 @@ function profil(ubah){
     db.list.forEach(p=>{
       const kotak=el('div','',p.id===db.aktif?'orang pilih':'orang');
       const lencana=LENCANA.filter(x=>x[2](p)).map(x=>x[0]).join(' ');
-      const buat=(cls,text,fn)=>{const t=document.createElement('button');t.className=cls;t.textContent=text;t.onclick=fn;kotak.append(t)};
-      buat('menu',`${p.avatar}  ${p.nama}\n${p.poin} poin  ${lencana}`,()=>{db.aktif=p.id;simpan();home()});
-      buat('aksi','✏️ Ubah',()=>profil(p));
-      buat('aksi','🗑️ Hapus',()=>{if(confirm(`Hapus profil ${p.nama}?`)){db.list=db.list.filter(x=>x!==p);if(db.aktif===p.id)db.aktif=null;simpan();profil()}});
+      const bukaProfil=()=>{db.aktif=p.id;simpan();home()};
+      kotak.onclick=bukaProfil;
+
+      const avEl=document.createElement('span');
+      avEl.className='av';
+      avEl.textContent=p.avatar;
+
+      const infoEl=document.createElement('div');
+      infoEl.className='info-profil';
+
+      const barisNama=document.createElement('div');
+      barisNama.className='baris-nama';
+
+      const namaBtn=document.createElement('button');
+      namaBtn.type='button';
+      namaBtn.className='nama-btn';
+      namaBtn.textContent=p.nama;
+      namaBtn.onclick=e=>{e.stopPropagation();bukaProfil()};
+
+      const editBtn=document.createElement('button');
+      editBtn.type='button';
+      editBtn.className='aksi edit';
+      editBtn.textContent='✏️';
+      editBtn.title='Ubah profil';
+      editBtn.setAttribute('aria-label',`Ubah profil ${p.nama}`);
+      editBtn.onclick=e=>{e.stopPropagation();profil(p)};
+
+      barisNama.append(namaBtn,editBtn);
+
+      const metaEl=document.createElement('small');
+      metaEl.textContent=`${p.poin} poin${lencana?'  '+lencana:''}`;
+      infoEl.append(barisNama,metaEl);
+
+      const hapusBtn=document.createElement('button');
+      hapusBtn.type='button';
+      hapusBtn.className='aksi hapus';
+      hapusBtn.textContent='🗑️';
+      hapusBtn.title='Tahan untuk menghapus profil';
+      hapusBtn.setAttribute('aria-label',`Tahan untuk menghapus profil ${p.nama}`);
+      let timerHapus=null,sudahTahan=false;
+      const batalTahan=()=>{clearTimeout(timerHapus);timerHapus=null;hapusBtn.classList.remove('tahan')};
+      hapusBtn.onpointerdown=e=>{
+        e.stopPropagation();
+        sudahTahan=false;
+        batalTahan();
+        hapusBtn.classList.add('tahan');
+        timerHapus=setTimeout(()=>{
+          sudahTahan=true;
+          batalTahan();
+          if(atur.getar&&navigator.vibrate)navigator.vibrate(40);
+          if(confirm(`Hapus profil ${p.nama}?`)){
+            db.list=db.list.filter(x=>x!==p);
+            if(db.aktif===p.id)db.aktif=null;
+            simpan();profil();
+          }
+        },650);
+      };
+      hapusBtn.onpointerup=e=>{e.stopPropagation();batalTahan()};
+      hapusBtn.onpointerleave=batalTahan;
+      hapusBtn.onpointercancel=batalTahan;
+      hapusBtn.oncontextmenu=e=>e.preventDefault();
+      hapusBtn.onclick=e=>{
+        e.stopPropagation();
+        if(!sudahTahan)toast('Tahan tombol hapus untuk menghapus profil');
+        sudahTahan=false;
+      };
+
+      kotak.append(avEl,infoEl,hapusBtn);
     });
+    el('h2','Buat profil baru');
   }
   const tema=Object.keys(RODA),acak=x=>x[Math.floor(Math.random()*x.length)];
   const pilihan=tema.map(t=>acak(RODA[t]));let aktif=1,mekar=false,av,x0=null,geser=false;
@@ -137,8 +210,18 @@ function profil(ubah){
   buat('panah kanan','›',()=>pindah(aktif+1)).setAttribute('aria-label','Tema berikutnya');
   function gambar(){
     av=pilihan[aktif];panggung.classList.toggle('mekar',mekar);
-    bingkai.forEach((f,i)=>{f.textContent=pilihan[i];f.dataset.pos=['tengah','kanan','kiri'][(i-aktif+3)%3];f.setAttribute('aria-label',tema[i]+' '+pilihan[i])});
-    kelopak.forEach((k,i)=>{const e=RODA[tema[aktif]][i];k.firstChild.textContent=e;k.classList.toggle('pilih',e===av);k.setAttribute('aria-expanded',mekar)});
+    bingkai.forEach((f,i)=>{
+      f.textContent=pilihan[i];
+      f.dataset.pos=['tengah','kanan','kiri'][(i-aktif+3)%3];
+      f.setAttribute('aria-label',tema[i]+' '+pilihan[i]);
+      if(i===aktif)f.setAttribute('aria-expanded',mekar);
+      else f.removeAttribute('aria-expanded');
+    });
+    kelopak.forEach((k,i)=>{
+      const e=RODA[tema[aktif]][i];
+      k.firstChild.textContent=e;
+      k.classList.toggle('pilih',e===av);
+    });
     label.textContent='Tema '+tema[aktif];
   }
   panggung.onpointerdown=e=>{x0=e.clientX;geser=false};
@@ -169,32 +252,40 @@ let atas=null,dalam=1;
 const posisi=()=>history.state?.n||0;
 const isiRiwayat=()=>{for(let n=posisi();n<dalam;)history.pushState({n:++n},'')};
 const layar=(d,induk)=>{dalam=d;atas=induk;isiRiwayat()};
-addEventListener('click',isiRiwayat);
+addEventListener('click',()=>{if(laci.hidden)isiRiwayat()});
 addEventListener('popstate',()=>{
-  if(!laci.hidden)return tutup();
+  if(!laci.hidden)return tutup(true);
   if(atas)return atas();
   if(posisi()>0)return history.back();
-  const t=node('div','toast','Tekan kembali sekali lagi untuk keluar',document.body);setTimeout(()=>t.remove(),2000);
+  toast('Tekan kembali sekali lagi untuk keluar');
 });
 const dock=node('nav','dock','',document.body),tirai=node('div','tirai','',document.body),laci=node('aside','laci','',document.body);
 tirai.hidden=laci.hidden=true;
-const tutup=()=>{tirai.hidden=laci.hidden=true};tirai.onclick=tutup;
+const tutup=(dariPop=false)=>{
+  if(laci.hidden)return;
+  if(!dariPop&&history.state?.laci)return history.back();
+  tirai.hidden=laci.hidden=true;
+};
+tirai.onclick=()=>tutup();
 addEventListener('keydown',e=>{if(e.key==='Escape')tutup()});
 function pengaturan(){
-  laci.textContent='';tirai.hidden=laci.hidden=false;history.pushState({n:posisi()+1},'');node('h2','','Pengaturan',laci);
+  if(!laci.hidden)return;
+  laci.textContent='';tirai.hidden=laci.hidden=false;
+  history.pushState({n:posisi()+1,laci:true},'');
+  node('h2','','Pengaturan',laci);
   [['gelap','🌙 Mode malam'],['suara','🔊 Suara'],['getar','📳 Getar']].forEach(([k,t])=>{
     const b=node('button','saklar','',laci);node('span','',t,b);const s=node('b','','',b);
     const isi=()=>{s.textContent=atur[k]?'Aktif':'Mati';b.setAttribute('aria-pressed',atur[k])};
     b.onclick=()=>{atur[k]=!atur[k];save('atur',atur);tema();isi();bunyi(true)};isi();
   });
-  node('button','','Tutup',laci).onclick=tutup;
+  node('button','','Tutup',laci).onclick=()=>tutup();
 }
 [['profil','👤','Profil',()=>profil()],['beranda','🏠','Beranda',()=>home()],['atur','⚙️','Pengaturan',pengaturan]].forEach(([id,i,t,fn])=>{
   const b=node('button','','',dock);b.dataset.id=id;node('span','',i,b);node('small','',t,b);b.onclick=fn;
 });
 const menu=id=>{dock.hidden=false;[...dock.children].forEach(b=>b.className=b.dataset.id===id?'pilih':'')};
 function kepala(u){
-  const k=node('header','kepala','');const s=node('div','','',k);node('strong','','Main Kuis',s);node('small','',"Assalamu'alaikum, "+u.nama,s);
+  const k=node('header','kepala','');const s=node('div','','',k);node('strong','','Fun Fann',s);node('small','',"Assalamu'alaikum, "+u.nama,s);
   node('span','pil','💎 '+u.poin,k);node('button','foto',u.avatar,k).onclick=()=>profil();
 }
 async function data(){
@@ -218,25 +309,40 @@ async function home(){
   }catch(e){app.textContent=e.message}
 }
 async function bukaLevel(n){
-  const u=me(),d=await data(),files=d.level[n-1].pelajaran;
-  const list=(await Promise.all(files.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
-  bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua level').onclick=home;
-  node('h2','','Level '+n+': mau belajar apa?');const g=node('div','grid','');
-  list.forEach((p,i)=>{const b=node('button','ubin','',g),skor=u.best[p.id]??0;b.style.background=p.warna||WARNA[i%6];
-    node('span','',p.ikon||'📘',b);node('b','',p.judul,b);node('small','','★'.repeat(bintang(skor))+'☆'.repeat(3-bintang(skor)),b);
-    b.onclick=()=>start(p,n)});
-  if(!list.length)node('p','kartu','Pelajaran level ini segera hadir.');
+  const u=me();if(!u)return profil();
+  try{
+    const d=await data(),files=d.level[n-1].pelajaran;
+    const list=(await Promise.all(files.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
+    bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua level').onclick=home;
+    node('h2','','Level '+n+': mau belajar apa?');const g=node('div','grid','');
+    list.forEach((p,i)=>{const b=node('button','ubin','',g),skor=u.best[p.id]??0;b.style.background=p.warna||WARNA[i%6];
+      node('span','',p.ikon||'📘',b);node('b','',p.judul,b);node('small','','★'.repeat(bintang(skor))+'☆'.repeat(3-bintang(skor)),b);
+      b.onclick=()=>start(p,n)});
+    if(!list.length)node('p','kartu','Pelajaran level ini segera hadir.');
+  }catch(e){
+    bersih();menu('beranda');kepala(u);layar(2,home);
+    node('button','keluar','‹ Semua level').onclick=home;
+    node('p','kartu',e.message||'Gagal memuat pelajaran.');
+  }
 }
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
 function start(p,lv){
   const balik=()=>bukaLevel(lv);layar(3,balik);
-  const soal=shuffle(p.soal.filter(valid)).slice(0,10),salah=[];let i=0,skor=0;
+  const soal=shuffle((p.soal||[]).filter(valid)).slice(0,10),salah=[];let i=0,skor=0;
+  if(!soal.length){
+    bersih();
+    el('h1',p.judul);
+    el('p','Belum ada soal valid di pelajaran ini.','kartu');
+    btn('Kembali ke pelajaran',balik,'utama');
+    return;
+  }
   function show(){
     bersih();
     if(i===soal.length){
-      const u=me(),nilai=soal.length?Math.round(skor/soal.length*100):0;
+      const u=me(),nilai=Math.round(skor/soal.length*100);
       u.poin+=skor*10;u.main++;u.best[p.id]=Math.max(nilai,u.best[p.id]??0);simpan();
-      el('h1',`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`);
+      el('h1',`${'⭐'.repeat(bintang(nilai))||'💪'}
+Nilai ${nilai}`);
       el('p',`${u.avatar} ${u.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
       if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
       btn('Main lagi',()=>start(p,lv),'utama');btn('Kembali ke pelajaran',balik);return;
@@ -244,7 +350,8 @@ function start(p,lv){
     const s=soal[i];btn('✕ Keluar',balik,'keluar');el('small',`${p.judul}, soal ${i+1} dari ${soal.length}`);
     const bar=el('progress');bar.max=soal.length;bar.value=i;el('p',s.tanya,'q').dir='auto';
     const done=(benar,kunci)=>{
-      bunyi(benar);if(benar)skor++;else salah.push(`${s.tanya}\nJawaban: ${kunci}`);
+      bunyi(benar);if(benar)skor++;else salah.push(`${s.tanya}
+Jawaban: ${kunci}`);
       app.querySelectorAll('button:not(.keluar)').forEach(b=>b.disabled=true);
       el('p',benar?'✅ Benar! +10 poin':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
       btn('Lanjut',()=>{i++;show()},'utama');
