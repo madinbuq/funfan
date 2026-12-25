@@ -24,6 +24,18 @@ button:disabled{cursor:default;opacity:.6}
 .ok{background:#1e8e5a;border-color:#146640}.no{background:#b83a2d;border-color:#85271e}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .chips button{width:auto;margin:0;font-size:1.35rem}
+h1,.kartu,.lencana div{white-space:pre-line}
+h2{font-size:1.15rem;margin:28px 0 8px}
+.kartu{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:700}
+input{width:100%;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.chips .pilih,.utama{background:var(--a);border-color:var(--gold);color:#fff}
+.keluar{width:auto;margin:0 0 10px;padding:6px 14px;font-size:.9rem}
+.lencana{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lencana div{text-align:center;background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:12px;font-weight:700}
+.lencana .kunci{filter:grayscale(1);opacity:.45;border-color:var(--line)}
+.petunjuk{width:max-content;margin:8px auto;padding:2px 14px;border-radius:20px;background:var(--a);color:#fff;font-size:.85rem;font-weight:700}
+input.avatar{display:block;width:104px;height:104px;margin:0 auto 16px;padding:0;border:2px dashed var(--gold);border-radius:50%;text-align:center;font-size:3.2rem;caret-color:transparent;cursor:pointer}
+input:not(.avatar){text-align:center}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -38,31 +50,76 @@ async function load(url){
   try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();save(url,d);return d}
   catch(e){const d=read(url);if(d)return d;throw new Error('Gagal memuat '+url)}
 }
+const AVATAR=['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬'];
+const db=read('profil')||{aktif:null,list:[]};
+const me=()=>db.list.find(p=>p.id===db.aktif);
+const simpan=()=>save('profil',db);
+const level=p=>Math.floor(p.poin/100)+1;
+const bintang=n=>n>=90?3:n>=70?2:n>=50?1:0;
+const totalBintang=p=>Object.values(p.best).reduce((a,n)=>a+bintang(n),0);
+const LENCANA=[['🌱','Langkah pertama',p=>p.main>=1],['🔥','Main 10 kali',p=>p.main>=10],['💯','Nilai sempurna',p=>Object.values(p.best).includes(100)],['🏆','Raih 500 poin',p=>p.poin>=500]];
+const bersih=()=>{app.textContent='';scrollTo(0,0)};
+
+function profil(){
+  bersih();el('h1','Siapa yang main?');
+  db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\nLevel ${level(p)}, ${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
+  el('h2','Buat profil baru');
+  let av=AVATAR[Math.floor(Math.random()*AVATAR.length)];
+  el('p','Ketuk emoji untuk ganti','petunjuk');
+  const pilih=el('input','','avatar');pilih.value=av;pilih.setAttribute('aria-label','Avatar, isi dengan emoji');
+  pilih.onfocus=()=>pilih.select();
+  pilih.oninput=()=>{
+    const huruf=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(pilih.value)].map(x=>x.segment):Array.from(pilih.value);
+    const baru=huruf.filter(x=>/\p{Extended_Pictographic}|\p{Regional_Indicator}|\u20e3/u.test(x)).pop();
+    if(baru){av=baru;pilih.blur()}
+    pilih.value=av;
+  };
+  const nama=el('input');nama.placeholder='Ketik nama santri…';nama.maxLength=20;
+  btn('Simpan profil',()=>{
+    if(!nama.value.trim())return nama.focus();
+    const p={id:Date.now(),nama:nama.value.trim(),avatar:av,poin:0,main:0,best:{}};
+    db.list.push(p);db.aktif=p.id;simpan();home();
+  },'utama');
+}
 async function home(){
+  const u=me();if(!u)return profil();
   try{
     const {paket}=await load('data/index.json');
     const list=(await Promise.all(paket.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
-    app.textContent='';el('h1','Main Kuis');
-    list.forEach(p=>btn(`${p.judul}\n${p.soal.length} soal, nilai terbaik ${read('skor-'+p.id)??0}`,()=>start(p),'menu'));
+    bersih();el('h1',`${u.avatar}\n${u.nama}`);
+    el('p',`Level ${level(u)}  ⭐ ${totalBintang(u)}  💎 ${u.poin} poin`,'kartu');
+    const bar=el('progress');bar.max=100;bar.value=u.poin%100;el('small',`${100-u.poin%100} poin lagi ke level ${level(u)+1}`);
+    el('h2','Pilih permainan');
+    list.forEach(p=>{const n=u.best[p.id]??0;btn(`${p.judul}\n${'★'.repeat(bintang(n))}${'☆'.repeat(3-bintang(n))}  ${p.soal.length} soal`,()=>start(p),'menu')});
+    el('h2','Lencana');
+    const l=el('div','','lencana');
+    LENCANA.forEach(([i,t,ok])=>{const d=document.createElement('div');d.textContent=`${i}\n${t}`;if(!ok(u))d.className='kunci';l.append(d)});
+    el('h2','Peringkat di HP ini');
+    [...db.list].sort((a,b)=>b.poin-a.poin).forEach((p,i)=>el('p',`${i+1}. ${p.avatar} ${p.nama}: ${p.poin} poin`,'kartu'));
+    btn('Ganti profil',profil);
+    btn('Hapus profil ini',()=>{if(confirm(`Hapus profil ${u.nama}?`)){db.list=db.list.filter(p=>p!==u);db.aktif=null;simpan();profil()}});
   }catch(e){app.textContent=e.message}
 }
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
 function start(p){
-  const soal=shuffle(p.soal.filter(valid)).slice(0,10);let i=0,skor=0;
+  const soal=shuffle(p.soal.filter(valid)).slice(0,10),salah=[];let i=0,skor=0;
   function show(){
-    app.textContent='';
+    bersih();
     if(i===soal.length){
-      const nilai=soal.length?Math.round(skor/soal.length*100):0;
-      save('skor-'+p.id,Math.max(nilai,read('skor-'+p.id)??0));
-      el('h1','Nilai: '+nilai);el('p',`${skor} dari ${soal.length} benar`);
-      btn('Main lagi',()=>start(p));btn('Menu',home);return;
+      const u=me(),nilai=soal.length?Math.round(skor/soal.length*100):0;
+      u.poin+=skor*10;u.main++;u.best[p.id]=Math.max(nilai,u.best[p.id]??0);simpan();
+      el('h1',`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`);
+      el('p',`${u.avatar} ${u.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
+      if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
+      btn('Main lagi',()=>start(p),'utama');btn('Kembali ke beranda',home);return;
     }
-    const s=soal[i];el('small',`${p.judul} — ${i+1}/${soal.length}`);const bar=el('progress');bar.max=soal.length;bar.value=i;el('p',s.tanya,'q').dir='auto';
+    const s=soal[i];btn('✕ Keluar',home,'keluar');el('small',`${p.judul}, soal ${i+1} dari ${soal.length}`);
+    const bar=el('progress');bar.max=soal.length;bar.value=i;el('p',s.tanya,'q').dir='auto';
     const done=(benar,kunci)=>{
-      if(benar)skor++;
-      app.querySelectorAll('button').forEach(b=>b.disabled=true);
-      el('p',benar?'✅ Benar!':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
-      btn('Lanjut',()=>{i++;show()});
+      if(benar)skor++;else salah.push(`${s.tanya}\nJawaban: ${kunci}`);
+      app.querySelectorAll('button:not(.keluar)').forEach(b=>b.disabled=true);
+      el('p',benar?'✅ Benar! +10 poin':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
+      btn('Lanjut',()=>{i++;show()},'utama');
     };
     if(s.tipe==='susun'){
       const pick=[],out=el('p','…','q'),box=el('div','','chips');out.dir=box.dir='auto';
@@ -71,10 +128,8 @@ function start(p){
           if(pick.length===s.urutan.length)done(pick.join(' ')===s.urutan.join(' '),s.urutan.join(' '))}});
       btn('Ulangi susunan',show);
     }else{
-      const bs=s.tipe==='benar_salah';
-      const opsi=bs?[true,false]:shuffle(s.pilihan);
-      const nama=v=>bs?(v?'Benar':'Salah'):v;
-      opsi.forEach(v=>{const b=btn(nama(v),()=>{b.className=v===s.jawaban?'ok':'no';done(v===s.jawaban,nama(s.jawaban))})});
+      const bs=s.tipe==='benar_salah',nama=v=>bs?(v?'Benar':'Salah'):v;
+      (bs?[true,false]:shuffle(s.pilihan)).forEach(v=>{const b=btn(nama(v),()=>{b.className=v===s.jawaban?'ok':'no';done(v===s.jawaban,nama(s.jawaban))})});
     }
   }
   show();
