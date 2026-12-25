@@ -1,0 +1,69 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Main Kuis</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f5c4d">
+<style>
+:root{color-scheme:light dark;--bg:#f4efe4;--card:#fff;--ink:#17231f;--a:#0f5c4d}
+@media(prefers-color-scheme:dark){:root{--bg:#101815;--card:#1b2723;--ink:#eef4f1;--a:#3fae95}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:20px}
+button{display:block;width:100%;margin:10px 0;padding:14px;border:2px solid var(--a);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.ok{background:#1e8e5a;color:#fff}.no{background:#c0392b;color:#fff}
+.q{font-size:1.25rem;font-weight:600}.chips button{display:inline-block;width:auto;margin:4px}
+</style></head><body><main id="app">Memuat…</main>
+<script>
+const app=document.getElementById('app');
+const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text??'';if(cls)e.className=cls;app.append(e);return e};
+const btn=(text,fn,cls)=>{const b=el('button',text,cls);b.onclick=fn;return b};
+const shuffle=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+
+// Ambil JSON terbaru; kalau gagal/rusak, pakai salinan terakhir yang baik
+async function load(url){
+  try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();save(url,d);return d}
+  catch(e){const d=read(url);if(d)return d;throw new Error('Gagal memuat '+url)}
+}
+async function home(){
+  try{
+    const {paket}=await load('data/index.json');
+    const list=(await Promise.all(paket.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
+    app.textContent='';el('h1','Main Kuis');
+    list.forEach(p=>btn(`${p.judul} • ${p.soal.length} soal • terbaik ${read('skor-'+p.id)??0}`,()=>start(p)));
+  }catch(e){app.textContent=e.message}
+}
+const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
+function start(p){
+  const soal=shuffle(p.soal.filter(valid)).slice(0,10);let i=0,skor=0;
+  function show(){
+    app.textContent='';
+    if(i===soal.length){
+      const nilai=soal.length?Math.round(skor/soal.length*100):0;
+      save('skor-'+p.id,Math.max(nilai,read('skor-'+p.id)??0));
+      el('h1','Nilai: '+nilai);el('p',`${skor} dari ${soal.length} benar`);
+      btn('Main lagi',()=>start(p));btn('Menu',home);return;
+    }
+    const s=soal[i];el('small',`${p.judul} — ${i+1}/${soal.length}`);el('p',s.tanya,'q');
+    const done=(benar,kunci)=>{
+      if(benar)skor++;
+      app.querySelectorAll('button').forEach(b=>b.disabled=true);
+      el('p',benar?'✅ Benar!':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
+      btn('Lanjut',()=>{i++;show()});
+    };
+    if(s.tipe==='susun'){
+      const pick=[],out=el('p','…','q'),box=el('div','','chips');
+      shuffle(s.urutan).forEach(w=>{const b=document.createElement('button');b.textContent=w;box.append(b);
+        b.onclick=()=>{b.disabled=true;pick.push(w);out.textContent=pick.join(' ');
+          if(pick.length===s.urutan.length)done(pick.join(' ')===s.urutan.join(' '),s.urutan.join(' '))}});
+      btn('Ulangi susunan',show);
+    }else{
+      const bs=s.tipe==='benar_salah';
+      const opsi=bs?[true,false]:shuffle(s.pilihan);
+      const nama=v=>bs?(v?'Benar':'Salah'):v;
+      opsi.forEach(v=>{const b=btn(nama(v),()=>{b.className=v===s.jawaban?'ok':'no';done(v===s.jawaban,nama(s.jawaban))})});
+    }
+  }
+  show();
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+home();
+</script></body></html>

@@ -1,0 +1,5 @@
+{"id":"quran","judul":"Seputar Al-Qur'an","soal":[
+ {"tipe":"pilihan","tanya":"Berapa jumlah juz dalam Al-Qur'an?","pilihan":["30","114","60"],"jawaban":"30"},
+ {"tipe":"benar_salah","tanya":"Surah Al-Fatihah terdiri dari 7 ayat.","jawaban":true},
+ {"tipe":"pilihan","tanya":"Surah terpanjang adalah…","pilihan":["Al-Baqarah","Ali 'Imran","An-Nisa'"],"jawaban":"Al-Baqarah"}
+]}
