@@ -242,11 +242,33 @@ const atur=read('atur')||{gelap:matchMedia('(prefers-color-scheme:dark)').matche
 const tema=()=>document.documentElement.dataset.tema=atur.gelap?'gelap':'terang';
 let audio;
 function bunyi(benar){
-  if(atur.getar&&navigator.vibrate)navigator.vibrate(benar?60:[250,100,250]);
+  if(atur.getar&&navigator.vibrate)navigator.vibrate(benar?55:[180,70,180]);
   if(!atur.suara)return;
-  try{audio=audio||new AudioContext();audio.resume();const o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;
-    o.type='square';o.frequency.setValueAtTime(benar?660:440,t);o.frequency.setValueAtTime(benar?990:311,t+.16);
-    g.gain.setValueAtTime(.2,t);g.gain.setValueAtTime(.2,t+.3);g.gain.exponentialRampToValueAtTime(.001,t+.45);o.connect(g).connect(audio.destination);o.start(t);o.stop(t+.45)}catch{}
+  try{
+    audio=audio||new (window.AudioContext||window.webkitAudioContext)();
+    audio.resume();
+    const t=audio.currentTime;
+    const main=(f,mulai,dur,vol,type='triangle')=>{
+      const o=audio.createOscillator(),g=audio.createGain();
+      o.type=type;
+      o.frequency.setValueAtTime(f,t+mulai);
+      g.gain.setValueAtTime(0.001,t+mulai);
+      g.gain.exponentialRampToValueAtTime(vol,t+mulai+0.02);
+      g.gain.exponentialRampToValueAtTime(0.001,t+mulai+dur);
+      o.connect(g).connect(audio.destination);
+      o.start(t+mulai);
+      o.stop(t+mulai+dur+0.02);
+    };
+    if(benar){
+      // Nada fanfare ceria (C5 - E5 - G5 - C6)
+      [[523.25,0,0.16,0.22],[659.25,0.09,0.18,0.22],[783.99,0.18,0.2,0.24],[1046.5,0.28,0.36,0.26]]
+        .forEach(([f,m,d,v])=>main(f,m,d,v,'triangle'));
+    }else{
+      // Nada rendah lembut untuk jawaban salah
+      main(300,0,0.16,0.2,'triangle');
+      main(220,0.15,0.26,0.22,'triangle');
+    }
+  }catch{}
 }
 let atas=null,dalam=1;
 const posisi=()=>history.state?.n||0;
