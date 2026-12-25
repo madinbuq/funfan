@@ -398,7 +398,9 @@ async function bukaLevel(n){
     node('p','kartu',e.message||'Gagal memuat pelajaran.');
   }
 }
-const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
+const normIsian=v=>String(v??'').trim().toLowerCase().replace(/\s+/g,' ');
+const cekIsian=(s,jawab)=>{const k=normIsian(jawab);return [s.jawaban,...(s.alternatif||[])].some(a=>normIsian(a)===k)};
+const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':s.tipe==='isian'?typeof s.jawaban==='string'&&s.jawaban.trim().length>0:Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
 // Level bersifat tetap: ikut "level" di JSON; soal tanpa "level" dibagi per 10 sesuai urutan file
 function bagiTahap(p){
   const semua=(p.soal||[]).filter(valid),peta=new Map(),lain=[];
@@ -526,10 +528,11 @@ function start(p,lv,t){
     return;
   }
   const sesi=ambilJeda(u,p,t);
-  let soal,salah,i,skor,nyawa,hint,detikSimpan=10,batasSimpan=10;
+  const awalTimer=q=>q&&q.tipe==='isian'?20:10;
+  let soal,salah,i,skor,nyawa,hint,detikSimpan=null,batasSimpan=null;
   if(sesi&&Array.isArray(sesi.soal)&&sesi.soal.length===semua.length&&sesi.i<sesi.soal.length&&sesi.nyawa>0){
     soal=sesi.soal;salah=sesi.salah||[];i=sesi.i;skor=sesi.skor;nyawa=sesi.nyawa;hint=sesi.hint;
-    detikSimpan=sesi.detik||10;batasSimpan=sesi.batas||10;
+    detikSimpan=sesi.detik??null;batasSimpan=sesi.batas??null;
     toast(`Melanjutkan dari soal ${i+1}`);
   }else{
     soal=shuffle(semua);salah=[];i=0;skor=0;nyawa=3;hint=3;
@@ -597,14 +600,30 @@ function start(p,lv,t){
       node('strong','',benar?'✅ Benar! +10 poin':'❌ Belum tepat',lembar);
       if(!benar)node('p','','Jawaban: \u2068'+kunci+'\u2069',lembar);
       if(s.penjelasan)node('p','',s.penjelasan,lembar).dir='auto';
-      const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;sisaDetik=10;sisaBatas=10;show()},'utama');lembar.append(lanjut);
+      const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;sisaDetik=null;sisaBatas=null;show()},'utama');lembar.append(lanjut);
       // popup menempel di bawah pilihan terakhir, tetapi tidak pernah melewati batas bawah layar
       const batasBawah=lembar.previousElementSibling.getBoundingClientRect().bottom+14;
       const maks=innerHeight-lembar.offsetHeight-20;
       lembar.style.top=Math.max(8,Math.min(batasBawah,maks))+'px';lembar.style.bottom='auto';
       if(batasBawah>maks)node('div','','').style.height=lembar.offsetHeight+'px';
     };
-    if(s.tipe==='susun'){
+    if(s.tipe==='isian'){
+      const inp=el('input');
+      inp.type='text';inp.dir='auto';inp.placeholder='Ketik jawaban di sini…';inp.autocomplete='off';
+      const cek=()=>{
+        if(!inp.value.trim())return inp.focus();
+        const bnr=cekIsian(s,inp.value);
+        inp.disabled=true;
+        done(bnr,s.jawaban);
+      };
+      inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();cek()}};
+      btn('Cek Jawaban',cek,'utama');
+      bantu=()=>{
+        const j=String(s.jawaban).trim();
+        el('p',`💡 Petunjuk: diawali "${j[0]}" (${j.length} huruf)`,'kartu').dir='auto';
+      };
+      setTimeout(()=>{try{inp.focus()}catch{}},120);
+    }else if(s.tipe==='susun'){
       const pick=[],out=el('p','…','q'),box=el('div','','chips');out.dir=box.dir='auto';
       shuffle(s.urutan).forEach(w=>{const b=document.createElement('button');b.textContent=w;box.append(b);
         b.onclick=()=>{b.disabled=true;pick.push(w);out.textContent=pick.join(' ');
@@ -631,7 +650,7 @@ function start(p,lv,t){
     tombolHint.disabled=!hint||!bantu;
     // timer: 10 detik; waktu habis memecahkan 1 nyawa lalu memberi 5 detik
     const kunci=s.tipe==='susun'?s.urutan.join(' '):s.tipe==='benar_salah'?(s.jawaban?'Benar':'Salah'):s.jawaban;
-    let detik=sisaDetik,batas=sisaBatas,angka=0;
+    const defT=awalTimer(s);let detik=sisaDetik??defT,batas=sisaBatas??defT,angka=0;
     const waktu=document.createElement('div'),isi=document.createElement('i'),label=document.createElement('b');
     waktu.className='waktu';waktu.append(isi,label);atas.after(waktu);
     const gambar=()=>{
