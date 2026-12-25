@@ -89,8 +89,8 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .atas button{width:auto;margin:0;padding:5px 12px;font-size:.95rem}
 .status{margin-left:auto;font-size:1.15rem;white-space:nowrap}
 .atas button.hint{border-color:var(--gold)}
-.lembar{position:fixed;z-index:15;left:0;right:0;bottom:0;max-width:480px;max-height:55vh;overflow:auto;margin:auto;padding:14px 18px calc(22px + env(safe-area-inset-bottom));text-align:center;background:var(--card);border-top:6px solid #1e8e5a;border-radius:22px 22px 0 0;box-shadow:0 -6px 24px #0004}
-.lembar.keliru{border-top-color:#b83a2d}
+.lembar{position:fixed;z-index:15;left:14px;right:14px;bottom:20px;max-width:452px;max-height:55vh;overflow:auto;margin:auto;padding:14px 18px;text-align:center;background:var(--card);border:3px solid #1e8e5a;border-radius:22px;box-shadow:0 6px 24px #0004}
+.lembar.keliru{border-color:#b83a2d}
 .lembar p{margin:6px 0}.lembar button{margin:10px 0 0}
 .waktu{position:relative;height:22px;margin:0 0 8px;background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden}
 .waktu i{position:absolute;inset:0 auto 0 0;background:var(--gold);transition:width .1s linear}
@@ -517,8 +517,11 @@ function start(p,lv,t){
       if(!benar)node('p','','Jawaban: \u2068'+kunci+'\u2069',lembar);
       if(s.penjelasan)node('p','',s.penjelasan,lembar).dir='auto';
       const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;show()},'utama');lembar.append(lanjut);
-      // ruang kosong agar pilihan jawaban tetap bisa digulir ke atas popup
-      node('div','','').style.height=lembar.offsetHeight+'px';
+      // popup menempel di bawah pilihan terakhir, tetapi tidak pernah melewati batas bawah layar
+      const batasBawah=lembar.previousElementSibling.getBoundingClientRect().bottom+14;
+      const maks=innerHeight-lembar.offsetHeight-20;
+      lembar.style.top=Math.max(8,Math.min(batasBawah,maks))+'px';lembar.style.bottom='auto';
+      if(batasBawah>maks)node('div','','').style.height=lembar.offsetHeight+'px';
     };
     if(s.tipe==='susun'){
       const pick=[],out=el('p','…','q'),box=el('div','','chips');out.dir=box.dir='auto';
