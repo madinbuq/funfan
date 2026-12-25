@@ -1,14 +1,29 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Main Kuis</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f5c4d">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:#f4efe4;--card:#fff;--ink:#17231f;--a:#0f5c4d}
-@media(prefers-color-scheme:dark){:root{--bg:#101815;--card:#1b2723;--ink:#eef4f1;--a:#3fae95}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
-main{max-width:480px;margin:auto;padding:20px}
-button{display:block;width:100%;margin:10px 0;padding:14px;border:2px solid var(--a);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
-.ok{background:#1e8e5a;color:#fff}.no{background:#c0392b;color:#fff}
-.q{font-size:1.25rem;font-weight:600}.chips button{display:inline-block;width:auto;margin:4px}
+:root{color-scheme:light dark;--bg:#eef3ea;--card:#fff;--ink:#14342b;--a:#0f5c4d;--gold:#d5a63a;--line:#cbdccf}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1f1a;--card:#16302a;--ink:#eaf3ee;--a:#1f7a66;--line:#2c4d43}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,Amiri,system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:16px 18px 40px}
+h1{margin:0 0 20px;padding:48px 16px 22px;text-align:center;background:var(--a);color:#fff;font-size:2rem;font-weight:800;border-radius:50% 50% 18px 18px/70px 70px 18px 18px;border-bottom:6px solid var(--gold)}
+small{display:block;font-weight:700;opacity:.75}
+progress{width:100%;height:10px;accent-color:var(--gold)}
+p{text-align:center}
+.q{margin:16px 0;padding:26px 18px;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;font:700 1.45rem/1.9 Nunito,Amiri,serif}
+button{display:block;width:100%;margin:12px 0;padding:14px 16px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-bottom-width:5px;border-radius:14px;font:700 1.1rem/1.7 Nunito,Amiri,sans-serif;cursor:pointer;white-space:pre-line}
+button:hover:enabled{border-color:var(--a)}
+button:active:enabled{transform:translateY(2px);border-bottom-width:3px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:disabled{cursor:default;opacity:.6}
+.menu{text-align:left;border-left:8px solid var(--gold)}
+.ok,.no{color:#fff;opacity:1!important}
+.ok{background:#1e8e5a;border-color:#146640}.no{background:#b83a2d;border-color:#85271e}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chips button{width:auto;margin:0;font-size:1.35rem}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -28,7 +43,7 @@ async function home(){
     const {paket}=await load('data/index.json');
     const list=(await Promise.all(paket.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
     app.textContent='';el('h1','Main Kuis');
-    list.forEach(p=>btn(`${p.judul} • ${p.soal.length} soal • terbaik ${read('skor-'+p.id)??0}`,()=>start(p)));
+    list.forEach(p=>btn(`${p.judul}\n${p.soal.length} soal, nilai terbaik ${read('skor-'+p.id)??0}`,()=>start(p),'menu'));
   }catch(e){app.textContent=e.message}
 }
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
@@ -42,7 +57,7 @@ function start(p){
       el('h1','Nilai: '+nilai);el('p',`${skor} dari ${soal.length} benar`);
       btn('Main lagi',()=>start(p));btn('Menu',home);return;
     }
-    const s=soal[i];el('small',`${p.judul} — ${i+1}/${soal.length}`);el('p',s.tanya,'q');
+    const s=soal[i];el('small',`${p.judul} — ${i+1}/${soal.length}`);const bar=el('progress');bar.max=soal.length;bar.value=i;el('p',s.tanya,'q').dir='auto';
     const done=(benar,kunci)=>{
       if(benar)skor++;
       app.querySelectorAll('button').forEach(b=>b.disabled=true);
@@ -50,7 +65,7 @@ function start(p){
       btn('Lanjut',()=>{i++;show()});
     };
     if(s.tipe==='susun'){
-      const pick=[],out=el('p','…','q'),box=el('div','','chips');
+      const pick=[],out=el('p','…','q'),box=el('div','','chips');out.dir=box.dir='auto';
       shuffle(s.urutan).forEach(w=>{const b=document.createElement('button');b.textContent=w;box.append(b);
         b.onclick=()=>{b.disabled=true;pick.push(w);out.textContent=pick.join(' ');
           if(pick.length===s.urutan.length)done(pick.join(' ')===s.urutan.join(' '),s.urutan.join(' '))}});
