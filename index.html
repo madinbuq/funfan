@@ -85,8 +85,42 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .orang .aksi:hover:enabled,.orang .aksi:focus-visible{opacity:1;background:var(--bg)}
 .orang .aksi.hapus:hover:enabled{background:#b83a2d18}
 .orang .aksi:active:enabled{translate:none;opacity:1}
-.status{margin:6px 0;font-weight:800;font-size:1.2rem}
-button.hint{border-color:var(--gold)}
+.atas{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.atas button{width:auto;margin:0;padding:5px 12px;font-size:.95rem}
+.status{margin-left:auto;font-size:1.15rem;white-space:nowrap}
+.atas button.hint{border-color:var(--gold)}
+.lembar{position:fixed;z-index:15;left:0;right:0;bottom:0;max-width:480px;max-height:55vh;overflow:auto;margin:auto;padding:14px 18px calc(22px + env(safe-area-inset-bottom));text-align:center;background:var(--card);border-top:6px solid #1e8e5a;border-radius:22px 22px 0 0;box-shadow:0 -6px 24px #0004}
+.lembar.keliru{border-top-color:#b83a2d}
+.lembar p{margin:6px 0}.lembar button{margin:10px 0 0}
+.waktu{position:relative;height:22px;margin:0 0 8px;background:var(--card);border:2px solid var(--line);border-radius:12px;overflow:hidden}
+.waktu i{position:absolute;inset:0 auto 0 0;background:var(--gold);transition:width .1s linear}
+.waktu b{position:relative;display:block;text-align:center;font-size:.8rem;line-height:18px;color:var(--ink)}
+.waktu.genting{border-color:#d32f2f;animation:denyut .5s infinite}.waktu.genting i{background:#e53935}
+.efek{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;color:#fff;text-shadow:0 2px 8px #000}
+.efek strong{font-size:1.5rem}
+.efek .ikon{position:relative;width:180px;height:180px;font-size:120px;line-height:180px;text-align:center}
+.efek .ikon i{position:absolute;inset:0;font-style:normal}
+.pecah{background:radial-gradient(circle,#0000 25%,#c00000cc);animation:kilat .9s forwards}
+.pecah .ikon i:first-child{clip-path:polygon(0 0,55% 0,42% 35%,58% 55%,45% 100%,0 100%);animation:belahKiri .9s forwards}
+.pecah .ikon i:last-child{clip-path:polygon(55% 0,100% 0,100% 100%,45% 100%,58% 55%,42% 35%);animation:belahKanan .9s forwards}
+.tamat{pointer-events:auto;background:#0b0000f2;animation:gelap .5s}
+.tamat .ikon i:last-child{display:none}
+.tamat .ikon{animation:hantam .8s cubic-bezier(.2,1.6,.4,1)}
+.tamat strong{font-size:3rem;font-weight:800;color:#ff3b30;letter-spacing:4px;animation:hantam .7s .25s both,denyut .8s 1s infinite}
+.guncang{animation:guncang .45s}
+@keyframes guncang{20%,60%{translate:-12px 0}40%,80%{translate:12px 0}}
+@keyframes kilat{0%{opacity:0}12%{opacity:1}75%{opacity:1}100%{opacity:0}}
+@keyframes belahKiri{0%{transform:scale(.4)}30%{transform:scale(1.2)}100%{transform:translate(-55px,70px) rotate(-35deg)}}
+@keyframes belahKanan{0%{transform:scale(.4)}30%{transform:scale(1.2)}100%{transform:translate(55px,70px) rotate(35deg)}}
+@keyframes denyut{50%{transform:scale(1.04)}}
+@keyframes gelap{from{opacity:0}}
+@keyframes hantam{from{transform:scale(4);opacity:0}}
+@media(prefers-reduced-motion:reduce){.efek *,.guncang,.waktu{animation:none!important}}
+.rapor{display:flex;flex-direction:column;gap:2px;text-align:center}.rapor strong{font-size:1.8rem;color:var(--a)}
+.peta{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.peta button{margin:0;padding:6px 0;min-height:56px;line-height:1.2}
+.peta .lewat{background:var(--a);border-color:var(--gold);color:#fff}
+.catat{white-space:pre-line;font-size:.9rem}
 </style></head><body><main id="app">Memuat…</main>
 <script>
 const app=document.getElementById('app');
@@ -113,7 +147,8 @@ const simpan=()=>save('profil',db);
 const bintang=n=>n>=90?3:n>=70?2:n>=50?1:0;
 const totalBintang=p=>Object.values(p.best).reduce((a,n)=>a+bintang(n),0);
 const LENCANA=[['🌱','Langkah pertama',p=>p.main>=1],['🔥','Main 10 kali',p=>p.main>=10],['💯','Nilai sempurna',p=>Object.values(p.best).includes(100)],['🏆','Raih 500 poin',p=>p.poin>=500]];
-const bersih=()=>{document.querySelector('.dock')?.setAttribute('hidden','');app.textContent='';scrollTo(0,0)};
+let jam,jeda;
+const bersih=()=>{clearInterval(jam);clearTimeout(jeda);document.querySelectorAll('.efek').forEach(e=>e.remove());document.querySelector('.dock')?.setAttribute('hidden','');app.textContent='';scrollTo(0,0)};
 
 function profil(ubah){
   bersih();if(me())menu('profil');
@@ -314,7 +349,7 @@ function kepala(u){
 }
 async function data(){
   const idx=await load('data/index.json');
-  const lv=idx.level||[{nomor:1,pelajaran:idx.paket||[]}];
+  const lv=idx.tahap||idx.level||[{nomor:1,pelajaran:idx.paket||[]}];
   return {info:idx.info||[],level:[1,2,3,4,5,6].map(n=>({nomor:n,pelajaran:lv.find(x=>x.nomor===n)?.pelajaran||[]}))};
 }
 const WARNA=['#3d9b12','#e8702a','#2487d6','#c98d00','#d94367','#7d52e0'];
@@ -326,9 +361,9 @@ async function home(){
     [[u.poin,'Poin'],[totalBintang(u),'Bintang'],[u.main,'Kali main'],[nilai.length?Math.round(nilai.reduce((a,b)=>a+b,0)/nilai.length):0,'Rata-rata']]
       .forEach(([v,t])=>{const c=node('div','','',kpi);node('b','',v,c);node('small','',t,c)});
     d.info.forEach(t=>node('p','info','📣 '+t));
-    node('h2','','Pilih level');const g=node('div','grid','');
+    node('h2','','Pilih tahap');const g=node('div','grid','');
     d.level.forEach((l,i)=>{const b=node('button','ubin','',g);b.style.background=WARNA[i];
-      node('span','',l.nomor,b);node('b','','Level '+l.nomor,b);node('small','',l.pelajaran.length?l.pelajaran.length+' pelajaran':'Segera hadir',b);
+      node('span','',l.nomor,b);node('b','','Tahap '+l.nomor,b);node('small','',l.pelajaran.length?l.pelajaran.length+' pelajaran':'Segera hadir',b);
       b.onclick=()=>bukaLevel(l.nomor)});
   }catch(e){app.textContent=e.message}
 }
@@ -337,45 +372,76 @@ async function bukaLevel(n){
   try{
     const d=await data(),files=d.level[n-1].pelajaran;
     const list=(await Promise.all(files.map(f=>load('data/'+f).catch(()=>null)))).filter(Boolean);
-    bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua level').onclick=home;
-    node('h2','','Level '+n+': mau belajar apa?');const g=node('div','grid','');
+    bersih();menu('beranda');kepala(u);layar(2,home);node('button','keluar','‹ Semua tahap').onclick=home;
+    node('h2','','Tahap '+n+': mau belajar apa?');const g=node('div','grid','');
     list.forEach((p,i)=>{const b=node('button','ubin','',g),skor=u.best[p.id]??0;b.style.background=p.warna||WARNA[i%6];
       node('span','',p.ikon||'📘',b);node('b','',p.judul,b);node('small','','★'.repeat(bintang(skor))+'☆'.repeat(3-bintang(skor)),b);
-      b.onclick=()=>start(p,n)});
-    if(!list.length)node('p','kartu','Pelajaran level ini segera hadir.');
+      const tot=bagiTahap(p).length;node('small','',`Level ${Math.min(lulus(u,p),tot)}/${tot}`,b);
+      b.onclick=()=>layarTahap(p,n)});
+    if(!list.length)node('p','kartu','Pelajaran tahap ini segera hadir.');
   }catch(e){
     bersih();menu('beranda');kepala(u);layar(2,home);
-    node('button','keluar','‹ Semua level').onclick=home;
+    node('button','keluar','‹ Semua tahap').onclick=home;
     node('p','kartu',e.message||'Gagal memuat pelajaran.');
   }
 }
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
-const bacaAntrean=()=>read('antrean_soal')||{};
-const simpanAntrean=v=>save('antrean_soal',v);
-function ambilSoalAntiRepeat(u,p,semua,jumlah=10){
-  if(semua.length<=jumlah)return{soal:shuffle(semua),sisa:[]};
-  const key=`${u.id}__${p.id}`;
-  const validTanya=new Set(semua.map(s=>s.tanya));
-  const peta=new Map(semua.map(s=>[s.tanya,s]));
-  let antrean=(bacaAntrean()[key]||[]).filter(t=>validTanya.has(t));
-  if(!antrean.length)antrean=shuffle(semua.map(s=>s.tanya));
-  const pilih=[];
-  while(pilih.length<jumlah&&antrean.length){
-    pilih.push(antrean.shift());
-  }
-  if(pilih.length<jumlah){
-    const sudah=new Set(pilih);
-    antrean=shuffle(semua.map(s=>s.tanya)).filter(t=>!sudah.has(t));
-    while(pilih.length<jumlah&&antrean.length){
-      pilih.push(antrean.shift());
-    }
-  }
-  return{soal:pilih.map(t=>peta.get(t)).filter(Boolean),sisa:antrean};
+// Level bersifat tetap: ikut "level" di JSON; soal tanpa "level" dibagi per 10 sesuai urutan file
+function bagiTahap(p){
+  const semua=(p.soal||[]).filter(valid),peta=new Map(),lain=[];
+  semua.forEach(s=>{const k=s.level??s.tahap;Number.isInteger(k)&&k>0?peta.set(k,[...(peta.get(k)||[]),s]):lain.push(s)});
+  const hasil=[...peta.keys()].sort((a,b)=>a-b).map(k=>peta.get(k));
+  for(let i=0;i<lain.length;i+=10)hasil.push(lain.slice(i,i+10));
+  return hasil;
 }
-function start(p,lv){
+const lulus=(u,p)=>u.tahap?.[p.id]||0;
+function layarTahap(p,lv){
   const u=me();if(!u)return profil();
-  const balik=()=>bukaLevel(lv);layar(3,balik);
-  const semua=(p.soal||[]).filter(valid);
+  const tahap=bagiTahap(p),total=tahap.length,sudah=Math.min(lulus(u,p),total),kini=Math.min(sudah+1,total);
+  bersih();menu('beranda');layar(3,()=>bukaLevel(lv));
+  node('button','keluar','‹ Pelajaran').onclick=()=>bukaLevel(lv);
+  if(!total){node('p','kartu','Belum ada soal valid di pelajaran ini.');return}
+  const riwayat=(u.riwayat||[]).filter(r=>r.id===p.id);
+  const k=node('div','kartu rapor','');
+  node('b','',`${u.avatar} ${u.nama}`,k);node('span','',p.judul,k);
+  node('strong','',sudah===total?`Tamat ${total} level 🎉`:`Level ${kini} dari ${total}`,k);
+  node('span','',`Lulus ${sudah} level • Nilai terbaik ${u.best[p.id]??0} • Total ${u.poin} poin`,k);
+  node('button','utama',`▶ Main Level ${kini}`).onclick=()=>start(p,lv,kini);
+  node('h2','','Peta level');const g=node('div','peta','');
+  tahap.forEach((_,i)=>{const n=i+1,b=node('button',n<=sudah?'lewat':'',n<=sudah?`${n}\n${u.nilaiTahap?.[p.id]?.[n]??''}`:n===kini?String(n):'🔒',g);
+    b.disabled=n>kini;b.setAttribute('aria-label','Level '+n);b.onclick=()=>start(p,lv,n)});
+  node('h2','','Riwayat');
+  if(!riwayat.length)node('p','kartu','Belum ada riwayat.');
+  riwayat.slice(0,20).forEach(r=>node('p','kartu catat',`Level ${r.tahap}, percobaan ke-${r.ke}: nilai ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'✅ Lulus':'💀 Game over'}\n${new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})}`));
+}
+function desis(dari,ke,lama,keras){
+  if(!atur.suara)return;
+  try{audio=audio||new AudioContext();audio.resume();const o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;
+    o.type='sawtooth';o.frequency.setValueAtTime(dari,t);o.frequency.exponentialRampToValueAtTime(ke,t+lama);
+    g.gain.setValueAtTime(keras,t);g.gain.exponentialRampToValueAtTime(.001,t+lama);o.connect(g).connect(audio.destination);o.start(t);o.stop(t+lama)}catch{}
+}
+function efek(kelas,ikon,teks,lama){
+  const e=document.createElement('div');e.className='efek '+kelas;e.setAttribute('role','alert');
+  const b=document.createElement('div');b.className='ikon';b.dataset.ikon=ikon;
+  b.append(document.createElement('i'),document.createElement('i'));[...b.children].forEach(x=>x.textContent=ikon);
+  const t=document.createElement('strong');t.textContent=teks;e.append(b,t);document.body.append(e);setTimeout(()=>e.remove(),lama);
+}
+function pecah(teks){
+  efek('pecah','❤️',teks,900);desis(900,60,.45,.3);
+  if(atur.getar&&navigator.vibrate)navigator.vibrate([120,60,260]);
+  const q=app.querySelector('.q');if(q){q.classList.remove('guncang');void q.offsetWidth;q.classList.add('guncang')}
+}
+function gameOver(lanjut){
+  jeda=setTimeout(()=>{
+    efek('tamat','💀','GAME OVER',2400);desis(220,35,2,.35);
+    if(atur.getar&&navigator.vibrate)navigator.vibrate([300,100,300,100,600]);
+    jeda=setTimeout(lanjut,2300);
+  },900);
+}
+function start(p,lv,t){
+  const u=me();if(!u)return profil();
+  const balik=()=>layarTahap(p,lv);layar(4,balik);
+  const tahap=bagiTahap(p),semua=tahap[t-1]||[];
   if(!semua.length){
     bersih();
     el('h1',p.judul);
@@ -383,29 +449,43 @@ function start(p,lv){
     btn('Kembali ke pelajaran',balik,'utama');
     return;
   }
-  const {soal,sisa}=ambilSoalAntiRepeat(u,p,semua,10),salah=[];let i=0,skor=0,nyawa=3,hint=3;
+  const soal=shuffle(semua),salah=[];let i=0,skor=0,nyawa=3,hint=3;
   function show(){
     bersih();
     if(i===soal.length||nyawa===0){
       const aktif=me(),nilai=Math.round(skor/soal.length*100);
-      aktif.poin+=skor*10;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);simpan();
-      el('h1',nyawa?`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`:`💔\nNyawa habis\nNilai ${nilai}`);
+      aktif.poin+=skor*10;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);
+      const berhasil=nyawa>0;
+      if(berhasil){
+        (aktif.tahap??={})[p.id]=Math.max(lulus(aktif,p),t);
+        const n=((aktif.nilaiTahap??={})[p.id]??={});n[t]=Math.max(nilai,n[t]??0);
+      }
+      const ke=((aktif.coba??={})[p.id+'#'+t]=(aktif.coba[p.id+'#'+t]||0)+1);
+      aktif.riwayat=[{id:p.id,tahap:t,ke,nilai,benar:skor,jml:soal.length,lulus:berhasil,waktu:Date.now()},...(aktif.riwayat||[])].slice(0,200);
+      simpan();
+      el('h1',nyawa?`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`:`💀\nGame Over\nNilai ${nilai}`);
+      el('p',`${p.judul}, Level ${t} dari ${tahap.length}, percobaan ke-${ke}`,'kartu');
       el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
       if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
-      btn('Main lagi',()=>start(p,lv),'utama');btn('Kembali ke pelajaran',balik);return;
+      const next=berhasil&&t<tahap.length?t+1:t;
+      btn(next>t?`Lanjut ke Level ${next}`:`Ulangi Level ${t}`,()=>start(p,lv,next),'utama');btn('Lihat peta & riwayat',balik);return;
     }
-    const s=soal[i];btn('✕ Keluar',balik,'keluar');el('small',`${p.judul}, soal ${i+1} dari ${soal.length}`);
-    const bar=el('progress');bar.max=soal.length;bar.value=i;const status=el('p','','status'),tampil=()=>status.textContent=`${'❤️'.repeat(nyawa)}${'🤍'.repeat(3-nyawa)}   💡 ${hint}`;tampil();
+    const s=soal[i];const atas=el('div','','atas');atas.append(btn('✕ Keluar',balik,'keluar'));const status=node('span','status','',atas);el('small',`${p.judul} • Level ${t} • soal ${i+1} dari ${soal.length}`);
+    const bar=el('progress');bar.max=soal.length;bar.value=i;let bantu=null,tombolHint=null;
+    const tampil=()=>{status.textContent='❤️'.repeat(nyawa)+'🤍'.repeat(3-nyawa);if(tombolHint)tombolHint.textContent='💡 '+hint};tampil();
     el('p',s.tanya,'q').dir='auto';
-    let bantu=null,tombolHint=null;
     const done=(benar,kunci)=>{
-      bunyi(benar);if(benar)skor++;else{nyawa--;salah.push(`${s.tanya}\nJawaban: ${kunci}`)}
+      clearInterval(jam);if(benar){bunyi(true);skor++}else{nyawa--;salah.push(`${s.tanya}\nJawaban: ${kunci}`);pecah(nyawa?'Nyawa pecah!':'Nyawa habis!')}
       tampil();
-      // soal yang sudah dijawab langsung dianggap terpakai
-      if(semua.length>10){const a=bacaAntrean();a[`${u.id}__${p.id}`]=soal.slice(i+1).map(x=>x.tanya).concat(sisa);simpanAntrean(a)}
       app.querySelectorAll('button:not(.keluar)').forEach(b=>b.disabled=true);
-      el('p',benar?'✅ Benar! +10 poin':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
-      btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;show()},'utama');
+      if(!nyawa)return gameOver(show);
+      const lembar=el('div','',benar?'lembar':'lembar keliru');lembar.setAttribute('role','status');
+      node('strong','',benar?'✅ Benar! +10 poin':'❌ Belum tepat',lembar);
+      if(!benar)node('p','','Jawaban: \u2068'+kunci+'\u2069',lembar);
+      if(s.penjelasan)node('p','',s.penjelasan,lembar).dir='auto';
+      const lanjut=btn(nyawa?'Lanjut':'Lihat hasil',()=>{i++;show()},'utama');lembar.append(lanjut);
+      // ruang kosong agar pilihan jawaban tetap bisa digulir ke atas popup
+      node('div','','').style.height=lembar.offsetHeight+'px';
     };
     if(s.tipe==='susun'){
       const pick=[],out=el('p','…','q'),box=el('div','','chips');out.dir=box.dir='auto';
@@ -426,11 +506,31 @@ function start(p,lv){
       if(!bs&&opsi.length>2)bantu=()=>shuffle(opsi.filter(([v])=>v!==s.jawaban)).slice(0,opsi.length-2).forEach(([,b])=>b.disabled=true);
     }
     if(s.petunjuk)bantu=()=>el('p','💡 '+s.petunjuk,'kartu').dir='auto';
-    tombolHint=btn(bantu?`💡 Pakai hint (${hint})`:'💡 Hint tidak tersedia',()=>{
+    tombolHint=btn('💡 '+hint,()=>{
       if(!hint||!bantu)return;
       hint--;tombolHint.disabled=true;tampil();bantu();
     },'hint');
+    atas.append(tombolHint);tombolHint.setAttribute('aria-label','Pakai hint');
     tombolHint.disabled=!hint||!bantu;
+    // timer: 10 detik; waktu habis memecahkan 1 nyawa lalu memberi 5 detik
+    const kunci=s.tipe==='susun'?s.urutan.join(' '):s.tipe==='benar_salah'?(s.jawaban?'Benar':'Salah'):s.jawaban;
+    let detik=10,batas=10,angka=0;
+    const waktu=document.createElement('div'),isi=document.createElement('i'),label=document.createElement('b');
+    waktu.className='waktu';waktu.append(isi,label);atas.after(waktu);
+    const gambar=()=>{
+      const n=Math.ceil(detik-.001);isi.style.width=detik/batas*100+'%';label.textContent='⏱ '+n;
+      waktu.classList.toggle('genting',n<=3);if(n!==angka){if(n<=3&&n>0)desis(1100,900,.08,.15);angka=n}
+    };
+    gambar();
+    jam=setInterval(()=>{
+      if(document.hidden)return;
+      detik-=.1;
+      if(detik<=.001){
+        if(nyawa===1){detik=0;gambar();return done(false,kunci)}
+        nyawa--;tampil();pecah('Waktu habis! +5 detik');detik=batas=5;
+      }
+      gambar();
+    },100);
   }
   show();
 }
