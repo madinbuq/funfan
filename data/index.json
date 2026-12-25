@@ -1,1 +1,34 @@
-{"paket":["nahwu.json","quran.json"]}
+{
+ "info": [
+  "Selamat datang! Ayo kumpulkan bintang di setiap pelajaran."
+ ],
+ "level": [
+  {
+   "nomor": 1,
+   "pelajaran": [
+    "nahwu.json",
+    "quran.json"
+   ]
+  },
+  {
+   "nomor": 2,
+   "pelajaran": []
+  },
+  {
+   "nomor": 3,
+   "pelajaran": []
+  },
+  {
+   "nomor": 4,
+   "pelajaran": []
+  },
+  {
+   "nomor": 5,
+   "pelajaran": []
+  },
+  {
+   "nomor": 6,
+   "pelajaran": []
+  }
+ ]
+}

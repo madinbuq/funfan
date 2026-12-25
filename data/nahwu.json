@@ -1,5 +1,33 @@
-{"id":"nahwu","judul":"Nahwu Dasar","soal":[
- {"tipe":"pilihan","tanya":"Manakah yang termasuk huruf jar?","pilihan":["مِنْ","كَتَبَ","بَيْتٌ"],"jawaban":"مِنْ","penjelasan":"مِنْ berarti 'dari'."},
- {"tipe":"benar_salah","tanya":"كَتَبَ adalah fi'il.","jawaban":true},
- {"tipe":"susun","tanya":"Susun: 'Aku pergi ke masjid'","urutan":["ذَهَبْتُ","إِلَى","الْمَسْجِدِ"]}
-]}
+{
+ "id": "nahwu",
+ "judul": "Nahwu Dasar",
+ "soal": [
+  {
+   "tipe": "pilihan",
+   "tanya": "Manakah yang termasuk huruf jar?",
+   "pilihan": [
+    "مِنْ",
+    "كَتَبَ",
+    "بَيْتٌ"
+   ],
+   "jawaban": "مِنْ",
+   "penjelasan": "مِنْ berarti 'dari'."
+  },
+  {
+   "tipe": "benar_salah",
+   "tanya": "كَتَبَ adalah fi'il.",
+   "jawaban": true
+  },
+  {
+   "tipe": "susun",
+   "tanya": "Susun: 'Aku pergi ke masjid'",
+   "urutan": [
+    "ذَهَبْتُ",
+    "إِلَى",
+    "الْمَسْجِدِ"
+   ]
+  }
+ ],
+ "ikon": "✏️",
+ "warna": "#e8702a"
+}
