@@ -348,32 +348,59 @@ async function bukaLevel(n){
   }
 }
 const valid=s=>s.tipe==='susun'?Array.isArray(s.urutan):s.tipe==='benar_salah'?typeof s.jawaban==='boolean':Array.isArray(s.pilihan)&&s.pilihan.includes(s.jawaban);
+const bacaAntrean=()=>read('antrean_soal')||{};
+const simpanAntrean=v=>save('antrean_soal',v);
+function ambilSoalAntiRepeat(u,p,semua,jumlah=10){
+  if(semua.length<=jumlah)return{soal:shuffle(semua),sisa:[]};
+  const key=`${u.id}__${p.id}`;
+  const validTanya=new Set(semua.map(s=>s.tanya));
+  const peta=new Map(semua.map(s=>[s.tanya,s]));
+  let antrean=(bacaAntrean()[key]||[]).filter(t=>validTanya.has(t));
+  if(!antrean.length)antrean=shuffle(semua.map(s=>s.tanya));
+  const pilih=[];
+  while(pilih.length<jumlah&&antrean.length){
+    pilih.push(antrean.shift());
+  }
+  if(pilih.length<jumlah){
+    const sudah=new Set(pilih);
+    antrean=shuffle(semua.map(s=>s.tanya)).filter(t=>!sudah.has(t));
+    while(pilih.length<jumlah&&antrean.length){
+      pilih.push(antrean.shift());
+    }
+  }
+  return{soal:pilih.map(t=>peta.get(t)).filter(Boolean),sisa:antrean};
+}
 function start(p,lv){
+  const u=me();if(!u)return profil();
   const balik=()=>bukaLevel(lv);layar(3,balik);
-  const soal=shuffle((p.soal||[]).filter(valid)).slice(0,10),salah=[];let i=0,skor=0;
-  if(!soal.length){
+  const semua=(p.soal||[]).filter(valid);
+  if(!semua.length){
     bersih();
     el('h1',p.judul);
     el('p','Belum ada soal valid di pelajaran ini.','kartu');
     btn('Kembali ke pelajaran',balik,'utama');
     return;
   }
+  const {soal,sisa}=ambilSoalAntiRepeat(u,p,semua,10),salah=[];let i=0,skor=0;
   function show(){
     bersih();
     if(i===soal.length){
-      const u=me(),nilai=Math.round(skor/soal.length*100);
-      u.poin+=skor*10;u.main++;u.best[p.id]=Math.max(nilai,u.best[p.id]??0);simpan();
-      el('h1',`${'⭐'.repeat(bintang(nilai))||'💪'}
-Nilai ${nilai}`);
-      el('p',`${u.avatar} ${u.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
+      const aktif=me(),nilai=Math.round(skor/soal.length*100);
+      aktif.poin+=skor*10;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);simpan();
+      if(semua.length>10){
+        const semuaAntrean=bacaAntrean();
+        semuaAntrean[`${aktif.id}__${p.id}`]=sisa;
+        simpanAntrean(semuaAntrean);
+      }
+      el('h1',`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`);
+      el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
       if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
       btn('Main lagi',()=>start(p,lv),'utama');btn('Kembali ke pelajaran',balik);return;
     }
     const s=soal[i];btn('✕ Keluar',balik,'keluar');el('small',`${p.judul}, soal ${i+1} dari ${soal.length}`);
     const bar=el('progress');bar.max=soal.length;bar.value=i;el('p',s.tanya,'q').dir='auto';
     const done=(benar,kunci)=>{
-      bunyi(benar);if(benar)skor++;else salah.push(`${s.tanya}
-Jawaban: ${kunci}`);
+      bunyi(benar);if(benar)skor++;else salah.push(`${s.tanya}\nJawaban: ${kunci}`);
       app.querySelectorAll('button:not(.keluar)').forEach(b=>b.disabled=true);
       el('p',benar?'✅ Benar! +10 poin':'❌ Jawaban: '+kunci);if(s.penjelasan)el('p',s.penjelasan);
       btn('Lanjut',()=>{i++;show()},'utama');

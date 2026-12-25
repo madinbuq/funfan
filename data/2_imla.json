@@ -78,12 +78,12 @@
       "tipe": "pilihan",
       "tanya": "Huruf 'v' pada tulisan Pegon ditulis…",
       "pilihan": [
-        "ۏ",
+        "ق",
         "ڤ",
         "ف"
       ],
-      "jawaban": "ۏ",
-      "penjelasan": "Pada mode Pegon: v → ۏ, p → ڤ, f → ف."
+      "jawaban": "ف",
+      "penjelasan": "Pada mode Pegon: v → ف, p → ڤ, f → ف."
     },
     {
       "tipe": "pilihan",
