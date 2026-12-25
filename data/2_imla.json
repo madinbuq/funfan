@@ -7,1022 +7,1207 @@
     {
       "level": 1,
       "tipe": "benar_salah",
-      "tanya": "\"susi\" ditulis Pegon ⁨سوسي⁩",
+      "tanya": "Huruf Pegon untuk bunyi 'c' ditulis چ.",
+      "jawaban": true,
+      "penjelasan": "'c' dan 'ch' sama-sama ditulis چ."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'p' dalam Pegon ditulis sama seperti 'f' (ف).",
+      "jawaban": false,
+      "penjelasan": "'p' ditulis ڤ (titik tiga), sedangkan 'f' ditulis ف."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Angka Arab untuk '3' adalah ٣.",
       "jawaban": true
     },
     {
       "level": 1,
       "tipe": "benar_salah",
-      "tanya": "\"budi\" ditulis Pegon ⁨بيدي⁩",
+      "tanya": "Kata 'susi' dalam Pegon ditulis ⁨سيسي⁩.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨بودي⁩"
-    },
-    {
-      "level": 1,
-      "tipe": "benar_salah",
-      "tanya": "\"mama\" ditulis Pegon ⁨ماما⁩",
-      "jawaban": true
-    },
-    {
-      "level": 1,
-      "tipe": "benar_salah",
-      "tanya": "\"ular\" ditulis Pegon ⁨أيلار⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨أولار⁩"
-    },
-    {
-      "level": 1,
-      "tipe": "benar_salah",
-      "tanya": "\"ikan\" ditulis Pegon ⁨إيكان⁩",
-      "jawaban": true
-    },
-    {
-      "level": 1,
-      "tipe": "benar_salah",
-      "tanya": "\"bola\" ditulis Pegon ⁨بولي⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨بولا⁩"
+      "penjelasan": "Yang benar ⁨سوسي⁩ (s+u+s+i)."
     },
     {
       "level": 1,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ani\" adalah…",
+      "tanya": "Huruf Pegon untuk bunyi 'g' adalah…",
       "pilihan": [
-        "أني",
-        "أتي",
-        "أوني",
-        "إيني"
+        "كٜ",
+        "چ",
+        "ڠ"
       ],
-      "jawaban": "أني"
+      "jawaban": "كٜ",
+      "penjelasan": "g → كٜ, c → چ, ng → ڠ."
     },
     {
       "level": 1,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"susi\" adalah…",
+      "tanya": "Angka Arab untuk '7' adalah…",
       "pilihan": [
-        "سوسي",
-        "سيسي",
-        "شوسي"
+        "٧",
+        "٨",
+        "٦"
       ],
-      "jawaban": "سوسي"
+      "jawaban": "٧"
     },
     {
       "level": 1,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"umar\" adalah…",
-      "pilihan": [
-        "أومار",
-        "ومار",
-        "أونار",
-        "أومير"
-      ],
-      "jawaban": "أومار"
-    },
-    {
-      "level": 1,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"budi\" adalah…",
+      "tanya": "Tulisan Pegon yang benar untuk 'budi' adalah…",
       "pilihan": [
         "بودي",
-        "بوذي",
+        "بيدي",
         "ڤودي"
       ],
       "jawaban": "بودي"
     },
     {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Huruf Pegon untuk bunyi 'ng' adalah…",
+      "pilihan": [
+        "ڠ",
+        "يٜ",
+        "كٜ",
+        "ف"
+      ],
+      "jawaban": "ڠ"
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Angka '123' ditulis dalam angka Arab menjadi…",
+      "pilihan": [
+        "١٢٣",
+        "٣٢١",
+        "١٣٢",
+        "٢١٣"
+      ],
+      "jawaban": "١٢٣"
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon yang benar untuk 'tisu' adalah…",
+      "pilihan": [
+        "تيسو",
+        "طيسو",
+        "تاسو",
+        "تيسي"
+      ],
+      "jawaban": "تيسو"
+    },
+    {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "\"gula\" ditulis Pegon ⁨كٜولا⁩",
+      "tanya": "Huruf Pegon untuk bunyi 'ny' ditulis يٜ.",
       "jawaban": true
     },
     {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "\"pêta\" ditulis Pegon ⁨فَيْتا⁩",
+      "tanya": "Vokal 'a' di awal kata Pegon ditulis ا tanpa hamzah.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨ڤَيْتا⁩"
+      "penjelasan": "Di awal kata, vokal 'a' ditulis أ."
     },
     {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "\"cabut\" ditulis Pegon ⁨چابوت⁩",
+      "tanya": "Angka Arab untuk '0' adalah ٠ (titik).",
       "jawaban": true
     },
     {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "\"bapak\" ditulis Pegon ⁨بيڤاك⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨باڤاك⁩"
-    },
-    {
-      "level": 2,
-      "tipe": "benar_salah",
-      "tanya": "\"adik\" ditulis Pegon ⁨أديك⁩",
+      "tanya": "Kata 'kopi' dalam Pegon ditulis ⁨كوڤي⁩.",
       "jawaban": true
     },
     {
       "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Huruf Pegon untuk bunyi 'v' adalah…",
+      "pilihan": [
+        "ۏ",
+        "ڤ",
+        "ف"
+      ],
+      "jawaban": "ۏ"
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Vokal 'i' di awal kata ditulis…",
+      "pilihan": [
+        "إي",
+        "ي",
+        "أ"
+      ],
+      "jawaban": "إي"
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Angka Arab untuk '405' adalah…",
+      "pilihan": [
+        "٤٠٥",
+        "٤٥٠",
+        "٥٠٤"
+      ],
+      "jawaban": "٤٠٥"
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon yang benar untuk 'laku' adalah…",
+      "pilihan": [
+        "لاكو",
+        "لوكو",
+        "لاقي",
+        "راکو"
+      ],
+      "jawaban": "لاكو"
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon yang benar untuk 'baru' adalah…",
+      "pilihan": [
+        "بارو",
+        "ڤارو",
+        "بازو",
+        "بيرو"
+      ],
+      "jawaban": "بارو"
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨راڤي⁩ adalah…",
+      "pilihan": [
+        "rapi",
+        "rafi",
+        "rabi",
+        "rapii"
+      ],
+      "jawaban": "rapi"
+    },
+    {
+      "level": 3,
       "tipe": "benar_salah",
-      "tanya": "\"kaki\" ditulis Pegon ⁨كاكو⁩",
+      "tanya": "Vokal 'o' awal ditulis kombinasi hamzah fathah + wawu (أَوْ), berbeda dari 'u' awal (أُو).",
+      "jawaban": true,
+      "penjelasan": "o awal → أَوْ (bunyi 'aw/o', mis. أَوْبات), sedangkan u awal → أُو (mis. أُولار)."
+    },
+    {
+      "level": 3,
+      "tipe": "benar_salah",
+      "tanya": "Angka Arab '٥' dibaca 4.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨كاكي⁩"
-    },
-    {
-      "level": 2,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ikan\" adalah…",
-      "pilihan": [
-        "إيكان",
-        "إيكون",
-        "إيكات",
-        "إوكان"
-      ],
-      "jawaban": "إيكان"
-    },
-    {
-      "level": 2,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"nama\" adalah…",
-      "pilihan": [
-        "ناما",
-        "نوما",
-        "نيما"
-      ],
-      "jawaban": "ناما"
-    },
-    {
-      "level": 2,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ular\" adalah…",
-      "pilihan": [
-        "أولار",
-        "ولار",
-        "إيولار",
-        "اولار"
-      ],
-      "jawaban": "أولار"
-    },
-    {
-      "level": 2,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"obat\" adalah…",
-      "pilihan": [
-        "أوبات",
-        "إيوبات",
-        "أوبيت",
-        "وبات"
-      ],
-      "jawaban": "أوبات"
+      "penjelasan": "٥ dibaca 5, sedangkan 4 adalah ٤."
     },
     {
       "level": 3,
       "tipe": "benar_salah",
-      "tanya": "\"nasi\" ditulis Pegon ⁨ناسي⁩",
-      "jawaban": true
-    },
-    {
-      "level": 3,
-      "tipe": "benar_salah",
-      "tanya": "\"roti\" ditulis Pegon ⁨زوتي⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨روتي⁩"
-    },
-    {
-      "level": 3,
-      "tipe": "benar_salah",
-      "tanya": "\"jamu\" ditulis Pegon ⁨جامو⁩",
-      "jawaban": true
-    },
-    {
-      "level": 3,
-      "tipe": "benar_salah",
-      "tanya": "\"domba\" ditulis Pegon ⁨دومبو⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨دومبا⁩"
-    },
-    {
-      "level": 3,
-      "tipe": "benar_salah",
-      "tanya": "\"sungu\" ditulis Pegon ⁨سوڠو⁩",
+      "tanya": "Huruf 'dh' (da tebal Jawa) ditulis ڊ.",
       "jawaban": true
     },
     {
       "level": 3,
       "tipe": "benar_salah",
-      "tanya": "\"monyêt\" ditulis Pegon ⁨مونيَيْت⁩",
+      "tanya": "Kata 'kota' dalam Pegon ditulis ⁨كوتا⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Huruf Pegon untuk bunyi 'x' adalah…",
+      "pilihan": [
+        "كس",
+        "كز",
+        "خس"
+      ],
+      "jawaban": "كس"
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Angka Arab '٦٧٨' dibaca…",
+      "pilihan": [
+        "678",
+        "768",
+        "687"
+      ],
+      "jawaban": "678"
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'topi' adalah…",
+      "pilihan": [
+        "توڤي",
+        "توفي",
+        "طوڤي"
+      ],
+      "jawaban": "توڤي"
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'raja' adalah…",
+      "pilihan": [
+        "راجا",
+        "زاجا",
+        "راچا",
+        "روجا"
+      ],
+      "jawaban": "راجا"
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'tugu' adalah…",
+      "pilihan": [
+        "توكٜو",
+        "توكو",
+        "طوكٜو",
+        "تيكٜو"
+      ],
+      "jawaban": "توكٜو"
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨بوكو⁩ adalah…",
+      "pilihan": [
+        "buku",
+        "puku",
+        "baku",
+        "buka"
+      ],
+      "jawaban": "buku"
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'e' pepet (seperti pada 'debu') ditulis dengan ٓ.",
+      "jawaban": true
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'dasi' dalam Pegon ditulis ⁨داسي⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Angka Arab '٩٠٢' dibaca 209.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨مويَٜيْت⁩"
+      "penjelasan": "٩٠٢ dibaca 902."
     },
     {
-      "level": 3,
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'kata' dalam Pegon ditulis ⁨كاتو⁩.",
+      "jawaban": false,
+      "penjelasan": "Yang benar ⁨كاتا⁩."
+    },
+    {
+      "level": 4,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"buku\" adalah…",
+      "tanya": "Huruf Pegon untuk 'ê' (taling, seperti pada 'mêja') adalah…",
       "pilihan": [
-        "بوكو",
-        "بيكو",
-        "ڤوكو"
+        "َيْ",
+        "ٓ",
+        "ا"
       ],
-      "jawaban": "بوكو"
+      "jawaban": "َيْ"
     },
     {
-      "level": 3,
+      "level": 4,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"vas\" adalah…",
+      "tanya": "Tulisan Pegon untuk 'roti' adalah…",
       "pilihan": [
-        "فاس",
-        "ڤاس",
-        "قاس",
-        "واس"
+        "روتي",
+        "زوتي",
+        "روطي"
       ],
-      "jawaban": "فاس"
+      "jawaban": "روتي"
     },
     {
-      "level": 3,
+      "level": 4,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"mêja\" adalah…",
+      "tanya": "Angka '1945' dalam angka Arab adalah…",
+      "pilihan": [
+        "١٩٤٥",
+        "١٩٥٤",
+        "١٨٤٥"
+      ],
+      "jawaban": "١٩٤٥"
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'debu' adalah…",
+      "pilihan": [
+        "دٓبو",
+        "دابو",
+        "دٓڤو",
+        "ذٓبو"
+      ],
+      "jawaban": "دٓبو"
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'mêja' adalah…",
       "pilihan": [
         "مَيْجا",
-        "مَوْجا",
+        "مٓجا",
+        "ماجا",
         "نَيْجا"
       ],
       "jawaban": "مَيْجا"
     },
     {
-      "level": 3,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"dhuwur\" adalah…",
-      "pilihan": [
-        "ڊووور",
-        "ڊيوور",
-        "دووور",
-        "ڊوووز"
-      ],
-      "jawaban": "ڊووور"
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"kebun\" ditulis Pegon ⁨كٓبون⁩",
-      "jawaban": true
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"pênsil\" ditulis Pegon ⁨فَيْنسيل⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨ڤَيْنسيل⁩"
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"baju\" ditulis Pegon ⁨باجو⁩",
-      "jawaban": true
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"sepatu\" ditulis Pegon ⁨شٓڤاتو⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨سٓڤاتو⁩"
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"kursi\" ditulis Pegon ⁨كورسي⁩",
-      "jawaban": true
-    },
-    {
-      "level": 4,
-      "tipe": "benar_salah",
-      "tanya": "\"payung\" ditulis Pegon ⁨ڤاييڠ⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨ڤايوڠ⁩"
-    },
-    {
       "level": 4,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"toko\" adalah…",
+      "tanya": "Bacaan Latin dari ⁨تالي⁩ adalah…",
       "pilihan": [
-        "توكو",
-        "طوكو",
-        "تيكو"
+        "tali",
+        "dari",
+        "tari",
+        "kali"
       ],
-      "jawaban": "توكو"
-    },
-    {
-      "level": 4,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"panci\" adalah…",
-      "pilihan": [
-        "ڤانچي",
-        "ڤينچي",
-        "ڤانچو",
-        "ڤونچي"
-      ],
-      "jawaban": "ڤانچي"
-    },
-    {
-      "level": 4,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"sapu\" adalah…",
-      "pilihan": [
-        "ساڤو",
-        "ساڤي",
-        "سيڤو",
-        "سافو"
-      ],
-      "jawaban": "ساڤو"
-    },
-    {
-      "level": 4,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"dari\" adalah…",
-      "pilihan": [
-        "داري",
-        "دازي",
-        "دارو"
-      ],
-      "jawaban": "داري"
+      "jawaban": "tali"
     },
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "\"zêbra\" ditulis Pegon ⁨زَيْبرا⁩",
+      "tanya": "Kata 'bunga' dalam Pegon ditulis ⁨بوڠا⁩.",
       "jawaban": true
     },
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "\"vitamin\" ditulis Pegon ⁨فيتانين⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨فيتامين⁩"
-    },
-    {
-      "level": 5,
-      "tipe": "benar_salah",
-      "tanya": "\"gunting\" ditulis Pegon ⁨كٜونتيڠ⁩",
+      "tanya": "Angka '2026' dalam angka Arab ditulis ⁨٢٠٢٦⁩.",
       "jawaban": true
     },
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "\"angka\" ditulis Pegon ⁨اڠكا⁩",
+      "tanya": "Kata 'angka' dalam Pegon ditulis ⁨اڠكا⁩.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨أڠكا⁩"
+      "penjelasan": "Vokal awal 'a' memakai hamzah: ⁨أڠكا⁩."
     },
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "\"ombak\" ditulis Pegon ⁨أومباك⁩",
-      "jawaban": true
-    },
-    {
-      "level": 5,
-      "tipe": "benar_salah",
-      "tanya": "\"udang\" ditulis Pegon ⁨إيوداڠ⁩",
+      "tanya": "Kata 'nyata' dalam Pegon ditulis ⁨ناتا⁩.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨أوداڠ⁩"
+      "penjelasan": "Yang benar ⁨يٜاتا⁩ (ny → يٜ)."
     },
     {
       "level": 5,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"gajah\" adalah…",
-      "pilihan": [
-        "كٜاجاه",
-        "قٜاجاه",
-        "كٜاجاح",
-        "كٜيجاه"
-      ],
-      "jawaban": "كٜاجاه"
-    },
-    {
-      "level": 5,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ibu\" adalah…",
-      "pilihan": [
-        "إيبو",
-        "إيڤو",
-        "إيبي"
-      ],
-      "jawaban": "إيبو"
-    },
-    {
-      "level": 5,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"singa\" adalah…",
+      "tanya": "Tulisan Pegon untuk 'singa' adalah…",
       "pilihan": [
         "سيڠا",
-        "سيڠي",
         "سوڠا",
-        "سيڠو"
+        "سييٜا"
       ],
       "jawaban": "سيڠا"
     },
     {
       "level": 5,
       "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"guru\" adalah…",
+      "tanya": "Angka '5830' dalam angka Arab adalah…",
       "pilihan": [
-        "كٜورو",
-        "كٜيرو",
-        "كورو"
+        "٥٨٣٠",
+        "٨٥٣٠",
+        "٥٨٠٣"
       ],
-      "jawaban": "كٜورو"
+      "jawaban": "٥٨٣٠"
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨أوداڠ⁩ adalah…",
+      "pilihan": [
+        "udang",
+        "adang",
+        "odang"
+      ],
+      "jawaban": "udang"
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'punya' adalah…",
+      "pilihan": [
+        "ڤويٜا",
+        "فويٜا",
+        "ڤونا",
+        "ڤوڠا"
+      ],
+      "jawaban": "ڤويٜا"
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'angin' adalah…",
+      "pilihan": [
+        "أڠين",
+        "إيڠين",
+        "أنين",
+        "أكٜين"
+      ],
+      "jawaban": "أڠين"
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨كٜاجاه⁩ adalah…",
+      "pilihan": [
+        "gajah",
+        "kajah",
+        "gacah",
+        "gajih"
+      ],
+      "jawaban": "gajah"
     },
     {
       "level": 6,
       "tipe": "benar_salah",
-      "tanya": "\"123\" ditulis ⁨١٢٣⁩",
-      "jawaban": true
-    },
-    {
-      "level": 6,
-      "tipe": "benar_salah",
-      "tanya": "\"564\" ditulis ⁨٥٢٤⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨٥٦٤⁩"
-    },
-    {
-      "level": 6,
-      "tipe": "benar_salah",
-      "tanya": "\"08157\" ditulis ⁨٠٨١٥٧⁩",
-      "jawaban": true
-    },
-    {
-      "level": 6,
-      "tipe": "benar_salah",
-      "tanya": "\"789\" ditulis ⁨٨٧٩⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨٧٨٩⁩"
-    },
-    {
-      "level": 6,
-      "tipe": "benar_salah",
-      "tanya": "\"ABC123\" ditulis ⁨أبچ١٢٣⁩",
-      "jawaban": true
-    },
-    {
-      "level": 6,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"nyanyi\" adalah…",
-      "pilihan": [
-        "يٜايٜي",
-        "يٜويٜي",
-        "وٜايٜي",
-        "نيايٜي"
-      ],
-      "jawaban": "يٜايٜي"
-    },
-    {
-      "level": 6,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"topi\" adalah…",
-      "pilihan": [
-        "توڤي",
-        "توڤو",
-        "طوڤي",
-        "تيڤي"
-      ],
-      "jawaban": "توڤي"
-    },
-    {
-      "level": 6,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"pagi\" adalah…",
-      "pilihan": [
-        "ڤاكٜي",
-        "فاكٜي",
-        "ڤاكي"
-      ],
-      "jawaban": "ڤاكٜي"
-    },
-    {
-      "level": 6,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"kucing\" adalah…",
-      "pilihan": [
-        "كوچيڠ",
-        "كيچيڠ",
-        "كوجيڠ",
-        "كوچيغ"
-      ],
-      "jawaban": "كوچيڠ"
-    },
-    {
-      "level": 6,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"nyamuk\" adalah…",
-      "pilihan": [
-        "يٜاموك",
-        "يٜانوك",
-        "يٜيموك"
-      ],
-      "jawaban": "يٜاموك"
-    },
-    {
-      "level": 7,
-      "tipe": "benar_salah",
-      "tanya": "\"GH-27\" ditulis ⁨كٜه-٦٧⁩",
-      "jawaban": false,
-      "penjelasan": "Yang benar ⁨كٜه-٢٧⁩"
-    },
-    {
-      "level": 7,
-      "tipe": "benar_salah",
-      "tanya": "Dalam Pegon, huruf besar dan huruf kecil Latin ditulis dengan huruf yang sama.",
-      "jawaban": true
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"satê\" adalah…",
-      "pilihan": [
-        "ساتَيْ",
-        "سوتَيْ",
-        "شاتَيْ",
-        "ساتَوْ"
-      ],
-      "jawaban": "ساتَيْ"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ibu budi\" adalah…",
-      "pilihan": [
-        "إيبو بودي",
-        "إيڤو بودي",
-        "إيبي بودي",
-        "يبو بودي"
-      ],
-      "jawaban": "إيبو بودي"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"bunga\" adalah…",
-      "pilihan": [
-        "بوڠا",
-        "بيڠا",
-        "بوغا"
-      ],
-      "jawaban": "بوڠا"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"guru ngaji\" adalah…",
-      "pilihan": [
-        "كٜورو ڠاجي",
-        "كٜيرو ڠاجي",
-        "كٜوزو ڠاجي",
-        "قٜورو ڠاجي"
-      ],
-      "jawaban": "كٜورو ڠاجي"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"cacing\" adalah…",
-      "pilihan": [
-        "چاچيڠ",
-        "چاچوڠ",
-        "جاچيڠ"
-      ],
-      "jawaban": "چاچيڠ"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨يٜاڤو⁩ adalah…",
-      "pilihan": [
-        "nyapu",
-        "napu",
-        "sapu",
-        "nyabu"
-      ],
-      "jawaban": "nyapu"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"bêbêk\" adalah…",
-      "pilihan": [
-        "بَيْبَيْك",
-        "بَوْبَيْك",
-        "ڤَيْبَيْك"
-      ],
-      "jawaban": "بَيْبَيْك"
-    },
-    {
-      "level": 7,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨جاكٜوڠ⁩ adalah…",
-      "pilihan": [
-        "jagung",
-        "jakung",
-        "cagung",
-        "jagun"
-      ],
-      "jawaban": "jagung"
-    },
-    {
-      "level": 8,
-      "tipe": "benar_salah",
-      "tanya": "Kata \"SAW\" sebagai lafaz khusus ditulis ⁨ﷺ⁩",
-      "jawaban": true
-    },
-    {
-      "level": 8,
-      "tipe": "benar_salah",
-      "tanya": "Huruf \"o\" dan \"u\" di tengah kata sama-sama ditulis ⁨و⁩",
-      "jawaban": true
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨كوڤو⁩ adalah…",
-      "pilihan": [
-        "kupu",
-        "kubu",
-        "gupu",
-        "kipu"
-      ],
-      "jawaban": "kupu"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"buku baru\" adalah…",
-      "pilihan": [
-        "بوكو بارو",
-        "ڤوكو بارو",
-        "بوقو بارو"
-      ],
-      "jawaban": "بوكو بارو"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨أيام⁩ adalah…",
-      "pilihan": [
-        "ayam",
-        "ayah",
-        "iyam",
-        "asam"
-      ],
-      "jawaban": "ayam"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Tulisan Pegon yang benar untuk \"ibu guru\" adalah…",
-      "pilihan": [
-        "إيبو كٜورو",
-        "إيبو كورو",
-        "إيڤو كٜورو"
-      ],
-      "jawaban": "إيبو كٜورو"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨دادو⁩ adalah…",
-      "pilihan": [
-        "dadu",
-        "dada",
-        "babu",
-        "dudu"
-      ],
-      "jawaban": "dadu"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨بودي⁩ adalah…",
-      "pilihan": [
-        "budi",
-        "pudi",
-        "budu"
-      ],
-      "jawaban": "budi"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨ڤينتو⁩ adalah…",
-      "pilihan": [
-        "pintu",
-        "bintu",
-        "pantu",
-        "pinti"
-      ],
-      "jawaban": "pintu"
-    },
-    {
-      "level": 8,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨لامڤو⁩ adalah…",
-      "pilihan": [
-        "lampu",
-        "lambu",
-        "rampu",
-        "lampi"
-      ],
-      "jawaban": "lampu"
-    },
-    {
-      "level": 9,
-      "tipe": "benar_salah",
-      "tanya": "Bunyi \"p\" ditulis dengan huruf ⁨ف⁩",
-      "jawaban": false,
-      "penjelasan": "\"p\" ditulis ڤ (titik tiga)."
-    },
-    {
-      "level": 9,
-      "tipe": "benar_salah",
-      "tanya": "Huruf 'c' dalam Pegon ditulis چ.",
+      "tanya": "Diftong/vokal rangkap 'ai' pada 'baik' dapat ditulis ⁨بائك⁩ atau ⁨باهيك⁩.",
       "jawaban": true,
-      "penjelasan": "'c' ditulis چ."
+      "penjelasan": "Sesuai contoh vokal Pegon: baik → بائك / باهيك."
     },
     {
-      "level": 9,
+      "level": 6,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'dua' dalam Pegon ditulis ⁨دوا⁩ tanpa tambahan و.",
+      "jawaban": false,
+      "penjelasan": "Dalam Latihan 4, 'dua' ditulis dengan rangkap و: ⁨دووا⁩."
+    },
+    {
+      "level": 6,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'sapi' ditulis ⁨ساڤي⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 6,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨سوسي⁩ adalah…",
+      "tanya": "Tulisan Pegon untuk 'arang' adalah…",
       "pilihan": [
-        "susi",
-        "susu",
-        "sisi"
+        "أراڠ",
+        "إيراڠ",
+        "أران"
       ],
-      "jawaban": "susi"
+      "jawaban": "أراڠ"
     },
     {
-      "level": 9,
+      "level": 6,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨دومڤٓت⁩ adalah…",
+      "tanya": "Bacaan Latin dari ⁨سويٜي⁩ adalah…",
       "pilihan": [
-        "dompet",
-        "dombet",
-        "tompet",
-        "dompek"
+        "sunyi",
+        "suni",
+        "sungi"
       ],
-      "jawaban": "dompet"
+      "jawaban": "sunyi"
     },
     {
-      "level": 9,
+      "level": 6,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨بولا⁩ adalah…",
-      "pilihan": [
-        "bola",
-        "pola",
-        "bala"
-      ],
-      "jawaban": "bola"
-    },
-    {
-      "level": 9,
-      "tipe": "pilihan",
-      "tanya": "Angka 351 jika ditulis dengan angka Arab adalah…",
-      "pilihan": [
-        "٣٥١",
-        "٤٥١",
-        "٣٠١",
-        "٥٣١"
-      ],
-      "jawaban": "٣٥١"
-    },
-    {
-      "level": 9,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨كودا⁩ adalah…",
-      "pilihan": [
-        "kuda",
-        "guda",
-        "kudi"
-      ],
-      "jawaban": "kuda"
-    },
-    {
-      "level": 9,
-      "tipe": "pilihan",
-      "tanya": "Angka 902 jika ditulis dengan angka Arab adalah…",
-      "pilihan": [
-        "٩٠٢",
-        "٠٩٢",
-        "٩٠٦",
-        "٩٥٢"
-      ],
-      "jawaban": "٩٠٢"
-    },
-    {
-      "level": 9,
-      "tipe": "pilihan",
-      "tanya": "Angka 7680 jika ditulis dengan angka Arab adalah…",
+      "tanya": "Angka Arab untuk '7680' adalah…",
       "pilihan": [
         "٧٦٨٠",
         "٧٦٠٨",
-        "٨٦٨٠",
-        "٧٦٨٥"
+        "٨٦٨٠"
       ],
       "jawaban": "٧٦٨٠"
     },
     {
-      "level": 9,
+      "level": 6,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨كٜيكٜي⁩ adalah…",
+      "tanya": "Tulisan Pegon untuk 'laut' adalah…",
       "pilihan": [
-        "gigi",
-        "kiki",
-        "gigu"
+        "لاؤت",
+        "لوت",
+        "لايت",
+        "لاوت"
       ],
-      "jawaban": "gigi"
+      "jawaban": "لاؤت",
+      "penjelasan": "Contoh Latihan Vokal: laut → لاؤت (atau لاهوت)."
     },
     {
-      "level": 10,
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'angsa' adalah…",
+      "pilihan": [
+        "أڠسا",
+        "أنسا",
+        "أكٜسا",
+        "أڠشا"
+      ],
+      "jawaban": "أڠسا"
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'anyam' adalah…",
+      "pilihan": [
+        "أيٜام",
+        "أنام",
+        "أڠام",
+        "إييٜام"
+      ],
+      "jawaban": "أيٜام"
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨سيڠا⁩ adalah…",
+      "pilihan": [
+        "singa",
+        "sinya",
+        "siga",
+        "sina"
+      ],
+      "jawaban": "singa"
+    },
+    {
+      "level": 7,
       "tipe": "benar_salah",
-      "tanya": "Huruf 'ng' dalam Pegon ditulis ڠ.",
-      "jawaban": true,
-      "penjelasan": "ڠ adalah huruf Pegon untuk bunyi sengau 'ng'."
+      "tanya": "Kata 'siang' dalam Latihan 4 dapat ditulis ⁨سياڠ⁩.",
+      "jawaban": true
     },
     {
-      "level": 10,
+      "level": 7,
       "tipe": "benar_salah",
-      "tanya": "Vokal 'i' di awal kata Pegon ditulis إي.",
-      "jawaban": true,
-      "penjelasan": "Di awal kata: a → أ, i → إي, u/o → أو."
+      "tanya": "Kata 'obat' dalam Pegon ditulis ⁨وبات⁩.",
+      "jawaban": false,
+      "penjelasan": "Vokal 'o' awal memakai hamzah fathah + wawu: ⁨أَوْبات⁩ (berbeda dari 'u' awal ⁨أُو⁩)."
     },
     {
-      "level": 10,
+      "level": 7,
+      "tipe": "benar_salah",
+      "tanya": "Angka Arab '٣٥١' dibaca 351.",
+      "jawaban": true
+    },
+    {
+      "level": 7,
       "tipe": "pilihan",
-      "tanya": "Angka 2468 jika ditulis dengan angka Arab adalah…",
+      "tanya": "Tulisan Pegon untuk 'dia' adalah…",
       "pilihan": [
-        "٢٤٦٨",
-        "٦٤٦٨",
-        "٢٤٨٦",
-        "٢٤٦٧"
+        "ديا",
+        "دييا",
+        "دوا"
       ],
-      "jawaban": "٢٤٦٨"
+      "jawaban": "ديا"
     },
     {
-      "level": 10,
+      "level": 7,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨چوچي⁩ adalah…",
+      "tanya": "Tulisan Pegon untuk 'agung' adalah…",
       "pilihan": [
-        "cuci",
-        "juju",
-        "cici"
+        "أكٜوڠ",
+        "أكوڠ",
+        "أكٜون"
       ],
-      "jawaban": "cuci"
+      "jawaban": "أكٜوڠ"
     },
     {
-      "level": 10,
+      "level": 7,
       "tipe": "pilihan",
-      "tanya": "Angka 5139 jika ditulis dengan angka Arab adalah…",
-      "pilihan": [
-        "٥١٣٩",
-        "١٥٣٩",
-        "٠١٣٩",
-        "٥١٤٩"
-      ],
-      "jawaban": "٥١٣٩"
-    },
-    {
-      "level": 10,
-      "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨ڤادي⁩ adalah…",
-      "pilihan": [
-        "padi",
-        "badi",
-        "pada"
-      ],
-      "jawaban": "padi"
-    },
-    {
-      "level": 10,
-      "tipe": "pilihan",
-      "tanya": "Angka 1001 jika ditulis dengan angka Arab adalah…",
-      "pilihan": [
-        "١٠٠١",
-        "٠١٠١",
-        "٢٠٠١",
-        "١٥٠١"
-      ],
-      "jawaban": "١٠٠١"
-    },
-    {
-      "level": 10,
-      "tipe": "pilihan",
-      "tanya": "Nomor HP 081234 yang ditulis benar adalah…",
+      "tanya": "Nomor HP '081234' dalam angka Arab adalah…",
       "pilihan": [
         "٠٨١٢٣٤",
         "٠٨١٢٤٣",
-        "٠١٨٢٣٤",
         "٨٠١٢٣٤"
       ],
       "jawaban": "٠٨١٢٣٤"
     },
     {
-      "level": 10,
+      "level": 7,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨بوڠا⁩ adalah…",
+      "tanya": "Tulisan Pegon untuk 'nyapu' adalah…",
       "pilihan": [
-        "bunga",
-        "buna",
-        "punga"
+        "يٜاڤو",
+        "ڠاڤو",
+        "نياڤو",
+        "يٜافو"
       ],
-      "jawaban": "bunga"
+      "jawaban": "يٜاڤو"
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'buah' adalah…",
+      "pilihan": [
+        "بوواه",
+        "بواح",
+        "ڤوواه",
+        "بووه"
+      ],
+      "jawaban": "بوواه"
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨مَيْلون⁩ adalah…",
+      "pilihan": [
+        "mêlon",
+        "malon",
+        "melen",
+        "melan"
+      ],
+      "jawaban": "mêlon",
+      "penjelasan": "Bunyi 'ê' (taling) ditulis َيْ → مَيْلون."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨چَيْري⁩ adalah…",
+      "pilihan": [
+        "cêri",
+        "jeri",
+        "cari",
+        "siri"
+      ],
+      "jawaban": "cêri",
+      "penjelasan": "Bunyi 'ê' (taling) ditulis َيْ → چَيْري."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'jeruk' dalam Latihan 3 ditulis ⁨جٓروك⁩.",
+      "jawaban": true,
+      "penjelasan": "Bunyi 'e' pada 'jeruk' adalah pepet (ٓ) → جٓروك."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'enak' dalam Pegon ditulis ⁨أينك⁩.",
+      "jawaban": false,
+      "penjelasan": "Yang benar ⁨أيناك⁩ (atau ⁨أَيْناك⁩ sesuai Latihan 3)."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Angka '0896-0898-6635' diawali ٠٨٩٦.",
+      "jawaban": true
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'apel' (pepet) adalah…",
+      "pilihan": [
+        "أڤٓل",
+        "أفٓل",
+        "أڤال"
+      ],
+      "jawaban": "أڤٓل",
+      "penjelasan": "Bunyi 'e' pada 'apel' adalah pepet (ٓ) → أڤٓل."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'emas' adalah…",
+      "pilihan": [
+        "أٓماس",
+        "إيماس",
+        "أوماس"
+      ],
+      "jawaban": "أٓماس"
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨دَيْسا⁩ adalah…",
+      "pilihan": [
+        "dêsa",
+        "dasa",
+        "dosa"
+      ],
+      "jawaban": "dêsa",
+      "penjelasan": "Bunyi 'ê' (taling) ditulis َيْ → دَيْسا."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'buang' adalah…",
+      "pilihan": [
+        "بوواڠ",
+        "بوان",
+        "ڤوواڠ",
+        "بوواكٜ"
+      ],
+      "jawaban": "بوواڠ"
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'ruang' adalah…",
+      "pilihan": [
+        "روواڠ",
+        "زواڠ",
+        "رووان",
+        "راواڠ"
+      ],
+      "jawaban": "روواڠ"
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'usia' adalah…",
+      "pilihan": [
+        "أوسيا",
+        "وسيا",
+        "إيسيا",
+        "أوشيا"
+      ],
+      "jawaban": "أوسيا"
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨تَيْكو⁩ adalah…",
+      "pilihan": [
+        "têko",
+        "toko",
+        "teka",
+        "tiko"
+      ],
+      "jawaban": "têko",
+      "penjelasan": "Bunyi 'ê' (taling) ditulis َيْ → تَيْكو."
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'bagai' dalam Latihan 4 ditulis ⁨باكٜاي⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'siung' dalam Pegon ditulis ⁨سيوڠ⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'pêci' dalam Pegon ditulis ⁨ڤَيْچي⁩ (bukan فَيْچي).",
+      "jawaban": true,
+      "penjelasan": "Huruf 'p' memakai ڤ dan bunyi 'ê' (taling) memakai َيْ."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'êkor' adalah…",
+      "pilihan": [
+        "أَيْكور",
+        "أٓكور",
+        "إيكور"
+      ],
+      "jawaban": "أَيْكور",
+      "penjelasan": "Bunyi 'ê' (taling) di awal kata ditulis أَيْ."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'enam' adalah…",
+      "pilihan": [
+        "أٓنام",
+        "أونام",
+        "إينام"
+      ],
+      "jawaban": "أٓنام"
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨سيسير⁩ adalah…",
+      "pilihan": [
+        "sisir",
+        "sasar",
+        "sisar"
+      ],
+      "jawaban": "sisir"
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨كورسي⁩ adalah…",
+      "pilihan": [
+        "kursi",
+        "korsi",
+        "gursi",
+        "kurci"
+      ],
+      "jawaban": "kursi"
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨تٓلور⁩ adalah…",
+      "pilihan": [
+        "telur",
+        "talur",
+        "tolur",
+        "teler"
+      ],
+      "jawaban": "telur"
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨سانتان⁩ adalah…",
+      "pilihan": [
+        "santan",
+        "sandan",
+        "santen",
+        "cantan"
+      ],
+      "jawaban": "santan"
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨رومڤي⁩ adalah…",
+      "pilihan": [
+        "rompi",
+        "rombi",
+        "rumpi",
+        "ramfi"
+      ],
+      "jawaban": "rompi"
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Kata Pegon ⁨كومڤور⁩ dibaca 'kompor'.",
+      "jawaban": true
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Kata Pegon ⁨سٓڤاتو⁩ dibaca 'sepada'.",
+      "jawaban": false,
+      "penjelasan": "Yang benar 'sepatu'."
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'sandal' ditulis ⁨ساندال⁩.",
+      "jawaban": true
     },
     {
       "level": 10,
       "tipe": "pilihan",
-      "tanya": "Nomor HP 085726 yang ditulis benar adalah…",
+      "tanya": "Bacaan Latin dari ⁨كاڤال⁩ adalah…",
+      "pilihan": [
+        "kapal",
+        "kafal",
+        "gabal"
+      ],
+      "jawaban": "kapal"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨كوالي⁩ adalah…",
+      "pilihan": [
+        "kuali",
+        "kali",
+        "guali"
+      ],
+      "jawaban": "kuali"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨ساندي⁩ adalah…",
+      "pilihan": [
+        "sandi",
+        "santi",
+        "sadi"
+      ],
+      "jawaban": "sandi"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨باكَيْمانا⁩ adalah…",
+      "pilihan": [
+        "bagaimana",
+        "bagemana",
+        "pakemana",
+        "bagimana"
+      ],
+      "jawaban": "bagaimana"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨ڤروفيل⁩ adalah…",
+      "pilihan": [
+        "profil",
+        "brofil",
+        "porfil",
+        "profel"
+      ],
+      "jawaban": "profil"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨دورَيْن⁩ adalah…",
+      "pilihan": [
+        "duren",
+        "duran",
+        "durin",
+        "turen"
+      ],
+      "jawaban": "duren"
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'gudang' adalah…",
+      "pilihan": [
+        "كٜوداڠ",
+        "كوداڠ",
+        "كٜودان",
+        "جوداڠ"
+      ],
+      "jawaban": "كٜوداڠ"
+    },
+    {
+      "level": 11,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'cangkul' dalam Pegon ditulis ⁨چانكول⁩.",
+      "jawaban": false,
+      "penjelasan": "Yang benar ⁨چاڠكول⁩ (ng memakai ڠ)."
+    },
+    {
+      "level": 11,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'dapur' dalam Pegon ditulis ⁨داڤور⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 11,
+      "tipe": "benar_salah",
+      "tanya": "Angka '17-08-1945' dalam angka Arab adalah ⁨١٧-٠٨-١٩٤٥⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Kombinasi 'ABC123' dalam Pegon adalah…",
+      "pilihan": [
+        "أبچ١٢٣",
+        "ابج١٢٣",
+        "أبچ٣٢١"
+      ],
+      "jawaban": "أبچ١٢٣"
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Kombinasi 'qw-324AB' dalam Pegon adalah…",
+      "pilihan": [
+        "قو-٣٢٤أب",
+        "قو-٣٢٤يب",
+        "كو-٣٢٤أب"
+      ],
+      "jawaban": "قو-٣٢٤أب"
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'dhahar' adalah…",
+      "pilihan": [
+        "ڊاهار",
+        "داهار",
+        "ضاهار"
+      ],
+      "jawaban": "ڊاهار"
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Nomor HP '085726' dalam angka Arab adalah…",
       "pilihan": [
         "٠٨٥٧٢٦",
         "٠٨٥٨٢٦",
-        "٠٨٥٧٢٢",
-        "٨٠٥٧٢٦"
+        "٨٠٥٧٢٦",
+        "٠٨٥٧٢٢"
       ],
       "jawaban": "٠٨٥٧٢٦"
     },
     {
       "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨سٓڤَيْدا⁩ adalah…",
+      "pilihan": [
+        "sepêda",
+        "sapeda",
+        "sopeda",
+        "cefeda"
+      ],
+      "jawaban": "sepêda",
+      "penjelasan": "s(س) + e pepet(ٓ) + p(ڤ) + ê taling(َيْ) + d(د) + a(ا)."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨كوچيڠ⁩ adalah…",
+      "pilihan": [
+        "kucing",
+        "kuning",
+        "kuging",
+        "gucing"
+      ],
+      "jawaban": "kucing"
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'nyanyi' adalah…",
+      "pilihan": [
+        "يٜايٜي",
+        "ڠاڠي",
+        "نيايي",
+        "يٜاني"
+      ],
+      "jawaban": "يٜايٜي"
+    },
+    {
+      "level": 12,
       "tipe": "benar_salah",
-      "tanya": "Dalam Nazhom Makna Pegon, singkatan 'م' (di atas kata) berarti 'utawi'.",
+      "tanya": "Dalam Nazhom Makna Pegon, singkatan 'م' di atas kata berarti 'utawi'.",
       "jawaban": true,
       "penjelasan": "Bait 1: م أوتاوي خ إكو مط كلاوان."
     },
     {
-      "level": 11,
+      "level": 12,
       "tipe": "benar_salah",
-      "tanya": "Singkatan 'خ' (di atas kata) berarti 'kelawan'.",
+      "tanya": "Singkatan 'خ' di atas kata berarti 'kelawan'.",
       "jawaban": false,
-      "penjelasan": "Yang benar: خ = iku, sedangkan مط = kelawan."
+      "penjelasan": "خ = iku, sedangkan مط = kelawan."
     },
     {
-      "level": 11,
+      "level": 12,
       "tipe": "pilihan",
-      "tanya": "Dalam Nazhom Makna Pegon (atas), arti singkatan 'مط' adalah…",
+      "tanya": "Arti singkatan 'مط' di atas kata adalah…",
       "pilihan": [
         "kelawan",
         "utawi",
-        "iku",
-        "senajan"
+        "iku"
       ],
-      "jawaban": "kelawan",
-      "penjelasan": "Bait 1 kanan: م أوتاوي خ إكو مط كلاوان."
+      "jawaban": "kelawan"
     },
     {
-      "level": 11,
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Arti singkatan 'فا' (fa' alif) di atas kata adalah…",
+      "pilihan": [
+        "sapa",
+        "apa",
+        "senajan"
+      ],
+      "jawaban": "sapa"
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Arti singkatan 'ف' (fa') di atas kata adalah…",
+      "pilihan": [
+        "apa",
+        "sapa",
+        "ing"
+      ],
+      "jawaban": "apa"
+    },
+    {
+      "level": 12,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'غ' di atas kata adalah…",
       "pilihan": [
         "senajan",
-        "sapa",
-        "apa"
-      ],
-      "jawaban": "senajan",
-      "penjelasan": "Bait 1 kiri: فا ساڤا ف أڤا غ سناجان."
-    },
-    {
-      "level": 11,
-      "tipe": "pilihan",
-      "tanya": "Singkatan 'مف' (di atas kata) memiliki makna…",
-      "pilihan": [
-        "ing",
-        "ingdalem",
+        "karana",
         "kang",
-        "karana"
+        "lamun"
       ],
-      "jawaban": "ing",
-      "penjelasan": "Bait 2 kanan: مف إڠ نف ساڤا / أڤا."
+      "jawaban": "senajan"
     },
     {
-      "level": 11,
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Singkatan 'نف' (nun fa') di atas kata berarti…",
+      "pilihan": [
+        "sapa utawa apa",
+        "utawi",
+        "kelawan",
+        "ingdalem"
+      ],
+      "jawaban": "sapa utawa apa"
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'Januari' dalam tulisan Arab adalah…",
+      "pilihan": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل"
+      ],
+      "jawaban": "يناير"
+    },
+    {
+      "level": 12,
       "tipe": "pilihan",
       "tanya": "Simbol 'ن/ص' (nun utawa shad) di atas kata berarti…",
       "pilihan": [
         "kang",
         "lan",
-        "karana"
-      ],
-      "jawaban": "kang",
-      "penjelasan": "Bait 2 kiri: ن/ص كڠ لن ع كرانا."
-    },
-    {
-      "level": 11,
-      "tipe": "pilihan",
-      "tanya": "Arti singkatan 'ع' di atas kata adalah…",
-      "pilihan": [
         "karana",
-        "kang",
-        "mangka",
-        "rupane"
+        "mangka"
       ],
-      "jawaban": "karana",
-      "penjelasan": "Bait 2 kiri: ن/ص كڠ لن ع كرانا."
+      "jawaban": "kang"
     },
     {
-      "level": 11,
+      "level": 12,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari singkatan 'م' di atas kata:",
+      "jawaban": "utawi",
+      "penjelasan": "Bait 1: م = utawi."
+    },
+    {
+      "level": 13,
+      "tipe": "benar_salah",
+      "tanya": "Arti singkatan 'ع' di atas kata adalah 'kerana'.",
+      "jawaban": true,
+      "penjelasan": "Bait 2 kiri: ع = kerana."
+    },
+    {
+      "level": 13,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'نولي' (nuli) di Bait 5 dan 8 merupakan singkatan makna.",
+      "jawaban": false,
+      "penjelasan": "'نولي' hanya penghubung irama nazhom."
+    },
+    {
+      "level": 13,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'ظ' di atas kata adalah…",
       "pilihan": [
@@ -1030,113 +1215,111 @@
         "ing",
         "mangka"
       ],
-      "jawaban": "ingdalem",
-      "penjelasan": "Bait 3 kanan: ظ إڠدالم ج ماڠكا بد روفاني."
+      "jawaban": "ingdalem"
     },
     {
-      "level": 11,
+      "level": 13,
       "tipe": "pilihan",
-      "tanya": "Singkatan 'ج' di atas kata berarti…",
+      "tanya": "Arti singkatan 'مف' di atas kata adalah…",
+      "pilihan": [
+        "ing",
+        "ingdalem",
+        "maring"
+      ],
+      "jawaban": "ing"
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'Februari' dalam tulisan Arab adalah…",
+      "pilihan": [
+        "فبراير",
+        "يناير",
+        "مايو"
+      ],
+      "jawaban": "فبراير"
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Arti singkatan 'ج' di atas kata adalah…",
       "pilihan": [
         "mangka",
         "pira-pira",
         "rupane",
         "apane"
       ],
-      "jawaban": "mangka",
-      "penjelasan": "Di atas kata ج = mangka; di bawah kata ج = pira-pira."
+      "jawaban": "mangka"
     },
     {
-      "level": 11,
+      "level": 13,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'بد' di atas kata adalah…",
       "pilihan": [
         "rupane",
         "apane",
-        "hale"
+        "hale",
+        "kaduwe"
       ],
-      "jawaban": "rupane",
-      "penjelasan": "Bait 3 kanan: ظ إڠدالم ج ماڠكا بد روفاني."
+      "jawaban": "rupane"
     },
     {
-      "level": 12,
-      "tipe": "benar_salah",
-      "tanya": "Singkatan 'فا' (fa' alif) berarti 'sapa', sedangkan 'ف' (fa') berarti 'apa'.",
-      "jawaban": true,
-      "penjelasan": "Bait 1 kiri: فا ساڤا ف أڤا غ سناجان."
-    },
-    {
-      "level": 12,
-      "tipe": "benar_salah",
-      "tanya": "Singkatan 'نف' (nun fa') berarti 'sapa utawa apa'.",
-      "jawaban": true,
-      "penjelasan": "Bait 2 kanan: مف إڠ نف ساڤا / أڤا."
-    },
-    {
-      "level": 12,
+      "level": 13,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'تم' di atas kata adalah…",
       "pilihan": [
         "apane",
         "rupane",
         "karana arahe",
-        "kaduwe"
+        "bayane"
       ],
-      "jawaban": "apane",
-      "penjelasan": "Bait 3 kiri: تم أڤاني له كرانا أراهى."
+      "jawaban": "apane"
     },
     {
-      "level": 12,
+      "level": 13,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'له' di atas kata adalah…",
       "pilihan": [
         "karana arahe",
+        "lamun",
         "maring",
-        "lamun"
-      ],
-      "jawaban": "karana arahe",
-      "penjelasan": "Bait 3 kiri: تم أڤاني له كرانا أراهى."
-    },
-    {
-      "level": 12,
-      "tipe": "pilihan",
-      "tanya": "Arti singkatan 'حا' di atas kata adalah…",
-      "pilihan": [
-        "hale",
-        "kaduwe",
-        "hiya",
         "aja"
       ],
-      "jawaban": "hale",
-      "penjelasan": "Bait 4 kanan: حا حالي ل كدوى ت هيا."
+      "jawaban": "karana arahe"
     },
     {
-      "level": 12,
-      "tipe": "pilihan",
-      "tanya": "Arti singkatan 'ل' di atas kata adalah…",
-      "pilihan": [
-        "kaduwe",
-        "hale",
-        "maring"
-      ],
-      "jawaban": "kaduwe",
-      "penjelasan": "Bait 4 kanan: حا حالي ل كدوى ت هيا."
+      "level": 13,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari singkatan 'خ' di atas kata:",
+      "jawaban": "iku",
+      "penjelasan": "Bait 1: خ = iku."
     },
     {
-      "level": 12,
+      "level": 14,
+      "tipe": "benar_salah",
+      "tanya": "Arti singkatan 'حا' di atas kata adalah 'hale'.",
+      "jawaban": true
+    },
+    {
+      "level": 14,
+      "tipe": "benar_salah",
+      "tanya": "Arti singkatan 'ل' di atas kata adalah 'maring'.",
+      "jawaban": false,
+      "penjelasan": "ل = kaduwe, sedangkan ما = maring."
+    },
+    {
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'ت' di atas kata adalah…",
       "pilihan": [
         "hiya",
         "aja",
-        "lamun",
-        "maring"
+        "lamun"
       ],
-      "jawaban": "hiya",
-      "penjelasan": "Bait 4 kanan: حا حالي ل كدوى ت هيا."
+      "jawaban": "hiya"
     },
     {
-      "level": 12,
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'ش' di atas kata adalah…",
       "pilihan": [
@@ -1144,164 +1327,158 @@
         "syarih",
         "sabab"
       ],
-      "jawaban": "lamun",
-      "penjelasan": "Di atas kata ش = lamun; di bawah kata ش = syarih."
+      "jawaban": "lamun"
     },
     {
-      "level": 12,
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'Maret' dalam tulisan Arab adalah…",
+      "pilihan": [
+        "مارس",
+        "مايو",
+        "أبريل"
+      ],
+      "jawaban": "مارس"
+    },
+    {
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'ما' di atas kata adalah…",
       "pilihan": [
         "maring",
         "aja",
-        "lamun",
+        "ora",
         "sertane"
       ],
-      "jawaban": "maring",
-      "penjelasan": "Bait 4 kiri: ش لامون ما ماريڠ نه أجا."
+      "jawaban": "maring"
     },
     {
-      "level": 12,
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'نه' di atas kata adalah…",
       "pilihan": [
         "aja",
         "ora",
-        "maring"
+        "maring",
+        "lamun"
       ],
-      "jawaban": "aja",
-      "penjelasan": "Bait 4 kiri: ش لامون ما ماريڠ نه أجا."
+      "jawaban": "aja"
     },
     {
-      "level": 13,
-      "tipe": "benar_salah",
-      "tanya": "Pada Bait 2 kiri, simbol 'ن/ص' berarti 'karana'.",
-      "jawaban": false,
-      "penjelasan": "Yang benar: ن/ص (nun utawa shad) = kang, sedangkan ع = karana."
-    },
-    {
-      "level": 13,
-      "tipe": "benar_salah",
-      "tanya": "Kata 'نولي' (nuli) di Bait 5 dan Bait 8 adalah singkatan makna.",
-      "jawaban": false,
-      "penjelasan": "'نولي' hanya penghubung irama nazhom, bukan singkatan makna."
-    },
-    {
-      "level": 13,
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'س' di atas kata adalah…",
       "pilihan": [
         "sabab",
         "supaya",
         "salagine",
-        "sertane"
+        "samangsane"
       ],
-      "jawaban": "sabab",
-      "penjelasan": "Bait 5 kanan: س سباب نولي بيا باياني."
+      "jawaban": "sabab"
     },
     {
-      "level": 13,
+      "level": 14,
       "tipe": "pilihan",
       "tanya": "Arti singkatan 'بيا' di atas kata adalah…",
       "pilihan": [
         "bayane",
         "bangsa",
-        "olehe"
-      ],
-      "jawaban": "bayane",
-      "penjelasan": "Bait 5 kanan: س سباب نولي بيا باياني."
-    },
-    {
-      "level": 13,
-      "tipe": "pilihan",
-      "tanya": "Arti singkatan 'مع' di atas kata adalah…",
-      "pilihan": [
-        "sertane",
-        "tinimbang",
-        "salagine",
+        "olehe",
         "tegese"
       ],
-      "jawaban": "sertane",
-      "penjelasan": "Di atas kata مع = sertane; di bawah kata مع = tinimbang."
+      "jawaban": "bayane"
     },
     {
-      "level": 13,
+      "level": 14,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari singkatan 'مط' di atas kata:",
+      "jawaban": "kelawan",
+      "penjelasan": "Bait 1: مط = kelawan."
+    },
+    {
+      "level": 15,
+      "tipe": "benar_salah",
+      "tanya": "Di atas kata, 'مع' berarti 'sertane', sedangkan di bawah kata berarti 'tinimbang'.",
+      "jawaban": true
+    },
+    {
+      "level": 15,
+      "tipe": "benar_salah",
+      "tanya": "Arti singkatan 'مظ' di atas kata adalah 'muga-muga'.",
+      "jawaban": false,
+      "penjelasan": "مظ = salagine, sedangkan د = muga-muga."
+    },
+    {
+      "level": 15,
       "tipe": "pilihan",
-      "tanya": "Arti singkatan 'مظ' di atas kata adalah…",
+      "tanya": "Di bawah kata, arti singkatan 'ن' adalah…",
       "pilihan": [
-        "salagine",
-        "samangsane",
-        "muga-muga"
+        "ora",
+        "aja",
+        "kang"
       ],
-      "jawaban": "salagine",
-      "penjelasan": "Bait 5 kiri: مع سرتاني مظ سلاكيني."
+      "jawaban": "ora"
     },
     {
-      "level": 13,
+      "level": 15,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'سما' adalah…",
       "pilihan": [
         "samangsane",
         "salagine",
-        "sertane",
         "supaya"
       ],
-      "jawaban": "samangsane",
-      "penjelasan": "Bait 6 kanan: ن اورا لن سما سماڠساني."
+      "jawaban": "samangsane"
     },
     {
-      "level": 13,
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'Agustus' dalam tulisan Arab adalah…",
+      "pilihan": [
+        "أغسطس",
+        "أكتوبر",
+        "سبتمبر"
+      ],
+      "jawaban": "أغسطس"
+    },
+    {
+      "level": 15,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'مع' adalah…",
       "pilihan": [
         "tinimbang",
         "sertane",
-        "tegese"
+        "tegese",
+        "bayane"
       ],
-      "jawaban": "tinimbang",
-      "penjelasan": "Bait 6 kiri: مع تينيمباڠ اي تكسي."
+      "jawaban": "tinimbang"
     },
     {
-      "level": 13,
+      "level": 15,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'اي' adalah…",
       "pilihan": [
         "tegese",
-        "bayane",
         "olehe",
-        "bangsa"
+        "bangsa",
+        "bayane"
       ],
-      "jawaban": "tegese",
-      "penjelasan": "Bait 6 kiri: مع تينيمباڠ اي تكسي."
+      "jawaban": "tegese"
     },
     {
-      "level": 13,
+      "level": 15,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'خم' adalah…",
       "pilihan": [
         "iku maujud",
         "iku",
-        "utawi"
+        "utawi",
+        "yekti"
       ],
-      "jawaban": "iku maujud",
-      "penjelasan": "Bait 7 kanan: خم إكو موجود لن د موكا-موكا."
+      "jawaban": "iku maujud"
     },
     {
-      "level": 14,
-      "tipe": "benar_salah",
-      "tanya": "Di bawah kata, singkatan 'ن' berarti 'ora'.",
-      "jawaban": true,
-      "penjelasan": "Bait 6 kanan: ن اورا لن سما سماڠساني."
-    },
-    {
-      "level": 14,
-      "tipe": "benar_salah",
-      "tanya": "Di bawah kata, simbol '∴' (titik tiga) berarti 'kelakuwan'.",
-      "jawaban": true,
-      "penjelasan": "Bait 7 kiri: ∴ كلاكوأن ج ڤيرا-ڤيرا."
-    },
-    {
-      "level": 14,
+      "level": 15,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'د' adalah…",
       "pilihan": [
@@ -1310,11 +1487,30 @@
         "pira-pira",
         "ora"
       ],
-      "jawaban": "muga-muga",
-      "penjelasan": "Bait 7 kanan: خم إكو موجود لن د موكا-موكا."
+      "jawaban": "muga-muga"
     },
     {
-      "level": 14,
+      "level": 15,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari simbol 'ن/ص' di atas kata:",
+      "jawaban": "kang",
+      "penjelasan": "Bait 2 kiri: ن/ص = kang."
+    },
+    {
+      "level": 16,
+      "tipe": "benar_salah",
+      "tanya": "Simbol titik tiga '∴' di bawah kata berarti 'kelakuwan'.",
+      "jawaban": true
+    },
+    {
+      "level": 16,
+      "tipe": "benar_salah",
+      "tanya": "Bulan 'Desember' dalam tulisan Arab ditulis ⁨نوفمبر⁩.",
+      "jawaban": false,
+      "penjelasan": "نوفمبر = November, ديسمبر = Desember."
+    },
+    {
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'ج' adalah…",
       "pilihan": [
@@ -1322,36 +1518,44 @@
         "mangka",
         "kelakuwan"
       ],
-      "jawaban": "pira-pira",
-      "penjelasan": "Bait 7 kiri: ∴ كلاكوأن ج ڤيرا-ڤيرا."
+      "jawaban": "pira-pira"
     },
     {
-      "level": 14,
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'ص' adalah…",
       "pilihan": [
         "mushannif",
         "syarih",
-        "bangsa",
-        "olehe"
+        "bangsa"
       ],
-      "jawaban": "mushannif",
-      "penjelasan": "Bait 8 kanan: ص مصنف ش شارح با باڠسا."
+      "jawaban": "mushannif"
     },
     {
-      "level": 14,
+      "level": 16,
+      "tipe": "pilihan",
+      "tanya": "Bulan pertama dalam kalender Hijriyah adalah…",
+      "pilihan": [
+        "محرم",
+        "صفر",
+        "رمضان"
+      ],
+      "jawaban": "محرم"
+    },
+    {
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'ش' adalah…",
       "pilihan": [
         "syarih",
         "lamun",
-        "mushannif"
+        "mushannif",
+        "sabab"
       ],
-      "jawaban": "syarih",
-      "penjelasan": "Bait 8 kanan: ص مصنف ش شارح با باڠسا."
+      "jawaban": "syarih"
     },
     {
-      "level": 14,
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'با' adalah…",
       "pilihan": [
@@ -1360,23 +1564,22 @@
         "olehe",
         "supaya"
       ],
-      "jawaban": "bangsa",
-      "penjelasan": "Bait 8 kanan: ص مصنف ش شارح با باڠسا."
+      "jawaban": "bangsa"
     },
     {
-      "level": 14,
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'مص' adalah…",
       "pilihan": [
         "olehe",
         "supaya",
-        "mushannif"
+        "mushannif",
+        "salagine"
       ],
-      "jawaban": "olehe",
-      "penjelasan": "Bait 8 kiri: مص أولهي نولي سف سوڤايا."
+      "jawaban": "olehe"
     },
     {
-      "level": 14,
+      "level": 16,
       "tipe": "pilihan",
       "tanya": "Di bawah kata, arti singkatan 'سف' adalah…",
       "pilihan": [
@@ -1385,64 +1588,76 @@
         "samangsane",
         "muga-muga"
       ],
-      "jawaban": "supaya",
-      "penjelasan": "Bait 8 kiri: مص أولهي نولي سف سوڤايا."
+      "jawaban": "supaya"
     },
     {
-      "level": 14,
-      "tipe": "pilihan",
-      "tanya": "Di bawah kata, simbol 'i' berarti…",
-      "pilihan": [
-        "ingsun",
-        "Allah",
-        "yekti"
-      ],
-      "jawaban": "ingsun",
-      "penjelasan": "Bait 9 kanan: ا الله i إڠسون ي يكتي."
+      "level": 16,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari singkatan 'ن' di bawah kata:",
+      "jawaban": "ora",
+      "penjelasan": "Bait 6 kanan: ن = ora."
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "benar_salah",
-      "tanya": "Pada Bait 9 kanan, simbol kedua sebelum 'ingsun' adalah hamzah (أ).",
-      "jawaban": false,
-      "penjelasan": "Yang benar simbol huruf 'i' = ingsun."
+      "tanya": "Pada Bait 9 kanan, simbol kedua sebelum 'ingsun' adalah huruf 'i'.",
+      "jawaban": true
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "benar_salah",
-      "tanya": "Di bawah kata, singkatan 'جع' berarti 'Kanjeng Nabi'.",
-      "jawaban": true,
-      "penjelasan": "Bait 9 kiri: م محمد لن جع كاجڠ نبي."
+      "tanya": "Bulan puasa umat Islam (bulan ke-9 Hijriyah) adalah 'رمضان'.",
+      "jawaban": true
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "pilihan",
-      "tanya": "Di bawah kata, singkatan 'ي' berarti…",
+      "tanya": "Di bawah kata, arti singkatan 'ي' adalah…",
       "pilihan": [
         "yekti",
         "ingsun",
-        "Muhammad",
         "Allah"
       ],
-      "jawaban": "yekti",
-      "penjelasan": "Bait 9 kanan: ا الله i إڠسون ي يكتي."
+      "jawaban": "yekti"
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "pilihan",
-      "tanya": "Di bawah kata, singkatan 'م' berarti…",
+      "tanya": "Di bawah kata, arti singkatan 'م' adalah…",
       "pilihan": [
         "Muhammad",
         "utawi",
         "Kanjeng Nabi"
       ],
-      "jawaban": "Muhammad",
-      "penjelasan": "Di atas kata م = utawi; di bawah kata م = Muhammad."
+      "jawaban": "Muhammad"
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "pilihan",
-      "tanya": "Di bawah kata, simbol 'ا' berarti…",
+      "tanya": "Bulan ke-12 Hijriyah tempat ibadah haji adalah…",
+      "pilihan": [
+        "ذو الحجة",
+        "ذو القعدة",
+        "شوال"
+      ],
+      "jawaban": "ذو الحجة"
+    },
+    {
+      "level": 17,
+      "tipe": "pilihan",
+      "tanya": "Di bawah kata, arti singkatan 'جع' adalah…",
+      "pilihan": [
+        "Kanjeng Nabi",
+        "Muhammad",
+        "Allah",
+        "yekti"
+      ],
+      "jawaban": "Kanjeng Nabi"
+    },
+    {
+      "level": 17,
+      "tipe": "pilihan",
+      "tanya": "Di bawah kata, simbol '!' berarti…",
       "pilihan": [
         "Allah",
         "ingsun",
@@ -1450,284 +1665,309 @@
         "Muhammad"
       ],
       "jawaban": "Allah",
-      "penjelasan": "Bait 9 kanan: ا الله i إڠسون ي يكتي."
+      "penjelasan": "Bait 9 kanan: ! الله i إڠسون ي يكتي."
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "pilihan",
-      "tanya": "Angka 123 jika ditulis dengan angka Arab adalah…",
+      "tanya": "Bulan 'أكتوبر' dibaca…",
       "pilihan": [
-        "١٢٣",
-        "١٦٣",
-        "٢١٣"
+        "Oktober",
+        "November",
+        "Desember",
+        "September"
       ],
-      "jawaban": "١٢٣"
+      "jawaban": "Oktober"
     },
     {
-      "level": 15,
+      "level": 17,
       "tipe": "pilihan",
-      "tanya": "Nomor HP 087839 yang ditulis benar adalah…",
+      "tanya": "Bulan Hijriyah setelah 'رمضان' adalah…",
       "pilihan": [
-        "٠٨٧٨٣٩",
-        "٠٧٧٨٣٩",
-        "٠٨٧٨٩٣",
-        "٠٨٧٨٤٩"
+        "شوال",
+        "شعبان",
+        "رجب",
+        "صفر"
       ],
-      "jawaban": "٠٨٧٨٣٩"
-    },
-    {
-      "level": 15,
-      "tipe": "pilihan",
-      "tanya": "Angka 405 jika ditulis dengan angka Arab adalah…",
-      "pilihan": [
-        "٤٠٥",
-        "٣٠٥",
-        "٤٠٠"
-      ],
-      "jawaban": "٤٠٥"
-    },
-    {
-      "level": 15,
-      "tipe": "pilihan",
-      "tanya": "Nomor HP 082135 yang ditulis benar adalah…",
-      "pilihan": [
-        "٠٨٢١٣٥",
-        "٠٨٢٣١٥",
-        "٨٠٢١٣٥",
-        "٠٨٦١٣٥"
-      ],
-      "jawaban": "٠٨٢١٣٥"
-    },
-    {
-      "level": 15,
-      "tipe": "pilihan",
-      "tanya": "⁨٤٠٧١⁩ dibaca…",
-      "pilihan": [
-        "4071",
-        "4072",
-        "4571",
-        "4701"
-      ],
-      "jawaban": "4071"
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨سوسي⁩:",
-      "jawaban": "susi",
-      "penjelasan": "س(s) + و(u) + س(s) + ي(i)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨بودي⁩:",
-      "jawaban": "budi",
-      "penjelasan": "ب(b) + و(u) + د(d) + ي(i)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨كوڤي⁩:",
-      "jawaban": "kopi",
-      "penjelasan": "ك(k) + و(o) + ڤ(p) + ي(i)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨ڠاجي⁩:",
-      "jawaban": "ngaji",
-      "penjelasan": "ڠ(ng) + ا(a) + ج(j) + ي(i)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨يٜايٜي⁩:",
-      "jawaban": "nyanyi",
-      "penjelasan": "يٜ(ny) + ا(a) + يٜ(ny) + ي(i)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨كٜوداڠ⁩:",
-      "jawaban": "gudang",
-      "penjelasan": "كٜ(g) + و(u) + د(d) + ا(a) + ڠ(ng)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨چاڠكول⁩:",
-      "jawaban": "cangkul",
-      "penjelasan": "چ(c) + ا(a) + ڠ(ng) + ك(k) + و(u) + ل(l)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨سٓڤٓدا⁩:",
-      "jawaban": "sepeda",
-      "penjelasan": "س(s) + ٓ(e) + ڤ(p) + ٓ(e) + د(d) + ا(a)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨كوچيڠ⁩:",
-      "jawaban": "kucing",
-      "penjelasan": "ك(k) + و(u) + چ(c) + ي(i) + ڠ(ng)."
-    },
-    {
-      "level": 16,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari ⁨ڤادي⁩:",
-      "jawaban": "padi",
-      "penjelasan": "ڤ(p) + ا(a) + د(d) + ي(i)."
+      "jawaban": "شوال"
     },
     {
       "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨١٢٣⁩:",
-      "jawaban": "123",
-      "penjelasan": "١=1, ٢=2, ٣=3."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨٤٠٧١⁩:",
-      "jawaban": "4071",
-      "penjelasan": "٤=4, ٠=0, ٧=7, ١=1."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨٠٨١٢٣٤⁩:",
-      "jawaban": "081234",
-      "penjelasan": "٠=0, ٨=8, ١=1, ٢=2, ٣=3, ٤=4."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨٢٠٢٦⁩:",
-      "jawaban": "2026",
-      "penjelasan": "٢=2, ٠=0, ٢=2, ٦=6."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨٩٢٦٥⁩:",
-      "jawaban": "9265",
-      "penjelasan": "٩=9, ٢=2, ٦=6, ٥=5."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨٥٨٣٠⁩:",
-      "jawaban": "5830",
-      "penjelasan": "٥=5, ٨=8, ٣=3, ٠=0."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik angka Latin dari ⁨١٩٤٥⁩:",
-      "jawaban": "1945",
-      "penjelasan": "١=1, ٩=9, ٤=4, ٥=5."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari kata sandi ⁨أبچ١٢٣⁩:",
-      "jawaban": "abc123",
-      "penjelasan": "أ(a)+ب(b)+چ(c)+١٢٣(123)."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Huruf Latin apa yang ditulis 'ڠ' dalam Pegon?",
-      "jawaban": "ng",
-      "penjelasan": "ڠ adalah lambang bunyi 'ng'."
-    },
-    {
-      "level": 17,
-      "tipe": "isian",
-      "tanya": "Huruf Latin apa yang ditulis 'يٜ' dalam Pegon?",
-      "jawaban": "ny",
-      "penjelasan": "يٜ adalah lambang bunyi 'ny'."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'م' di atas kata:",
-      "jawaban": "utawi",
-      "penjelasan": "Bait 1: م = utawi."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'خ' di atas kata:",
-      "jawaban": "iku",
-      "penjelasan": "Bait 1: خ = iku."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'مط' di atas kata:",
-      "jawaban": "kelawan",
-      "penjelasan": "Bait 1: مط = kelawan."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'غ' di atas kata:",
-      "jawaban": "senajan",
-      "alternatif": [
-        "sanajan"
-      ],
-      "penjelasan": "Bait 1: غ = senajan."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari simbol 'ن/ص' di atas kata:",
-      "jawaban": "kang",
-      "penjelasan": "Bait 2 kiri: ن/ص = kang."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'ع' di atas kata:",
-      "jawaban": "karana",
-      "alternatif": [
-        "kerana"
-      ],
-      "penjelasan": "Bait 2 kiri: ع = karana."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'ن' di bawah kata:",
-      "jawaban": "ora",
-      "penjelasan": "Bait 6 kanan: ن = ora."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'اي' di bawah kata:",
-      "jawaban": "tegese",
-      "alternatif": [
-        "tegesé"
-      ],
-      "penjelasan": "Bait 6 kiri: اي = tegese."
-    },
-    {
-      "level": 18,
-      "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'سف' di bawah kata:",
-      "jawaban": "supaya",
-      "penjelasan": "Bait 8 kiri: سف = supaya."
-    },
-    {
-      "level": 18,
       "tipe": "isian",
       "tanya": "Ketik makna dari simbol 'i' di bawah kata:",
       "jawaban": "ingsun",
       "penjelasan": "Bait 9 kanan: i = ingsun."
+    },
+    {
+      "level": 18,
+      "tipe": "benar_salah",
+      "tanya": "Frasa Pegon ⁨كٜورو ڠاجي⁩ dibaca 'guru ngaji'.",
+      "jawaban": true
+    },
+    {
+      "level": 18,
+      "tipe": "benar_salah",
+      "tanya": "Nominal 'Rp 1.975.032' jika angkanya ditulis Arab-Hindi menjadi ⁨١.٩٧٥.٠٣٢⁩.",
+      "jawaban": true
+    },
+    {
+      "level": 18,
+      "tipe": "benar_salah",
+      "tanya": "Frasa ⁨إڠدالم سكولاه⁩ dalam Latihan 9 berarti 'di luar sekolah'.",
+      "jawaban": false,
+      "penjelasan": "إڠدالم سكولاه artinya 'di dalam sekolah'."
+    },
+    {
+      "level": 18,
+      "tipe": "pilihan",
+      "tanya": "Frasa Pegon ⁨إيبو كٜورو⁩ dibaca…",
+      "pilihan": [
+        "ibu guru",
+        "ibu budi",
+        "ibu kurus",
+        "bapak guru"
+      ],
+      "jawaban": "ibu guru"
+    },
+    {
+      "level": 18,
+      "tipe": "pilihan",
+      "tanya": "Kata sandi 'p14g4m' jika angkanya diubah ke Arab-Hindi menjadi…",
+      "pilihan": [
+        "ڤ١٤كٜ٤م",
+        "ڤ١٣كٜ٤م",
+        "ف١٤ك٤م",
+        "ڤ٤١كٜ٤م"
+      ],
+      "jawaban": "ڤ١٤كٜ٤م"
+    },
+    {
+      "level": 18,
+      "tipe": "pilihan",
+      "tanya": "Frasa ⁨ڤيرا-ڤيرا ڤٓلاجاران⁩ dalam Pegon berarti…",
+      "pilihan": [
+        "pira-pira pelajaran",
+        "satu pelajaran",
+        "semua buku",
+        "pira-pira guru"
+      ],
+      "jawaban": "pira-pira pelajaran"
+    },
+    {
+      "level": 18,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'September' dan 'November' dalam Arab secara berurutan adalah…",
+      "pilihan": [
+        "سبتمبر – نوفمبر",
+        "أغسطس – أكتوبر",
+        "سبتمبر – ديسمبر",
+        "يوليو – نوفمبر"
+      ],
+      "jawaban": "سبتمبر – نوفمبر"
+    },
+    {
+      "level": 18,
+      "tipe": "isian",
+      "tanya": "Ketik bacaan Latin dari frasa ⁨بوكو بارو⁩:",
+      "jawaban": "buku baru"
+    },
+    {
+      "level": 18,
+      "tipe": "isian",
+      "tanya": "Ketik bacaan Latin dari frasa ⁨إيبو بودي⁩:",
+      "jawaban": "ibu budi"
+    },
+    {
+      "level": 18,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari tanggal ⁨١٧-٠٨-١٩٤٥⁩:",
+      "jawaban": "17-08-1945",
+      "alternatif": [
+        "17 08 1945",
+        "17/08/1945"
+      ]
+    },
+    {
+      "level": 19,
+      "tipe": "benar_salah",
+      "tanya": "Frasa ⁨كلاوان تٓنانان⁩ dalam Latihan 9 berarti 'kelawan tenanan' (dengan sungguh-sungguh).",
+      "jawaban": true
+    },
+    {
+      "level": 19,
+      "tipe": "benar_salah",
+      "tanya": "Bulan Hijriyah ke-3 adalah 'ربيع الأول'.",
+      "jawaban": true
+    },
+    {
+      "level": 19,
+      "tipe": "benar_salah",
+      "tanya": "Plat nomor 'AE 1234 S' dalam angka Arab ditulis ⁨أٓ ١٢٤٣ س⁩.",
+      "jawaban": false,
+      "penjelasan": "Urutan angkanya harus ١٢٣٤ (bukan ١٢٤٣)."
+    },
+    {
+      "level": 19,
+      "tipe": "pilihan",
+      "tanya": "Kata sandi 'm3mb4c4' jika angka diubah ke Arab-Hindi menjadi…",
+      "pilihan": [
+        "م٣مب٤چ٤",
+        "م٣مڤ٤چ٤",
+        "ن٣مب٤ج٤",
+        "م٣مب٤س٤"
+      ],
+      "jawaban": "م٣مب٤چ٤"
+    },
+    {
+      "level": 19,
+      "tipe": "pilihan",
+      "tanya": "Frasa ⁨كانجڠ نبي محمد ﷺ⁩ berarti…",
+      "pilihan": [
+        "Kanjeng Nabi Muhammad SAW",
+        "Kanjeng Nabi Ibrahim",
+        "Para sahabat Nabi",
+        "Ulama dan santri"
+      ],
+      "jawaban": "Kanjeng Nabi Muhammad SAW"
+    },
+    {
+      "level": 19,
+      "tipe": "pilihan",
+      "tanya": "Urutan 3 bulan Hijriyah yang benar adalah…",
+      "pilihan": [
+        "رجب – شعبان – رمضان",
+        "رمضان – شعبان – رجب",
+        "شوال – رمضان – شعبان",
+        "صفر – محرم – ربيع الأول"
+      ],
+      "jawaban": "رجب – شعبان – رمضان"
+    },
+    {
+      "level": 19,
+      "tipe": "pilihan",
+      "tanya": "Arti pasangan singkatan 'ظ' (atas) dan 'ج' (bawah) berturut-turut adalah…",
+      "pilihan": [
+        "ingdalem dan pira-pira",
+        "ing dan mangka",
+        "ingdalem dan mangka",
+        "rupane dan pira-pira"
+      ],
+      "jawaban": "ingdalem dan pira-pira"
+    },
+    {
+      "level": 19,
+      "tipe": "isian",
+      "tanya": "Ketik bacaan Latin dari frasa ⁨كٜورو ڠاجي⁩:",
+      "jawaban": "guru ngaji"
+    },
+    {
+      "level": 19,
+      "tipe": "isian",
+      "tanya": "Ketik makna singkatan 'خم' di bawah kata:",
+      "jawaban": "iku maujud"
+    },
+    {
+      "level": 19,
+      "tipe": "isian",
+      "tanya": "Ketik makna singkatan 'سف' di bawah kata:",
+      "jawaban": "supaya"
+    },
+    {
+      "level": 20,
+      "tipe": "benar_salah",
+      "tanya": "Dalam Nazhom Makna Pegon, 'م' di atas kata berarti 'utawi', sedangkan 'م' di bawah kata berarti 'Muhammad'.",
+      "jawaban": true
+    },
+    {
+      "level": 20,
+      "tipe": "benar_salah",
+      "tanya": "Singkatan 'ش' memiliki arti yang sama baik di atas maupun di bawah kata.",
+      "jawaban": false,
+      "penjelasan": "Di atas kata ش = lamun; di bawah kata ش = syarih."
+    },
+    {
+      "level": 20,
+      "tipe": "benar_salah",
+      "tanya": "Frasa ⁨دادي أمّة-تي كانجڠ نبي⁩ dalam Latihan 9 berarti 'dadi ummate Kanjeng Nabi'.",
+      "jawaban": true
+    },
+    {
+      "level": 20,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari frasa ⁨نحو كودو ديأڤالاكي⁩ adalah…",
+      "pilihan": [
+        "nahwu kudu diapalake",
+        "fiqih kudu diwaca",
+        "nahwu aja dilalekake",
+        "shorof kudu diapalake"
+      ],
+      "jawaban": "nahwu kudu diapalake"
+    },
+    {
+      "level": 20,
+      "tipe": "pilihan",
+      "tanya": "Pasangan bulan Internasional yang tepat adalah…",
+      "pilihan": [
+        "أبريل = April, يوليو = Juli",
+        "مارس = Mei, يونيو = Juni",
+        "فبراير = Januari, أغسطس = Agustus",
+        "مايو = Maret, ديسمبر = Desember"
+      ],
+      "jawaban": "أبريل = April, يوليو = Juli"
+    },
+    {
+      "level": 20,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'pira-pira pelajaran' adalah…",
+      "pilihan": [
+        "ڤيرا-ڤيرا ڤٓلاجاران",
+        "فيرا-فيرا فلاجاران",
+        "ڤارا-ڤارا ڤالاجاران",
+        "بيرا-بيرا بٓلاجاران"
+      ],
+      "jawaban": "ڤيرا-ڤيرا ڤٓلاجاران"
+    },
+    {
+      "level": 20,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari '٠٨٩٦-٠٨٩٨-٦٦٣٥' adalah…",
+      "pilihan": [
+        "0896-0898-6635",
+        "0896-0898-6653",
+        "0869-0898-6635",
+        "0896-0988-6635"
+      ],
+      "jawaban": "0896-0898-6635"
+    },
+    {
+      "level": 20,
+      "tipe": "isian",
+      "tanya": "Ketik bacaan Latin dari frasa ⁨موكٜا-موكٜا كوستي الله⁩:",
+      "jawaban": "muga-muga gusti allah",
+      "alternatif": [
+        "mugo-mugo gusti alloh",
+        "muga-muga gusti alloh",
+        "mugo-mugo gusti allah"
+      ]
+    },
+    {
+      "level": 20,
+      "tipe": "isian",
+      "tanya": "Ketik makna dari singkatan 'له' di atas kata:",
+      "jawaban": "karana arahe",
+      "alternatif": [
+        "kerana arahe",
+        "karono arahe"
+      ]
+    },
+    {
+      "level": 20,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari kode ⁨Rp ١.٩٧٥.٠٣٢⁩ (hanya angka tanpa Rp):",
+      "jawaban": "1.975.032",
+      "alternatif": [
+        "1975032"
+      ]
     }
   ]
 }
