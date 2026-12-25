@@ -79,7 +79,7 @@ const bersih=()=>{app.textContent='';scrollTo(0,0)};
 function profil(){
   bersih();el('h1','Siapa yang main?');
   db.list.forEach(p=>btn(`${p.avatar}  ${p.nama}\nLevel ${level(p)}, ${p.poin} poin`,()=>{db.aktif=p.id;simpan();home()},'menu'));
-  el('h2','Buat profil baru');
+  
   const semua=Object.values(RODA).flat();let av=semua[Math.floor(Math.random()*semua.length)];
   const buat=(tag,cls,text,induk)=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;induk.append(e);return e};
   el('p','Ketuk avatar untuk ganti','petunjuk');
