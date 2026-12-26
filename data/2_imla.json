@@ -71,7 +71,7 @@
       "tanya": "Huruf Pegon untuk bunyi 'ng' adalah…",
       "pilihan": [
         "ڠ",
-        "يٜ",
+        "ۑ",
         "كٜ",
         "ف"
       ],
@@ -104,7 +104,7 @@
     {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "Huruf Pegon untuk bunyi 'ny' ditulis يٜ.",
+      "tanya": "Huruf Pegon untuk bunyi 'ny' ditulis ۑ.",
       "jawaban": true
     },
     {
@@ -409,7 +409,7 @@
       "tipe": "benar_salah",
       "tanya": "Kata 'nyata' dalam Pegon ditulis ⁨ناتا⁩.",
       "jawaban": false,
-      "penjelasan": "Yang benar ⁨يٜاتا⁩ (ny → يٜ)."
+      "penjelasan": "Yang benar ⁨ۑاتا⁩ (ny → ۑ)."
     },
     {
       "level": 5,
@@ -418,7 +418,7 @@
       "pilihan": [
         "سيڠا",
         "سوڠا",
-        "سييٜا"
+        "سيۑا"
       ],
       "jawaban": "سيڠا"
     },
@@ -449,12 +449,12 @@
       "tipe": "pilihan",
       "tanya": "Tulisan Pegon untuk 'punya' adalah…",
       "pilihan": [
-        "ڤويٜا",
-        "فويٜا",
+        "ڤوۑا",
+        "فوۑا",
         "ڤونا",
         "ڤوڠا"
       ],
-      "jawaban": "ڤويٜا"
+      "jawaban": "ڤوۑا"
     },
     {
       "level": 5,
@@ -514,7 +514,7 @@
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Bacaan Latin dari ⁨سويٜي⁩ adalah…",
+      "tanya": "Bacaan Latin dari ⁨سوۑي⁩ adalah…",
       "pilihan": [
         "sunyi",
         "suni",
@@ -563,12 +563,12 @@
       "tipe": "pilihan",
       "tanya": "Tulisan Pegon untuk 'anyam' adalah…",
       "pilihan": [
-        "أيٜام",
+        "أۑام",
         "أنام",
         "أڠام",
-        "إييٜام"
+        "إيۑام"
       ],
-      "jawaban": "أيٜام"
+      "jawaban": "أۑام"
     },
     {
       "level": 6,
@@ -639,12 +639,12 @@
       "tipe": "pilihan",
       "tanya": "Tulisan Pegon untuk 'nyapu' adalah…",
       "pilihan": [
-        "يٜاڤو",
+        "ۑاڤو",
         "ڠاڤو",
         "نياڤو",
-        "يٜافو"
+        "ۑافو"
       ],
-      "jawaban": "يٜاڤو"
+      "jawaban": "ۑاڤو"
     },
     {
       "level": 7,
@@ -1083,12 +1083,12 @@
       "tipe": "pilihan",
       "tanya": "Tulisan Pegon untuk 'nyanyi' adalah…",
       "pilihan": [
-        "يٜايٜي",
+        "ۑاۑي",
         "ڠاڠي",
         "نيايي",
-        "يٜاني"
+        "ۑاني"
       ],
-      "jawaban": "يٜايٜي"
+      "jawaban": "ۑاۑي"
     },
     {
       "level": 12,
@@ -2264,7 +2264,7 @@
       "tipe": "susun",
       "tanya": "Susun kalimat Pegon+singkatan: 'banyu iku maring sawah'",
       "urutan": [
-        "بايٜو",
+        "باۑو",
         "خ",
         "ما",
         "ساواه"
@@ -2330,7 +2330,7 @@
     {
       "level": 24,
       "tipe": "pilihan",
-      "tanya": "Arti kalimat ⁨زَيْد م فا يٜاڤو⁩ (dengan singkatan makna) adalah…",
+      "tanya": "Arti kalimat ⁨زَيْد م فا ۑاڤو⁩ (dengan singkatan makna) adalah…",
       "pilihan": [
         "Zaid utawi sapa nyapu",
         "Zaid iku ing nyapu",
