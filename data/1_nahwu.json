@@ -7,9 +7,9 @@
     {
       "level": 1,
       "tipe": "benar_salah",
-      "tanya": "Dinamakan huruf jar karena memiliki sifat majrur, yaitu mengkasrahkan (menjarkan) isim yang jatuh setelahnya.",
+      "tanya": "Dinamakan huruf jar karena memiliki sifat majrur, yaitu mengkasrahkan isim yang jatuh setelahnya.",
       "jawaban": true,
-      "penjelasan": "Isim mufrad yang jatuh setelah huruf jar dibaca jar/majrur (umumnya berharakat kasrah)."
+      "penjelasan": "Isim mufrad yang jatuh setelah huruf jar dibaca majrur (umumnya berharakat kasrah)."
     },
     {
       "level": 1,
@@ -49,7 +49,7 @@
         "huruf istifham"
       ],
       "jawaban": "huruf jar",
-      "penjelasan": "Sifat utama huruf jar adalah menjarkan (mengkasrahkan) isim mufrad sesudahnya."
+      "penjelasan": "Sifat utama huruf jar adalah mengkasrahkan isim mufrad sesudahnya."
     },
     {
       "level": 1,
@@ -85,7 +85,7 @@
         "selalu bisa diberi tanwin"
       ],
       "jawaban": "1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat",
-      "penjelasan": "Titenan bentuk huruf membantu santri membedakan huruf dari isim dan fi'il secara cepat."
+      "penjelasan": "Diantara ciri-ciri / titenane huruf: 1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat"
     },
     {
       "level": 1,
@@ -102,7 +102,7 @@
     {
       "level": 2,
       "tipe": "benar_salah",
-      "tanya": "Jumlah huruf jar beserta huruf qasam dalam rumus dasar adalah 9 + 3 = 12, bukan 11.",
+      "tanya": "Jumlah huruf jar beserta huruf qasam dalam rumus dasar adalah 9 + 3 = 12",
       "jawaban": true,
       "penjelasan": "9 huruf jar dasar (مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ، بِـ، كَـ، لِـ) ditambah 3 huruf qasam (وَ، بِـ، تَـ) berjumlah 12."
     },
@@ -137,7 +137,7 @@
     {
       "level": 2,
       "tipe": "pilihan",
-      "tanya": "Berapakah jumlah huruf jar jika digabung dengan 3 huruf qasam (bukan 11)?",
+      "tanya": "Berapakah jumlah huruf jar jika digabung dengan 3 huruf qasam?",
       "pilihan": [
         "9 + 3 = 12",
         "8 + 3 = 11",
@@ -185,7 +185,7 @@
     {
       "level": 2,
       "tipe": "pilihan",
-      "tanya": "Review Lv 1: Mengapa مِنْ dan عَنْ mudah dikenali sebagai huruf?",
+      "tanya": "Mengapa مِنْ dan عَنْ mudah dikenali sebagai huruf?",
       "pilihan": [
         "terdiri dari 2 huruf hijaiyah dengan huruf kedua sukun",
         "selalu masuk ke fi'il",
@@ -225,7 +225,7 @@
     {
       "level": 3,
       "tipe": "pilihan",
-      "tanya": "Definisi: huruf yang berfungsi menyambung dua kata agar memiliki hukum i'rab yang sama disebut…",
+      "tanya": "Huruf yang berfungsi menyambung dua kata agar memiliki hukum i'rab yang sama disebut…",
       "pilihan": [
         "huruf 'athaf",
         "huruf jar",
@@ -274,7 +274,7 @@
     {
       "level": 3,
       "tipe": "pilihan",
-      "tanya": "Review Lv 1: Lengkapi harakat akhir isim berikut: فِي الْبَيْت...",
+      "tanya": "Lengkapi harakat akhir isim berikut: فِي الْبَيْت...",
       "pilihan": [
         "الْبَيْتِ",
         "الْبَيْتَ",
@@ -320,14 +320,14 @@
     {
       "level": 4,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 3: Huruf ثُمَّ terdiri dari dua huruf hijaiyah dengan tasydid di huruf kedua.",
+      "tanya": "Huruf ثُمَّ terdiri dari dua huruf hijaiyah dengan tasydid di huruf kedua.",
       "jawaban": true,
       "penjelasan": "Sesuai titenan huruf: maksimal 3 huruf hijaiyah dengan tasydid (atau 2 huruf bertasydid)."
     },
     {
       "level": 4,
       "tipe": "pilihan",
-      "tanya": "Definisi: kata yang digunakan untuk menanyakan sesuatu (tempat, waktu, keadaan, orang, atau benda) disebut…",
+      "tanya": "Kata yang digunakan untuk MENANYAKAN sesuatu (tempat, waktu, keadaan, orang, atau benda) disebut…",
       "pilihan": [
         "istifham",
         "'athaf",
@@ -390,7 +390,7 @@
     {
       "level": 4,
       "tipe": "pilihan",
-      "tanya": "Review Lv 2: Manakah yang BUKAN huruf jar?",
+      "tanya": "Manakah yang BUKAN huruf jar?",
       "pilihan": [
         "هَلْ",
         "رُبَّ",
@@ -403,7 +403,7 @@
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "'Amil nawashib (seperti أَنْ dan لَنْ) masuk ke fi'il mudhari' dan memfathahkan (menashabkan) akhirnya.",
+      "tanya": "Amil nawashib (seperti أَنْ dan لَنْ) masuk ke fi'il mudhari' dan memfathahkan (menashabkan) akhirnya.",
       "jawaban": true,
       "penjelasan": "Contoh: لَنْ يَذْهَبَ (dia tidak akan pergi)."
     },
@@ -424,7 +424,7 @@
     {
       "level": 5,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 4: Kata tanya مَنْ digunakan untuk menanyakan orang berakal ('siapa').",
+      "tanya": "Kata tanya مَنْ digunakan untuk menanyakan orang berakal ('siapa').",
       "jawaban": true,
       "penjelasan": "مَنْ = siapa (berakal), مَا = apa (tidak berakal)."
     },
@@ -437,7 +437,7 @@
         "'amil jawazim",
         "huruf jar"
       ],
-      "jawaban": "'amil nawashib",
+      "jawaban": "amil nawashib",
       "penjelasan": "Contoh dasar 'amil nawashib adalah أَنْ dan لَنْ."
     },
     {
@@ -493,7 +493,7 @@
     {
       "level": 5,
       "tipe": "pilihan",
-      "tanya": "Review Lv 3: Huruf 'athaf yang bermakna 'kemudian' dengan jeda waktu adalah…",
+      "tanya": "Huruf 'athaf yang bermakna 'kemudian' dengan jeda waktu adalah…",
       "pilihan": [
         "ثُمَّ",
         "فَـ",
@@ -520,7 +520,7 @@
     {
       "level": 6,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 1: Sifat majrur berarti mengkasrahkan (menjarkan) isim yang jatuh sesudah huruf jar.",
+      "tanya": "Sifat majrur berarti mengkasrahkan (menjarkan) isim yang jatuh sesudah huruf jar.",
       "jawaban": true,
       "penjelasan": "Karena sifat itulah dinamakan huruf jar."
     },
@@ -539,7 +539,7 @@
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Manakah kata yang BUKAN termasuk huruf (ditinjau dari titenan & jenis kata)?",
+      "tanya": "Manakah kata yang BUKAN termasuk huruf ?",
       "pilihan": [
         "الْمَسْجِدُ",
         "مِنْ",
@@ -551,19 +551,19 @@
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Review Lv 2: Pasangan jumlah huruf jar dan huruf qasam yang tepat adalah…",
+      "tanya": "Pasangan jumlah huruf jar dan huruf qasam yang tepat adalah…",
       "pilihan": [
         "9 huruf jar + 3 huruf qasam = 12",
         "8 huruf jar + 3 huruf qasam = 11",
         "9 huruf jar + 2 huruf qasam = 11"
       ],
       "jawaban": "9 huruf jar + 3 huruf qasam = 12",
-      "penjelasan": "Jumlah keseluruhannya adalah 12 (bukan 11)."
+      "penjelasan": "Jumlah keseluruhannya adalah 12."
     },
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Review Lv 5: Lengkapi fi'il mudhari' berikut: أُرِيدُ أَنْ … الْقُرْآنَ",
+      "tanya": "Lengkapi fi'il mudhari' berikut: أُرِيدُ أَنْ … الْقُرْآنَ",
       "pilihan": [
         "أَقْرَأَ",
         "أَقْرَأُ",
@@ -576,7 +576,7 @@
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Review Lv 4: Pilih kata tanya yang sesuai untuk jawaban: 'Di Demak' (فِي دِمَاك)",
+      "tanya": "Pilih kata tanya yang sesuai untuk jawaban: 'Di Demak' (فِي دِمَاك)",
       "pilihan": [
         "أَيْنَ",
         "مَتَى",
@@ -589,7 +589,7 @@
     {
       "level": 6,
       "tipe": "pilihan",
-      "tanya": "Review Lv 3: Pada جَاءَ زَيْدٌ وَعَمْرٌو, fungsi huruf وَ adalah…",
+      "tanya": "Pada جَاءَ زَيْدٌ وَعَمْرٌو, fungsi huruf وَ adalah…",
       "pilihan": [
         "huruf 'athaf",
         "huruf qasam",
@@ -629,7 +629,7 @@
     {
       "level": 7,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 5: Pada لَمْ يَكْتُبْ, huruf لَمْ adalah 'amil jazem.",
+      "tanya": "Pada لَمْ يَكْتُبْ, huruf لَمْ adalah 'amil jazem.",
       "jawaban": true,
       "penjelasan": "لَمْ menjazemkan fi'il mudhari' sehingga berakhir sukun."
     },
@@ -711,7 +711,7 @@
     {
       "level": 7,
       "tipe": "pilihan",
-      "tanya": "Review Lv 2: Contoh huruf jar yang hanya terdiri dari 1 huruf hijaiyah adalah…",
+      "tanya": "Contoh huruf jar yang hanya terdiri dari 1 huruf hijaiyah adalah…",
       "pilihan": [
         "بِـ، كَـ، لِـ",
         "مِنْ، عَنْ، فِي",
@@ -738,7 +738,7 @@
     {
       "level": 8,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 7: Dhamir أَنْتُمْ digunakan untuk kalian banyak laki-laki.",
+      "tanya": "Dhamir أَنْتُمْ digunakan untuk kalian banyak laki-laki.",
       "jawaban": true,
       "penjelasan": "أَنْتُمْ adalah dhamir munfashil rafa' untuk jamak mudzakkar mukhathab."
     },
@@ -820,7 +820,7 @@
     {
       "level": 8,
       "tipe": "pilihan",
-      "tanya": "Review Lv 4: Manakah yang termasuk kata tanya tentang keadaan?",
+      "tanya": "Manakah yang termasuk kata tanya tentang keadaan?",
       "pilihan": [
         "كَيْفَ",
         "أَيْنَ",
@@ -847,7 +847,7 @@
     {
       "level": 9,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 8: Isim isyarah هَاتَانِ digunakan untuk dua orang/benda muannats (dekat).",
+      "tanya": "Isim isyarah هَاتَانِ digunakan untuk dua orang/benda muannats (dekat).",
       "jawaban": true,
       "penjelasan": "Contoh: هَاتَانِ طَالِبَتَانِ (ini dua siswi)."
     },
@@ -929,7 +929,7 @@
     {
       "level": 9,
       "tipe": "pilihan",
-      "tanya": "Review Lv 7: Manakah pasangan dhamir yang tepat untuk 'dia (1 pr)' dan 'mereka (banyak lk)'?",
+      "tanya": "Manakah pasangan dhamir yang tepat untuk 'dia (1 pr)' dan 'mereka (banyak lk)'?",
       "pilihan": [
         "هِيَ dan هُمْ",
         "هُوَ dan هُنَّ",
@@ -956,7 +956,7 @@
     {
       "level": 10,
       "tipe": "benar_salah",
-      "tanya": "Review Lv 1: Kata عَنْ dan إِلَى termasuk huruf jar.",
+      "tanya": "Kata عَنْ dan إِلَى termasuk huruf jar.",
       "jawaban": true,
       "penjelasan": "عَنْ (2 huruf, 1 sukun) dan إِلَى (3 huruf dengan huruf 'illat) keduanya huruf jar."
     },
@@ -1012,7 +1012,7 @@
     {
       "level": 10,
       "tipe": "pilihan",
-      "tanya": "Review Lv 8: Isim isyarah untuk menunjuk 'itu' (jauh, 1 benda mudzakkar) adalah…",
+      "tanya": "Isim isyarah untuk menunjuk 'itu' (jauh, 1 benda mudzakkar) adalah…",
       "pilihan": [
         "ذٰلِكَ",
         "تِلْكَ",
@@ -1025,7 +1025,7 @@
     {
       "level": 10,
       "tipe": "pilihan",
-      "tanya": "Review Lv 6: Manakah kata yang memenuhi titenan huruf (2 huruf, salah satu sukun)?",
+      "tanya": "Manakah kata yang memenuhi titenan huruf (2 huruf, salah satu sukun)?",
       "pilihan": [
         "لَمْ، لَنْ، بَلْ",
         "هٰذَا، ذٰلِكَ",
@@ -1038,14 +1038,14 @@
     {
       "level": 10,
       "tipe": "pilihan",
-      "tanya": "Review Lv 5: Pada kalimat لَا تَغْضَبْ, kata لَا termasuk…",
+      "tanya": "Pada kalimat لَا تَغْضَبْ, kata لَا termasuk…",
       "pilihan": [
         "'amil jazem (la nahiyah)",
         "huruf 'athaf",
         "huruf jar",
         "isim maushul"
       ],
-      "jawaban": "'amil jazem (la nahiyah)",
+      "jawaban": "amil jazem (la nahiyah)",
       "penjelasan": "La nahiyah melarang sekaligus menjazemkan fi'il mudhari'."
     },
     {
@@ -1137,7 +1137,7 @@
         "huruf jar",
         "huruf 'athaf"
       ],
-      "jawaban": "'amil nawashib",
+      "jawaban": "amil nawashib",
       "penjelasan": "لَنْ menashabkan fi'il mudhari' يَكْسَلَ."
     },
     {
@@ -1420,7 +1420,7 @@
         "huruf jar",
         "huruf qasam"
       ],
-      "jawaban": "'amil jawazim",
+      "jawaban": "amil jawazim",
       "penjelasan": "Contoh dasarnya: لَمْ، لَمَّا، لَا النَّاهِيَة."
     },
     {
