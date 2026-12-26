@@ -132,6 +132,11 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .baris-riwayat h2{margin:0}
 .baris-riwayat button.btn-wa{width:auto;margin:0;padding:6px 12px;font-size:.9rem;background:#1e8e5a;border-color:#146640;color:#fff}
 .peta .jeda-aktif{border-color:var(--gold);border-style:dashed}
+.promo-atur{margin-top:14px;padding-top:12px;border-top:2px solid var(--line);display:grid;gap:8px;text-align:center}
+.promo-atur small{color:var(--muted);font-size:.82rem}
+.promo-atur a.btn-link,.promo-atur button.btn-donasi{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0;padding:12px 14px;border-radius:14px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;box-sizing:border-box}
+.promo-atur a.btn-link{background:var(--a);border:2px solid var(--a2);color:#fff}
+.promo-atur button.btn-donasi{background:var(--card);border:2px solid var(--gold);color:var(--ink)}
 
 </style></head><body><main id="app">Memuat…</main>
 <script>
@@ -351,6 +356,21 @@ function pengaturan(){
     b.onclick=()=>{atur[k]=!atur[k];save('atur',atur);tema();isi();bunyi(true)};isi();
   });
   node('button','','Tutup',laci).onclick=()=>tutup();
+  const promo=node('div','promo-atur','',laci);
+  node('small','','Coba aplikasi lain dari kami:',promo);
+  const linkApp=node('a','btn-link','📖 Rindu Qur\'an',promo);
+  linkApp.href='https://dukunexcel.github.io/rinduQuran';
+  linkApp.target='_blank';
+  linkApp.rel='noopener';
+  const btnDonasi=node('button','btn-donasi','☕ Traktir kopi / pulsa · 0857-0856-7379',promo);
+  btnDonasi.onclick=()=>{
+    const no='085708567379';
+    if(navigator.clipboard?.writeText){
+      navigator.clipboard.writeText(no).then(()=>toast('Nomor disalin: 0857-0856-7379'),()=>toast('Kirim ke: 0857-0856-7379'));
+    }else{
+      toast('Kirim ke: 0857-0856-7379');
+    }
+  };
 }
 [['profil','👤','Profil',()=>profil()],['beranda','🏠','Beranda',()=>home()],['atur','⚙️','Pengaturan',pengaturan]].forEach(([id,i,t,fn])=>{
   const b=node('button','','',dock);b.dataset.id=id;node('span','',i,b);node('small','',t,b);b.onclick=fn;
