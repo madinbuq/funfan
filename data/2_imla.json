@@ -1942,23 +1942,16 @@
     {
       "level": 20,
       "tipe": "isian",
-      "tanya": "Ketik bacaan Latin dari frasa ⁨موكٜا-موكٜا كوستي الله⁩:",
-      "jawaban": "muga-muga gusti allah",
-      "alternatif": [
-        "mugo-mugo gusti alloh",
-        "muga-muga gusti alloh",
-        "mugo-mugo gusti allah"
-      ]
+      "tanya": "Ketik bacaan Latin dari kata Pegon ⁨داڤور⁩:",
+      "jawaban": "dapur",
+      "penjelasan": "د(d) + ا(a) + ڤ(p) + و(u) + ر(r) = dapur."
     },
     {
       "level": 20,
       "tipe": "isian",
-      "tanya": "Ketik makna dari singkatan 'له' di atas kata:",
-      "jawaban": "karana arahe",
-      "alternatif": [
-        "kerana arahe",
-        "karono arahe"
-      ]
+      "tanya": "Ketik angka Latin dari ⁨٧٦٨٠⁩:",
+      "jawaban": "7680",
+      "penjelasan": "٧=7, ٦=6, ٨=8, ٠=0."
     },
     {
       "level": 20,
@@ -1968,6 +1961,518 @@
       "alternatif": [
         "1975032"
       ]
+    },
+    {
+      "level": 21,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari ⁨٢٤٦٨⁩:",
+      "jawaban": "2468",
+      "penjelasan": "٢=2, ٤=4, ٦=6, ٨=8."
+    },
+    {
+      "level": 21,
+      "tipe": "benar_salah",
+      "tanya": "Kalimat Pegon ⁨بوكو خ ظ لٓماري⁩ dibaca 'buku iku ingdalem lemari'.",
+      "jawaban": true,
+      "penjelasan": "خ = iku, ظ = ingdalem."
+    },
+    {
+      "level": 21,
+      "tipe": "benar_salah",
+      "tanya": "Bulan Hijriyah ke-2 adalah 'رمضان'.",
+      "jawaban": false,
+      "penjelasan": "Bulan ke-2 Hijriyah adalah صفر (Shafar)."
+    },
+    {
+      "level": 21,
+      "tipe": "pilihan",
+      "tanya": "Manakah penulisan diftong 'SIANG' dalam Pegon yang benar?",
+      "pilihan": [
+        "سياڠ",
+        "سيهاڠ",
+        "سيياڠ",
+        "Benar semua"
+      ],
+      "jawaban": "Benar semua",
+      "penjelasan": "Sesuai Latihan 4, 'SIANG' boleh ditulis سياڠ, سيهاڠ, atau سيياڠ."
+    },
+    {
+      "level": 21,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'April' dan 'Juni' dalam Arab secara berurutan adalah…",
+      "pilihan": [
+        "أبريل – يونيو",
+        "مارس – مايو",
+        "أبريل – يوليو",
+        "يناير – يونيو"
+      ],
+      "jawaban": "أبريل – يونيو"
+    },
+    {
+      "level": 21,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'مايو' dalam bahasa Indonesia adalah…",
+      "pilihan": [
+        "Mei",
+        "Maret",
+        "Juni"
+      ],
+      "jawaban": "Mei"
+    },
+    {
+      "level": 21,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Pegon untuk 'haus' yang memakai hamzah adalah…",
+      "pilihan": [
+        "هاؤس",
+        "هايس",
+        "حوس",
+        "هاس"
+      ],
+      "jawaban": "هاؤس"
+    },
+    {
+      "level": 21,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'Budi tuku sega'",
+      "urutan": [
+        "بودي",
+        "توكو",
+        "سٓكٜا"
+      ],
+      "penjelasan": "بودي (Budi) توكو (tuku) سٓكٜا (sega)."
+    },
+    {
+      "level": 21,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'Sari lunga pasar'",
+      "urutan": [
+        "ساري",
+        "لوڠا",
+        "ڤاسار"
+      ],
+      "penjelasan": "ساري (Sari) لوڠا (lunga) ڤاسار (pasar)."
+    },
+    {
+      "level": 21,
+      "tipe": "susun",
+      "tanya": "Susun kalimat Pegon+singkatan: 'buku iku ingdalem lemari'",
+      "urutan": [
+        "بوكو",
+        "خ",
+        "ظ",
+        "لٓماري"
+      ],
+      "penjelasan": "خ = iku, ظ = ingdalem."
+    },
+    {
+      "level": 22,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari ⁨١٠٠١⁩:",
+      "jawaban": "1001",
+      "penjelasan": "١=1, ٠=0, ٠=0, ١=1."
+    },
+    {
+      "level": 22,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'BAIK' dalam Pegon bisa ditulis ⁨بائك⁩ maupun ⁨باهيك⁩.",
+      "jawaban": true,
+      "penjelasan": "Sesuai lembar diftong, baik punya lebih dari satu cara tulis."
+    },
+    {
+      "level": 22,
+      "tipe": "benar_salah",
+      "tanya": "Bulan 'يوليو' dalam bahasa Indonesia adalah 'Juni'.",
+      "jawaban": false,
+      "penjelasan": "يوليو = Juli; يونيو = Juni."
+    },
+    {
+      "level": 22,
+      "tipe": "pilihan",
+      "tanya": "Manakah penulisan diftong 'BAIK' yang benar menurut lembar latihan?",
+      "pilihan": [
+        "بائك",
+        "باهيك",
+        "بَيْئك",
+        "Benar semua"
+      ],
+      "jawaban": "Benar semua",
+      "penjelasan": "Ketiga bentuk tersebut tercantum pada lembar latihan diftong."
+    },
+    {
+      "level": 22,
+      "tipe": "pilihan",
+      "tanya": "Tulisan Arab untuk bulan 'November' adalah…",
+      "pilihan": [
+        "نوفمبر",
+        "ديسمبر",
+        "أكتوبر"
+      ],
+      "jawaban": "نوفمبر"
+    },
+    {
+      "level": 22,
+      "tipe": "pilihan",
+      "tanya": "Bulan Hijriyah ke-4 (setelah Rabi'ul Awal) adalah…",
+      "pilihan": [
+        "ربيع الآخر",
+        "جمادى الأولى",
+        "صفر",
+        "شعبان"
+      ],
+      "jawaban": "ربيع الآخر"
+    },
+    {
+      "level": 22,
+      "tipe": "pilihan",
+      "tanya": "Kombinasi kode 'AB-90CD' jika angkanya diubah Arab-Hindi menjadi…",
+      "pilihan": [
+        "أب-٩٠چد",
+        "اب-٠٩جد",
+        "أڤ-٩٠چد",
+        "أب-٩٥چد"
+      ],
+      "jawaban": "أب-٩٠چد"
+    },
+    {
+      "level": 22,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'ibu tuku gula'",
+      "urutan": [
+        "إيبو",
+        "توكو",
+        "كٜولا"
+      ],
+      "penjelasan": "إيبو (ibu) توكو (tuku) كٜولا (gula)."
+    },
+    {
+      "level": 22,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'bapak ngombe kopi'",
+      "urutan": [
+        "باڤاك",
+        "ڠومبَيْ",
+        "كوڤي"
+      ],
+      "penjelasan": "باڤاك (bapak) ڠومبَيْ (ngombe) كوڤي (kopi)."
+    },
+    {
+      "level": 22,
+      "tipe": "susun",
+      "tanya": "Susun kalimat Pegon+singkatan: 'santri iku ngaji kitab'",
+      "urutan": [
+        "سانتري",
+        "خ",
+        "ڠاجي",
+        "كتاب"
+      ],
+      "penjelasan": "خ = iku."
+    },
+    {
+      "level": 23,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari ⁨٨٥٣٠⁩:",
+      "jawaban": "8530",
+      "penjelasan": "٨=8, ٥=5, ٣=3, ٠=0."
+    },
+    {
+      "level": 23,
+      "tipe": "benar_salah",
+      "tanya": "Pada kalimat Pegon ⁨أحمد م سانتري⁩, huruf 'م' di atas kata dibaca 'utawi'.",
+      "jawaban": true,
+      "penjelasan": "م di atas kata = utawi."
+    },
+    {
+      "level": 23,
+      "tipe": "benar_salah",
+      "tanya": "Bulan Hijriyah ke-7 adalah 'شعبان'.",
+      "jawaban": false,
+      "penjelasan": "Bulan ke-7 = رجب (Rajab); bulan ke-8 = شعبان (Sya'ban)."
+    },
+    {
+      "level": 23,
+      "tipe": "pilihan",
+      "tanya": "Manakah penulisan yang SALAH untuk kata 'santai' dalam Pegon?",
+      "pilihan": [
+        "سانتاي",
+        "سانتائ",
+        "Benar semua",
+        "Salah semua"
+      ],
+      "jawaban": "Benar semua",
+      "penjelasan": "Baik سانتاي maupun سانتائ diterima sebagai padanan diftong 'ai' — tidak ada yang salah di antara dua opsi pertama."
+    },
+    {
+      "level": 23,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari kalimat Pegon+singkatan ⁨ڤَيْنا خ ظ تاس⁩ adalah…",
+      "pilihan": [
+        "pena iku ingdalem tas",
+        "pena iku ing tas",
+        "buku iku ingdalem tas"
+      ],
+      "jawaban": "pena iku ingdalem tas"
+    },
+    {
+      "level": 23,
+      "tipe": "pilihan",
+      "tanya": "Pasangan bulan Arab yang BENAR adalah…",
+      "pilihan": [
+        "يناير = Januari",
+        "مارس = Mei",
+        "يوليو = Juni",
+        "نوفمبر = Desember"
+      ],
+      "jawaban": "يناير = Januari"
+    },
+    {
+      "level": 23,
+      "tipe": "pilihan",
+      "tanya": "Urutan bulan Hijriyah ke-5 dan ke-6 adalah…",
+      "pilihan": [
+        "جمادى الأولى – جمادى الآخرة",
+        "ربيع الأول – ربيع الآخر",
+        "ذو القعدة – ذو الحجة",
+        "رجب – شعبان"
+      ],
+      "jawaban": "جمادى الأولى – جمادى الآخرة"
+    },
+    {
+      "level": 23,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'adi maca buku'",
+      "urutan": [
+        "أدي",
+        "ماچا",
+        "بوكو"
+      ],
+      "penjelasan": "أدي (adi) ماچا (maca) بوكو (buku)."
+    },
+    {
+      "level": 23,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'pak guru rawuh'",
+      "urutan": [
+        "ڤاك",
+        "كٜورو",
+        "راووه"
+      ],
+      "penjelasan": "ڤاك (pak) كٜورو (guru) راووه (rawuh)."
+    },
+    {
+      "level": 23,
+      "tipe": "susun",
+      "tanya": "Susun kalimat Pegon+singkatan: 'banyu iku maring sawah'",
+      "urutan": [
+        "بايٜو",
+        "خ",
+        "ما",
+        "ساواه"
+      ],
+      "penjelasan": "خ = iku, ما = maring."
+    },
+    {
+      "level": 24,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari ⁨٠٨٢١٣٥⁩:",
+      "jawaban": "082135",
+      "penjelasan": "٠=0, ٨=8, ٢=2, ١=1, ٣=3, ٥=5."
+    },
+    {
+      "level": 24,
+      "tipe": "benar_salah",
+      "tanya": "Dalam kombinasi bulan 'رمضان ١٤٤٧ هـ', angka ١٤٤٧ dibaca 1447.",
+      "jawaban": true
+    },
+    {
+      "level": 24,
+      "tipe": "benar_salah",
+      "tanya": "Kata 'sapi putih' ditulis Pegon ⁨ساڤي فوطيه⁩.",
+      "jawaban": false,
+      "penjelasan": "Yang benar ⁨ساڤي ڤوتيه⁩ (p memakai ڤ, t memakai ت)."
+    },
+    {
+      "level": 24,
+      "tipe": "pilihan",
+      "tanya": "Manakah penulisan yang BENAR untuk kata 'LAUT'?",
+      "pilihan": [
+        "لاؤت",
+        "لوت",
+        "لايت",
+        "Salah semua"
+      ],
+      "jawaban": "لاؤت",
+      "penjelasan": "Sesuai lembar vokal/diftong: laut → لاؤت (atau لاهوت)."
+    },
+    {
+      "level": 24,
+      "tipe": "pilihan",
+      "tanya": "Bulan 'أغسطس' adalah bulan ke- berapa dalam tahun Masehi?",
+      "pilihan": [
+        "Ke-8 (Agustus)",
+        "Ke-9 (September)",
+        "Ke-10 (Oktober)"
+      ],
+      "jawaban": "Ke-8 (Agustus)"
+    },
+    {
+      "level": 24,
+      "tipe": "pilihan",
+      "tanya": "Manakah penulisan yang BENAR untuk kode 'KL-407XY'?",
+      "pilihan": [
+        "كل-٤٠٧كسي",
+        "قل-٤٠٧كسي",
+        "كل-٤٥٧كسي",
+        "كل-٠٤٧كسي"
+      ],
+      "jawaban": "كل-٤٠٧كسي"
+    },
+    {
+      "level": 24,
+      "tipe": "pilihan",
+      "tanya": "Arti kalimat ⁨زَيْد م فا يٜاڤو⁩ (dengan singkatan makna) adalah…",
+      "pilihan": [
+        "Zaid utawi sapa nyapu",
+        "Zaid iku ing nyapu",
+        "Zaid kelawan nyapu",
+        "Zaid senajan nyapu"
+      ],
+      "jawaban": "Zaid utawi sapa nyapu"
+    },
+    {
+      "level": 24,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'budi nulis layang'",
+      "urutan": [
+        "بودي",
+        "نوليس",
+        "لاياڠ"
+      ],
+      "penjelasan": "بودي (budi) نوليس (nulis) لاياڠ (layang)."
+    },
+    {
+      "level": 24,
+      "tipe": "susun",
+      "tanya": "Susun frasa Pegon: 'siti tuku roti'",
+      "urutan": [
+        "سيتي",
+        "توكو",
+        "روتي"
+      ],
+      "penjelasan": "سيتي (siti) توكو (tuku) روتي (roti)."
+    },
+    {
+      "level": 24,
+      "tipe": "susun",
+      "tanya": "Susun kalimat bulan Hijriyah: 'Rajab – Sya'ban – Ramadhan'",
+      "urutan": [
+        "رجب",
+        "شعبان",
+        "رمضان"
+      ],
+      "penjelasan": "Urutan bulan ke-7, ke-8, dan ke-9 Hijriyah."
+    },
+    {
+      "level": 25,
+      "tipe": "isian",
+      "tanya": "Ketik angka Latin dari ⁨١٤٤٧⁩:",
+      "jawaban": "1447",
+      "penjelasan": "١=1, ٤=4, ٤=4, ٧=7."
+    },
+    {
+      "level": 25,
+      "tipe": "benar_salah",
+      "tanya": "Bulan ke-11 Hijriyah adalah 'ذو القعدة' dan ke-12 adalah 'ذو الحجة'.",
+      "jawaban": true
+    },
+    {
+      "level": 25,
+      "tipe": "benar_salah",
+      "tanya": "Di dalam kata sandi 'p1g2', penulisan Pegon yang benar adalah ⁨ف١ك٢⁩.",
+      "jawaban": false,
+      "penjelasan": "Yang benar ⁨ڤ١كٜ٢⁩ (p→ڤ, g→كٜ)."
+    },
+    {
+      "level": 25,
+      "tipe": "pilihan",
+      "tanya": "Manakah pasangan penulisan diftong yang SALAH?",
+      "pilihan": [
+        "SIANG = سوڠ",
+        "BAIK = بوك",
+        "LAUT = ليت",
+        "Salah semua"
+      ],
+      "jawaban": "Salah semua",
+      "penjelasan": "Ketiga pasangan di atas semuanya keliru ejaan vokalnya."
+    },
+    {
+      "level": 25,
+      "tipe": "pilihan",
+      "tanya": "Urutan 3 bulan Internasional yang benar adalah…",
+      "pilihan": [
+        "أكتوبر – نوفمبر – ديسمبر",
+        "سبتمبر – ديسمبر – نوفمبر",
+        "أبريل – مايو – مارس"
+      ],
+      "jawaban": "أكتوبر – نوفمبر – ديسمبر"
+    },
+    {
+      "level": 25,
+      "tipe": "pilihan",
+      "tanya": "Bacaan Latin dari ⁨لٓماري خ ظ كٜوداڠ⁩ adalah…",
+      "pilihan": [
+        "lemari iku ingdalem gudang",
+        "lemari iku ing gudang",
+        "kursi iku ingdalem gudang",
+        "lemari iku maring gudang"
+      ],
+      "jawaban": "lemari iku ingdalem gudang"
+    },
+    {
+      "level": 25,
+      "tipe": "pilihan",
+      "tanya": "Bulan Hijriyah ke-1 dan ke-10 secara berurutan adalah…",
+      "pilihan": [
+        "محرم – شوال",
+        "صفر – رمضان",
+        "محرم – ذو الحجة",
+        "رجب – شوال"
+      ],
+      "jawaban": "محرم – شوال"
+    },
+    {
+      "level": 25,
+      "tipe": "susun",
+      "tanya": "Susun urutan bulan Internasional: 'Januari – Februari – Maret'",
+      "urutan": [
+        "يناير",
+        "فبراير",
+        "مارس"
+      ],
+      "penjelasan": "Bulan ke-1, ke-2, dan ke-3 Masehi."
+    },
+    {
+      "level": 25,
+      "tipe": "susun",
+      "tanya": "Susun kalimat Pegon+singkatan: 'murid iku kelawan tekun'",
+      "urutan": [
+        "موريد",
+        "خ",
+        "مط",
+        "تٓكون"
+      ],
+      "penjelasan": "خ = iku, مط = kelawan."
+    },
+    {
+      "level": 25,
+      "tipe": "susun",
+      "tanya": "Susun urutan bulan Hijriyah: 'Syawwal – Dzulqa'dah – Dzulhijjah'",
+      "urutan": [
+        "شوال",
+        "ذو القعدة",
+        "ذو الحجة"
+      ],
+      "penjelasan": "Bulan ke-10, ke-11, dan ke-12 Hijriyah."
     }
   ]
 }
