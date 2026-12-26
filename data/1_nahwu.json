@@ -1,0 +1,1632 @@
+{
+  "id": "1_nahwu",
+  "judul": "Nahwu 1: Huruf",
+  "ikon": "📘",
+  "warna": "#1e8e5a",
+  "soal": [
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Dinamakan huruf jar karena memiliki sifat majrur, yaitu mengkasrahkan (menjarkan) isim yang jatuh setelahnya.",
+      "jawaban": true,
+      "penjelasan": "Isim mufrad yang jatuh setelah huruf jar dibaca jar/majrur (umumnya berharakat kasrah)."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Huruf فِي (di dalam) dapat masuk ke fi'il (kata kerja).",
+      "jawaban": false,
+      "penjelasan": "Huruf jar hanya masuk ke isim (kata benda), tidak pernah masuk ke fi'il."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Salah satu ciri praktis huruf adalah terdiri dari satu huruf hijaiyah saja, atau dua huruf yang salah satunya sukun.",
+      "jawaban": true,
+      "penjelasan": "Contoh 1 huruf: بِـ، لِـ، وَ. Contoh 2 huruf salah satunya mati: مِنْ، عَنْ، فِي، هَلْ."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Kata إِلَى (ke) termasuk huruf jar dan memiliki huruf 'illat (alif maqshurah) di akhirnya.",
+      "jawaban": true,
+      "penjelasan": "إِلَى terdiri dari 3 huruf dengan huruf 'illat di akhir, ciri khas huruf yang mudah dikenali."
+    },
+    {
+      "level": 1,
+      "tipe": "benar_salah",
+      "tanya": "Huruf jar عَلَى membuat isim sesudahnya dibaca rafa' (dhammah).",
+      "jawaban": false,
+      "penjelasan": "عَلَى adalah huruf jar yang menjarkan/mengkasrahkan isim sesudahnya."
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Huruf yang memiliki sifat majrur (mengkasrahkan isim yang jatuh setelahnya) adalah…",
+      "pilihan": [
+        "huruf jar",
+        "huruf 'athaf",
+        "huruf istifham"
+      ],
+      "jawaban": "huruf jar",
+      "penjelasan": "Sifat utama huruf jar adalah menjarkan (mengkasrahkan) isim mufrad sesudahnya."
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Manakah huruf jar yang bermakna 'dari'?",
+      "pilihan": [
+        "مِنْ",
+        "إِلَى",
+        "فِي"
+      ],
+      "jawaban": "مِنْ",
+      "penjelasan": "مِنْ = dari, إِلَى = ke, فِي = di dalam."
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Lengkapi harakat akhir isim berikut: عَلَى الْمَكْتَب...",
+      "pilihan": [
+        "الْمَكْتَبِ",
+        "الْمَكْتَبَ",
+        "الْمَكْتَبُ"
+      ],
+      "jawaban": "الْمَكْتَبِ",
+      "penjelasan": "Didahului huruf jar عَلَى, maka isim mufrad berakhir kasrah (الْمَكْتَبِ)."
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Ciri praktis (titenan) huruf dalam bahasa Arab adalah…",
+      "pilihan": [
+        "1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat",
+        "selalu terdiri dari 4 huruf atau lebih",
+        "selalu bisa diberi tanwin"
+      ],
+      "jawaban": "1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat",
+      "penjelasan": "Titenan bentuk huruf membantu santri membedakan huruf dari isim dan fi'il secara cepat."
+    },
+    {
+      "level": 1,
+      "tipe": "pilihan",
+      "tanya": "Manakah kelompok yang semuanya merupakan huruf jar dasar?",
+      "pilihan": [
+        "مِنْ، إِلَى، عَنْ، عَلَى، فِي",
+        "وَ، فَـ، ثُمَّ",
+        "هَلْ، أَ"
+      ],
+      "jawaban": "مِنْ، إِلَى، عَنْ، عَلَى، فِي",
+      "penjelasan": "Kelimanya adalah huruf jar utama yang paling sering dijumpai."
+    },
+    {
+      "level": 2,
+      "tipe": "benar_salah",
+      "tanya": "Jumlah huruf jar beserta huruf qasam dalam rumus dasar adalah 9 + 3 = 12, bukan 11.",
+      "jawaban": true,
+      "penjelasan": "9 huruf jar dasar (مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ، بِـ، كَـ، لِـ) ditambah 3 huruf qasam (وَ، بِـ، تَـ) berjumlah 12."
+    },
+    {
+      "level": 2,
+      "tipe": "benar_salah",
+      "tanya": "Huruf qasam تَـ (ta') bebas digunakan untuk bersumpah dengan isim selain lafadz Allah.",
+      "jawaban": false,
+      "penjelasan": "Ta' qasam khusus masuk ke lafadz jalalah اللّٰهِ saja (تَاللّٰهِ)."
+    },
+    {
+      "level": 2,
+      "tipe": "benar_salah",
+      "tanya": "Huruf رُبَّ termasuk huruf jar yang terdiri dari dua huruf dengan tasydid.",
+      "jawaban": true,
+      "penjelasan": "رُبَّ adalah huruf jar bermakna 'betapa banyak/sedikit' yang khusus masuk ke isim nakirah."
+    },
+    {
+      "level": 2,
+      "tipe": "benar_salah",
+      "tanya": "Huruf jar بِـ، كَـ، لِـ merupakan contoh huruf yang terdiri dari satu huruf hijaiyah saja.",
+      "jawaban": true,
+      "penjelasan": "Ba' (بِـ), kaf (كَـ), dan lam (لِـ) semuanya terdiri dari satu huruf."
+    },
+    {
+      "level": 2,
+      "tipe": "benar_salah",
+      "tanya": "Huruf qasam (sumpah) menjadikan isim sesudahnya manshub (fathah).",
+      "jawaban": false,
+      "penjelasan": "Huruf qasam adalah bagian dari huruf jar, sehingga isim sesudahnya wajib dibaca majrur (kasrah)."
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Berapakah jumlah huruf jar jika digabung dengan 3 huruf qasam (bukan 11)?",
+      "pilihan": [
+        "9 + 3 = 12",
+        "8 + 3 = 11",
+        "7 + 3 = 10"
+      ],
+      "jawaban": "9 + 3 = 12",
+      "penjelasan": "Terdapat 9 huruf jar dan 3 huruf qasam (وَ، بِـ، تَـ), totalnya 12."
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Manakah yang termasuk 3 huruf qasam (sumpah)?",
+      "pilihan": [
+        "وَ، بِـ، تَـ",
+        "مِنْ، إِلَى، فِي",
+        "رُبَّ، كَـ، لِـ"
+      ],
+      "jawaban": "وَ، بِـ، تَـ",
+      "penjelasan": "Ketiga huruf qasam adalah wawu (وَ), ba' (بِـ), dan ta' (تَـ)."
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Contoh penggunaan ta' qasam yang benar adalah…",
+      "pilihan": [
+        "تَاللّٰهِ",
+        "تَالْمَسْجِدِ",
+        "تَالْكِتَابِ"
+      ],
+      "jawaban": "تَاللّٰهِ",
+      "penjelasan": "Ta' qasam hanya boleh masuk pada lafadz Allah."
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Huruf jar yang bermakna 'seperti' (penyerupaan) adalah…",
+      "pilihan": [
+        "كَـ",
+        "بِـ",
+        "لِـ"
+      ],
+      "jawaban": "كَـ",
+      "penjelasan": "كَـ bermakna 'seperti' (tasybih), contoh: كَالْأَسَدِ."
+    },
+    {
+      "level": 2,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 1: Mengapa مِنْ dan عَنْ mudah dikenali sebagai huruf?",
+      "pilihan": [
+        "terdiri dari 2 huruf hijaiyah dengan huruf kedua sukun",
+        "selalu masuk ke fi'il",
+        "selalu berharakat dhammah"
+      ],
+      "jawaban": "terdiri dari 2 huruf hijaiyah dengan huruf kedua sukun",
+      "penjelasan": "Keduanya sesuai titenan huruf 2 huruf hijaiyah dengan salah satunya mati/sukun."
+    },
+    {
+      "level": 3,
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'athaf adalah kata sambung yang membuat ma'thuf mengikuti i'rab ma'thuf 'alaih.",
+      "jawaban": true,
+      "penjelasan": "Jika ma'thuf 'alaih rafa'/nashab/jar, maka ma'thuf sesudah huruf 'athaf ikut sama."
+    },
+    {
+      "level": 3,
+      "tipe": "benar_salah",
+      "tanya": "Huruf ثُمَّ menunjukkan urutan langsung tanpa jeda waktu.",
+      "jawaban": false,
+      "penjelasan": "ثُمَّ menunjukkan urutan dengan jeda waktu (tarakhi); yang langsung tanpa jeda adalah فَـ."
+    },
+    {
+      "level": 3,
+      "tipe": "benar_salah",
+      "tanya": "Pada frasa وَاللّٰهِ, huruf وَ adalah wawu qasam, bukan wawu 'athaf.",
+      "jawaban": true,
+      "penjelasan": "Review Lv 2: وَاللّٰهِ bermakna 'demi Allah' dan menjarkan lafadz Allah."
+    },
+    {
+      "level": 3,
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'athaf بَلْ bermakna 'bahkan / melainkan'.",
+      "jawaban": true,
+      "penjelasan": "بَلْ berfungsi memalingkan hukum dari kata sebelumnya (idhrab)."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Definisi: huruf yang berfungsi menyambung dua kata agar memiliki hukum i'rab yang sama disebut…",
+      "pilihan": [
+        "huruf 'athaf",
+        "huruf jar",
+        "huruf istifham"
+      ],
+      "jawaban": "huruf 'athaf",
+      "penjelasan": "Huruf 'athaf menghubungkan ma'thuf ke ma'thuf 'alaih."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Huruf 'athaf yang bermakna 'lalu/segera' (tanpa jeda lama) adalah…",
+      "pilihan": [
+        "فَـ",
+        "ثُمَّ",
+        "أَوْ"
+      ],
+      "jawaban": "فَـ",
+      "penjelasan": "فَـ menunjukkan urutan cepat (ta'qib)."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat خُذْ كِتَابًا أَوْ قَلَمًا, huruf أَوْ bermakna…",
+      "pilihan": [
+        "atau",
+        "dan",
+        "tetapi"
+      ],
+      "jawaban": "atau",
+      "penjelasan": "أَوْ adalah huruf 'athaf untuk pilihan."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat مَا جَاءَ زَيْدٌ لَكِنْ عَمْرٌو, makna huruf لَكِنْ adalah…",
+      "pilihan": [
+        "akan tetapi",
+        "kemudian",
+        "bahkan",
+        "demi"
+      ],
+      "jawaban": "akan tetapi",
+      "penjelasan": "لَكِنْ (nun sukun) setelah kalimat negatif bermakna istidrak ('akan tetapi')."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 1: Lengkapi harakat akhir isim berikut: فِي الْبَيْت...",
+      "pilihan": [
+        "الْبَيْتِ",
+        "الْبَيْتَ",
+        "الْبَيْتُ"
+      ],
+      "jawaban": "الْبَيْتِ",
+      "penjelasan": "Isim mufrad setelah huruf jar فِي wajib dibaca kasrah."
+    },
+    {
+      "level": 3,
+      "tipe": "pilihan",
+      "tanya": "Huruf 'athaf أَمْ pada أَزَيْدٌ قَائِمٌ أَمْ عَمْرٌو؟ berfungsi untuk…",
+      "pilihan": [
+        "menanyakan pilihan salah satu dari dua hal",
+        "menjarkan isim",
+        "menyatakan sumpah",
+        "menegaskan larangan"
+      ],
+      "jawaban": "menanyakan pilihan salah satu dari dua hal",
+      "penjelasan": "أَمْ (muttashilah) berpasangan dengan hamzah istifham untuk meminta kejelasan pilihan."
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Kata tanya dalam bahasa Arab (istifham) terdiri dari huruf istifham (هَلْ، أَ) dan isim istifham (كَيْفَ، أَيْنَ، مَتَى، مَنْ، مَا).",
+      "jawaban": true,
+      "penjelasan": "Hanya هَلْ dan أَ yang tergolong huruf; kata tanya lain seperti كَيْفَ، أَيْنَ، مَتَى adalah isim istifham."
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Pertanyaan yang dimulai dengan هَلْ umumnya dijawab dengan نَعَمْ (ya) atau لَا (tidak).",
+      "jawaban": true,
+      "penjelasan": "هَلْ meminta pembenaran ya/tidak (tashdiq)."
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Kata أَيْنَ (di mana) digunakan untuk menanyakan waktu.",
+      "jawaban": false,
+      "penjelasan": "أَيْنَ menanyakan tempat; yang menanyakan waktu adalah مَتَى (kapan)."
+    },
+    {
+      "level": 4,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 3: Huruf ثُمَّ terdiri dari dua huruf hijaiyah dengan tasydid di huruf kedua.",
+      "jawaban": true,
+      "penjelasan": "Sesuai titenan huruf: maksimal 3 huruf hijaiyah dengan tasydid (atau 2 huruf bertasydid)."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata yang digunakan untuk menanyakan sesuatu (tempat, waktu, keadaan, orang, atau benda) disebut…",
+      "pilihan": [
+        "istifham",
+        "'athaf",
+        "qasam"
+      ],
+      "jawaban": "istifham",
+      "penjelasan": "Istifham berarti 'kata tanya'."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Kata tanya untuk menanyakan KEADAAN ('bagaimana') adalah…",
+      "pilihan": [
+        "كَيْفَ",
+        "أَيْنَ",
+        "مَتَى"
+      ],
+      "jawaban": "كَيْفَ",
+      "penjelasan": "كَيْفَ = bagaimana, أَيْنَ = di mana, مَتَى = kapan."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Kata tanya untuk menanyakan WAKTU ('kapan') adalah…",
+      "pilihan": [
+        "مَتَى",
+        "أَيْنَ",
+        "كَيْفَ",
+        "مَنْ"
+      ],
+      "jawaban": "مَتَى",
+      "penjelasan": "مَتَى digunakan untuk menanyakan waktu (contoh: مَتَى السَّفَرُ؟)."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Manakah yang termasuk HURUF istifham (bukan isim istifham)?",
+      "pilihan": [
+        "هَلْ dan أَ",
+        "أَيْنَ dan مَتَى",
+        "كَيْفَ dan مَنْ",
+        "مَا dan أَيْنَ"
+      ],
+      "jawaban": "هَلْ dan أَ",
+      "penjelasan": "Hanya هَلْ dan hamzah (أَ) yang berjenis huruf."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Untuk menanyakan TEMPAT ('di mana'), kata yang tepat adalah…",
+      "pilihan": [
+        "أَيْنَ",
+        "مَتَى",
+        "كَيْفَ",
+        "هَلْ"
+      ],
+      "jawaban": "أَيْنَ",
+      "penjelasan": "Contoh: أَيْنَ الْكِتَابُ؟ (Di mana buku itu?)."
+    },
+    {
+      "level": 4,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 2: Manakah yang BUKAN huruf jar?",
+      "pilihan": [
+        "هَلْ",
+        "رُبَّ",
+        "عَنْ",
+        "كَـ"
+      ],
+      "jawaban": "هَلْ",
+      "penjelasan": "هَلْ adalah huruf istifham, bukan huruf jar."
+    },
+    {
+      "level": 5,
+      "tipe": "benar_salah",
+      "tanya": "'Amil nawashib (seperti أَنْ dan لَنْ) masuk ke fi'il mudhari' dan memfathahkan (menashabkan) akhirnya.",
+      "jawaban": true,
+      "penjelasan": "Contoh: لَنْ يَذْهَبَ (dia tidak akan pergi)."
+    },
+    {
+      "level": 5,
+      "tipe": "benar_salah",
+      "tanya": "Huruf لَمْ، لَمَّا، dan لَا النَّاهِيَة termasuk 'amil jawazim yang menjazemkan fi'il mudhari'.",
+      "jawaban": true,
+      "penjelasan": "Contoh fi'il shahih akhir menjadi sukun: لَمْ يَذْهَبْ، لَا تَغْضَبْ."
+    },
+    {
+      "level": 5,
+      "tipe": "benar_salah",
+      "tanya": "Huruf لَنْ termasuk 'amil jazem.",
+      "jawaban": false,
+      "penjelasan": "لَنْ adalah 'amil nashab (menashabkan fi'il mudhari'), sedangkan لَمْ adalah 'amil jazem."
+    },
+    {
+      "level": 5,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 4: Kata tanya مَنْ digunakan untuk menanyakan orang berakal ('siapa').",
+      "jawaban": true,
+      "penjelasan": "مَنْ = siapa (berakal), مَا = apa (tidak berakal)."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Definisi: huruf yang masuk ke fi'il mudhari' sehingga berakhir fathah (manshub) disebut…",
+      "pilihan": [
+        "'amil nawashib",
+        "'amil jawazim",
+        "huruf jar"
+      ],
+      "jawaban": "'amil nawashib",
+      "penjelasan": "Contoh dasar 'amil nawashib adalah أَنْ dan لَنْ."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Pilih fi'il yang tepat setelah لَنْ pada لَنْ … زَيْدٌ الْيَوْمَ:",
+      "pilihan": [
+        "يَذْهَبَ",
+        "يَذْهَبُ",
+        "يَذْهَبْ"
+      ],
+      "jawaban": "يَذْهَبَ",
+      "penjelasan": "لَنْ menashabkan fi'il mudhari' sehingga berharakat fathah (يَذْهَبَ)."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Pilih fi'il yang tepat setelah لَمْ pada لَمْ … زَيْدٌ أَمْسِ:",
+      "pilihan": [
+        "يَحْضُرْ",
+        "يَحْضُرُ",
+        "يَحْضُرَ"
+      ],
+      "jawaban": "يَحْضُرْ",
+      "penjelasan": "لَمْ menjazemkan fi'il mudhari' sehingga berharakat sukun (يَحْضُرْ)."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Huruf لَا pada kalimat لَا تَلْعَبْ (jangan bermain) disebut…",
+      "pilihan": [
+        "la nahiyah ('amil jazem)",
+        "huruf 'athaf",
+        "huruf jar",
+        "huruf istifham"
+      ],
+      "jawaban": "la nahiyah ('amil jazem)",
+      "penjelasan": "La nahiyah mengandung arti larangan dan menjazemkan fi'il mudhari'."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Makna 'amil jazem لَمَّا pada لَمَّا يَحْضُرْ adalah…",
+      "pilihan": [
+        "belum (sampai saat ini)",
+        "tidak akan",
+        "agar",
+        "apakah"
+      ],
+      "jawaban": "belum (sampai saat ini)",
+      "penjelasan": "لَمَّا menafikan perbuatan sampai saat berbicara ('belum')."
+    },
+    {
+      "level": 5,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 3: Huruf 'athaf yang bermakna 'kemudian' dengan jeda waktu adalah…",
+      "pilihan": [
+        "ثُمَّ",
+        "فَـ",
+        "بِـ",
+        "لَنْ"
+      ],
+      "jawaban": "ثُمَّ",
+      "penjelasan": "ثُمَّ menunjukkan urutan dengan jeda waktu (tarakhi)."
+    },
+    {
+      "level": 6,
+      "tipe": "benar_salah",
+      "tanya": "Huruf dalam bahasa Arab umumnya terdiri dari 1 huruf, 2 huruf dengan salah satunya sukun, atau maksimal 3 huruf dengan tasydid/huruf 'illat.",
+      "jawaban": true,
+      "penjelasan": "Ciri praktis ini mencakup hampir seluruh huruf jar, qasam, 'athaf, istifham, nawashib, dan jawazim dasar."
+    },
+    {
+      "level": 6,
+      "tipe": "benar_salah",
+      "tanya": "Kata هُوَ dan هِيَ adalah huruf jar.",
+      "jawaban": false,
+      "penjelasan": "هُوَ (dia laki-laki) dan هِيَ (dia perempuan) adalah isim dhamir (kata ganti), bukan huruf jar."
+    },
+    {
+      "level": 6,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 1: Sifat majrur berarti mengkasrahkan (menjarkan) isim yang jatuh sesudah huruf jar.",
+      "jawaban": true,
+      "penjelasan": "Karena sifat itulah dinamakan huruf jar."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Pengenalan Dhamir: Isim yang digunakan sebagai kata ganti orang, lafaz lain, atau benda disebut…",
+      "pilihan": [
+        "isim dhamir",
+        "huruf jar",
+        "huruf 'athaf"
+      ],
+      "jawaban": "isim dhamir",
+      "penjelasan": "Isim dhamir berfungsi menggantikan penyebutan nama asli (seperti هُوَ، هِيَ، أَنَا، نَحْنُ)."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Manakah kata yang BUKAN termasuk huruf (ditinjau dari titenan & jenis kata)?",
+      "pilihan": [
+        "الْمَسْجِدُ",
+        "مِنْ",
+        "عَلَى"
+      ],
+      "jawaban": "الْمَسْجِدُ",
+      "penjelasan": "الْمَسْجِدُ memiliki الـ dan lebih dari 3 huruf tanpa ciri huruf; ia adalah isim."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 2: Pasangan jumlah huruf jar dan huruf qasam yang tepat adalah…",
+      "pilihan": [
+        "9 huruf jar + 3 huruf qasam = 12",
+        "8 huruf jar + 3 huruf qasam = 11",
+        "9 huruf jar + 2 huruf qasam = 11"
+      ],
+      "jawaban": "9 huruf jar + 3 huruf qasam = 12",
+      "penjelasan": "Jumlah keseluruhannya adalah 12 (bukan 11)."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 5: Lengkapi fi'il mudhari' berikut: أُرِيدُ أَنْ … الْقُرْآنَ",
+      "pilihan": [
+        "أَقْرَأَ",
+        "أَقْرَأُ",
+        "أَقْرَأْ",
+        "أَقْرَئِ"
+      ],
+      "jawaban": "أَقْرَأَ",
+      "penjelasan": "أَنْ termasuk 'amil nawashib sehingga memfathahkan fi'il mudhari' sesudahnya."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 4: Pilih kata tanya yang sesuai untuk jawaban: 'Di Demak' (فِي دِمَاك)",
+      "pilihan": [
+        "أَيْنَ",
+        "مَتَى",
+        "كَيْفَ",
+        "هَلْ"
+      ],
+      "jawaban": "أَيْنَ",
+      "penjelasan": "Untuk menanyakan tempat digunakan أَيْنَ (di mana)."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 3: Pada جَاءَ زَيْدٌ وَعَمْرٌو, fungsi huruf وَ adalah…",
+      "pilihan": [
+        "huruf 'athaf",
+        "huruf qasam",
+        "huruf jar",
+        "huruf istifham"
+      ],
+      "jawaban": "huruf 'athaf",
+      "penjelasan": "Wawu menyambungkan kata عَمْرٌو dengan زَيْدٌ tanpa makna sumpah."
+    },
+    {
+      "level": 6,
+      "tipe": "pilihan",
+      "tanya": "Pengenalan Dhamir: Manakah yang merupakan dhamir munfashil rafa' untuk 'saya'?",
+      "pilihan": [
+        "أَنَا",
+        "أَنْتَ",
+        "هُوَ",
+        "نَحْنُ"
+      ],
+      "jawaban": "أَنَا",
+      "penjelasan": "أَنَا bermakna 'saya/aku', sedangkan نَحْنُ bermakna 'kami/kita'."
+    },
+    {
+      "level": 7,
+      "tipe": "benar_salah",
+      "tanya": "Isim dhamir adalah isim yang digunakan sebagai kata ganti untuk orang, lafaz lain, atau benda lain.",
+      "jawaban": true,
+      "penjelasan": "Isim dhamir termasuk isim yang mabni (menyerupai huruf)."
+    },
+    {
+      "level": 7,
+      "tipe": "benar_salah",
+      "tanya": "Dhamir أَنْتُنَّ digunakan untuk dua orang perempuan pihak kedua.",
+      "jawaban": false,
+      "penjelasan": "أَنْتُنَّ untuk banyak perempuan (jamak muannats mukhathab). Untuk dua orang digunakan أَنْتُمَا."
+    },
+    {
+      "level": 7,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 5: Pada لَمْ يَكْتُبْ, huruf لَمْ adalah 'amil jazem.",
+      "jawaban": true,
+      "penjelasan": "لَمْ menjazemkan fi'il mudhari' sehingga berakhir sukun."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Dhamir munfashil rafa' untuk 'dia (1 orang laki-laki)' adalah…",
+      "pilihan": [
+        "هُوَ",
+        "هِيَ",
+        "أَنْتَ"
+      ],
+      "jawaban": "هُوَ",
+      "penjelasan": "هُوَ = dia (1 lk), هِيَ = dia (1 pr), أَنْتَ = kamu (1 lk)."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Dhamir untuk 'mereka (banyak perempuan)' adalah…",
+      "pilihan": [
+        "هُنَّ",
+        "هُمْ",
+        "أَنْتُنَّ"
+      ],
+      "jawaban": "هُنَّ",
+      "penjelasan": "هُنَّ untuk jamak perempuan ghaibah; هُمْ untuk jamak laki-laki ghaib."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Dhamir untuk 'kamu (1 orang perempuan)' adalah…",
+      "pilihan": [
+        "أَنْتِ",
+        "أَنْتَ",
+        "أَنْتُنَّ"
+      ],
+      "jawaban": "أَنْتِ",
+      "penjelasan": "Perbedaannya ada pada harakat ta': أَنْتِ (kasrah) perempuan, أَنْتَ (fathah) laki-laki."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Lengkapilah urutan dhamir: هُوَ، هُمَا، هُمْ، هِيَ، هُمَا، …",
+      "pilihan": [
+        "هُنَّ",
+        "أَنْتُمْ",
+        "نَحْنُ",
+        "أَنَا"
+      ],
+      "jawaban": "هُنَّ",
+      "penjelasan": "Urutan dhamir ghaib/ghaibah adalah هُوَ، هُمَا، هُمْ، هِيَ، هُمَا، هُنَّ."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Dhamir untuk 'kalian (dua orang, lk/pr)' adalah…",
+      "pilihan": [
+        "أَنْتُمَا",
+        "هُمَا",
+        "أَنْتُمْ",
+        "نَحْنُ"
+      ],
+      "jawaban": "أَنْتُمَا",
+      "penjelasan": "أَنْتُمَا untuk dua orang lawan bicara; هُمَا untuk dua orang yang dibicarakan."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Dhamir yang berarti 'kami / kita' adalah…",
+      "pilihan": [
+        "نَحْنُ",
+        "أَنَا",
+        "هُمْ",
+        "أَنْتُمْ"
+      ],
+      "jawaban": "نَحْنُ",
+      "penjelasan": "نَحْنُ dipakai untuk dua orang atau lebih yang sedang berbicara."
+    },
+    {
+      "level": 7,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 2: Contoh huruf jar yang hanya terdiri dari 1 huruf hijaiyah adalah…",
+      "pilihan": [
+        "بِـ، كَـ، لِـ",
+        "مِنْ، عَنْ، فِي",
+        "إِلَى، عَلَى",
+        "رُبَّ، ثُمَّ"
+      ],
+      "jawaban": "بِـ، كَـ، لِـ",
+      "penjelasan": "Ba', kaf, dan lam termasuk huruf yang hanya satu huruf hijaiyah."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Isim isyarah adalah isim yang digunakan sebagai kata tunjuk (ini/itu) untuk menunjuk sesuatu yang dekat atau jauh.",
+      "jawaban": true,
+      "penjelasan": "Contoh dekat: هٰذَا/هٰذِهِ. Contoh jauh: ذٰلِكَ/تِلْكَ."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Kata هٰذِهِ digunakan untuk menunjuk satu benda/orang laki-laki (mudzakkar).",
+      "jawaban": false,
+      "penjelasan": "هٰذِهِ untuk mufrad muannats (perempuan) atau jamak tak berakal; untuk mudzakkar dipakai هٰذَا."
+    },
+    {
+      "level": 8,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 7: Dhamir أَنْتُمْ digunakan untuk kalian banyak laki-laki.",
+      "jawaban": true,
+      "penjelasan": "أَنْتُمْ adalah dhamir munfashil rafa' untuk jamak mudzakkar mukhathab."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata yang berfungsi untuk menunjuk benda/orang dekat atau jauh disebut…",
+      "pilihan": [
+        "isim isyarah",
+        "isim dhamir",
+        "isim maushul"
+      ],
+      "jawaban": "isim isyarah",
+      "penjelasan": "Isim isyarah = kata tunjuk."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Isim isyarah yang tepat untuk kata كِتَابٌ (dekat, 1 buku) adalah…",
+      "pilihan": [
+        "هٰذَا",
+        "هٰذِهِ",
+        "هٰؤُلَاءِ"
+      ],
+      "jawaban": "هٰذَا",
+      "penjelasan": "كِتَابٌ adalah mufrad mudzakkar, pasangannya هٰذَا."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Isim isyarah untuk menunjuk 'itu' (jauh, 1 perempuan/muannats) adalah…",
+      "pilihan": [
+        "تِلْكَ",
+        "ذٰلِكَ",
+        "هٰذِهِ"
+      ],
+      "jawaban": "تِلْكَ",
+      "penjelasan": "ذٰلِكَ untuk jauh mudzakkar; تِلْكَ untuk jauh muannats."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Isim isyarah untuk menunjuk 'mereka ini' (dekat, banyak orang) adalah…",
+      "pilihan": [
+        "هٰؤُلَاءِ",
+        "أُولٰئِكَ",
+        "هٰذَانِ",
+        "هٰذِهِ"
+      ],
+      "jawaban": "هٰؤُلَاءِ",
+      "penjelasan": "هٰؤُلَاءِ untuk jamak berakal dekat; أُولٰئِكَ untuk jamak berakal jauh."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Isim isyarah yang tepat untuk dua siswa (قَرِيب / dekat): … طَالِبَانِ",
+      "pilihan": [
+        "هٰذَانِ",
+        "هَاتَانِ",
+        "هٰذَا",
+        "هٰؤُلَاءِ"
+      ],
+      "jawaban": "هٰذَانِ",
+      "penjelasan": "هٰذَانِ untuk 2 mudzakkar; هَاتَانِ untuk 2 muannats."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Isim isyarah untuk menunjuk 'itu' (jauh, banyak orang berakal) adalah…",
+      "pilihan": [
+        "أُولٰئِكَ",
+        "هٰؤُلَاءِ",
+        "ذٰلِكَ",
+        "تِلْكَ"
+      ],
+      "jawaban": "أُولٰئِكَ",
+      "penjelasan": "Contoh: أُولٰئِكَ هُمُ الْمُفْلِحُونَ."
+    },
+    {
+      "level": 8,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 4: Manakah yang termasuk kata tanya tentang keadaan?",
+      "pilihan": [
+        "كَيْفَ",
+        "أَيْنَ",
+        "مَتَى",
+        "ذٰلِكَ"
+      ],
+      "jawaban": "كَيْفَ",
+      "penjelasan": "كَيْفَ berarti 'bagaimana' (keadaan)."
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Isim maushul adalah kata penghubung (bermakna 'yang') yang selalu membutuhkan kalimat penjelas (shilah) sesudahnya.",
+      "jawaban": true,
+      "penjelasan": "Contoh: الطَّالِبُ الَّذِي يَقْرَأُ (siswa yang sedang membaca)."
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Isim maushul الَّذِينَ digunakan untuk satu orang perempuan.",
+      "jawaban": false,
+      "penjelasan": "الَّذِينَ untuk banyak laki-laki (jamak mudzakkar); untuk satu perempuan dipakai الَّتِي."
+    },
+    {
+      "level": 9,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 8: Isim isyarah هَاتَانِ digunakan untuk dua orang/benda muannats (dekat).",
+      "jawaban": true,
+      "penjelasan": "Contoh: هَاتَانِ طَالِبَتَانِ (ini dua siswi)."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Definisi: isim yang berfungsi sebagai kata penghubung bermakna 'yang' dan butuh shilah disebut…",
+      "pilihan": [
+        "isim maushul",
+        "isim isyarah",
+        "isim dhamir"
+      ],
+      "jawaban": "isim maushul",
+      "penjelasan": "Isim maushul menyambungkan kata dengan kalimat penjelas sesudahnya."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Isim maushul untuk mufrad mudzakkar (1 laki-laki) adalah…",
+      "pilihan": [
+        "الَّذِي",
+        "الَّتِي",
+        "الَّذِينَ"
+      ],
+      "jawaban": "الَّذِي",
+      "penjelasan": "Contoh: الرَّجُلُ الَّذِي جَاءَ."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Lengkapilah: الطَّالِبَةُ … تَقْرَأُ الْكِتَابَ",
+      "pilihan": [
+        "الَّتِي",
+        "الَّذِي",
+        "اللَّاتِي"
+      ],
+      "jawaban": "الَّتِي",
+      "penjelasan": "الطَّالِبَةُ adalah mufrad muannats, sehingga memakai الَّتِي."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Isim maushul untuk jamak muannats (banyak perempuan) adalah…",
+      "pilihan": [
+        "اللَّاتِي",
+        "الَّذِينَ",
+        "اللَّذَانِ",
+        "الَّتِي"
+      ],
+      "jawaban": "اللَّاتِي",
+      "penjelasan": "اللَّاتِي (atau اللَّائِي) untuk jamak muannats."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Lengkapilah: الرَّجُلَانِ … سَافَرَا (keadaan rafa')",
+      "pilihan": [
+        "اللَّذَانِ",
+        "اللَّتَانِ",
+        "الَّذِي",
+        "الَّذِينَ"
+      ],
+      "jawaban": "اللَّذَانِ",
+      "penjelasan": "Mutsanna mudzakkar rafa' memakai اللَّذَانِ."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Isim maushul untuk dua perempuan (keadaan rafa') adalah…",
+      "pilihan": [
+        "اللَّتَانِ",
+        "اللَّذَانِ",
+        "اللَّاتِي",
+        "الَّتِي"
+      ],
+      "jawaban": "اللَّتَانِ",
+      "penjelasan": "Mutsanna muannats rafa' memakai اللَّتَانِ."
+    },
+    {
+      "level": 9,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 7: Manakah pasangan dhamir yang tepat untuk 'dia (1 pr)' dan 'mereka (banyak lk)'?",
+      "pilihan": [
+        "هِيَ dan هُمْ",
+        "هُوَ dan هُنَّ",
+        "أَنْتِ dan أَنْتُمْ",
+        "أَنَا dan نَحْنُ"
+      ],
+      "jawaban": "هِيَ dan هُمْ",
+      "penjelasan": "هِيَ = dia (1 pr), هُمْ = mereka (jamak lk)."
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Isim maushul musytarak مَنْ digunakan untuk yang berakal, sedangkan مَا untuk yang tidak berakal.",
+      "jawaban": true,
+      "penjelasan": "Contoh: أُحِبُّ مَنْ يَجْتَهِدُ (orang yang bersungguh-sungguh) dan اِقْرَأْ مَا فِي الْكِتَابِ (apa yang di buku)."
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Kata مَنْ hanya pernah berfungsi sebagai kata tanya (isim istifham) dan tidak bisa menjadi isim maushul.",
+      "jawaban": false,
+      "penjelasan": "مَنْ bisa menjadi isim istifham ('siapa?') maupun isim maushul ('orang yang')."
+    },
+    {
+      "level": 10,
+      "tipe": "benar_salah",
+      "tanya": "Review Lv 1: Kata عَنْ dan إِلَى termasuk huruf jar.",
+      "jawaban": true,
+      "penjelasan": "عَنْ (2 huruf, 1 sukun) dan إِلَى (3 huruf dengan huruf 'illat) keduanya huruf jar."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat أَحْتَرِمُ مَنْ يَطْلُبُ الْعِلْمَ, kata مَنْ berarti…",
+      "pilihan": [
+        "orang yang (isim maushul)",
+        "siapa (isim istifham)",
+        "dari (huruf jar)"
+      ],
+      "jawaban": "orang yang (isim maushul)",
+      "penjelasan": "مَنْ menghubungkan kalimat dengan shilah يَطْلُبُ الْعِلْمَ."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat خُذْ مَا تُرِيدُ, kata مَا adalah…",
+      "pilihan": [
+        "isim maushul (benda tak berakal)",
+        "isim istifham",
+        "huruf jar"
+      ],
+      "jawaban": "isim maushul (benda tak berakal)",
+      "penjelasan": "Bermakna 'ambillah apa yang kamu mau'."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Lengkapilah: اَلْمُسْلِمُونَ … يُصَلُّونَ فِي الْمَسْجِدِ",
+      "pilihan": [
+        "الَّذِينَ",
+        "اللَّاتِي",
+        "الَّذِي"
+      ],
+      "jawaban": "الَّذِينَ",
+      "penjelasan": "الْمُسْلِمُونَ adalah jamak mudzakkar sehingga memakai الَّذِينَ."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Mengapa isim dhamir, isim isyarah, dan isim maushul digolongkan menyerupai huruf?",
+      "pilihan": [
+        "karena sifatnya mabni (tetap) seperti huruf",
+        "karena hanya 1 huruf",
+        "karena selalu mengkasrahkan isim",
+        "karena menjazemkan fi'il"
+      ],
+      "jawaban": "karena sifatnya mabni (tetap) seperti huruf",
+      "penjelasan": "Ketiganya termasuk isim mabni yang dibahas berdampingan dengan huruf."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 8: Isim isyarah untuk menunjuk 'itu' (jauh, 1 benda mudzakkar) adalah…",
+      "pilihan": [
+        "ذٰلِكَ",
+        "تِلْكَ",
+        "هٰذَا",
+        "أُولٰئِكَ"
+      ],
+      "jawaban": "ذٰلِكَ",
+      "penjelasan": "Contoh: ذٰلِكَ الْكِتَابُ (itu kitab)."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 6: Manakah kata yang memenuhi titenan huruf (2 huruf, salah satu sukun)?",
+      "pilihan": [
+        "لَمْ، لَنْ، بَلْ",
+        "هٰذَا، ذٰلِكَ",
+        "الَّذِي، الَّتِي",
+        "كَاتِبٌ، قَلَمٌ"
+      ],
+      "jawaban": "لَمْ، لَنْ، بَلْ",
+      "penjelasan": "Ketiganya adalah huruf yang terdiri dari 2 huruf dengan huruf kedua sukun."
+    },
+    {
+      "level": 10,
+      "tipe": "pilihan",
+      "tanya": "Review Lv 5: Pada kalimat لَا تَغْضَبْ, kata لَا termasuk…",
+      "pilihan": [
+        "'amil jazem (la nahiyah)",
+        "huruf 'athaf",
+        "huruf jar",
+        "isim maushul"
+      ],
+      "jawaban": "'amil jazem (la nahiyah)",
+      "penjelasan": "La nahiyah melarang sekaligus menjazemkan fi'il mudhari'."
+    },
+    {
+      "level": 11,
+      "tipe": "benar_salah",
+      "tanya": "Pada frasa وَالشَّمْسِ وَضُحَاهَا, huruf وَ pertama adalah wawu qasam dan yang kedua adalah wawu 'athaf.",
+      "jawaban": true,
+      "penjelasan": "وَ pertama bermakna sumpah ('demi'), وَ kedua menyambungkan kata sesudahnya."
+    },
+    {
+      "level": 11,
+      "tipe": "benar_salah",
+      "tanya": "Huruf 'athaf لَكِنْ selalu digunakan tanpa didahului kalimat nafi/nahi.",
+      "jawaban": false,
+      "penjelasan": "لَكِنْ (sukun) sebagai huruf 'athaf umum dipakai setelah kalimat negatif (nafi) atau larangan (nahi)."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata yang digunakan untuk menggantikan penyebutan nama orang atau benda lain disebut…",
+      "pilihan": [
+        "isim dhamir",
+        "isim isyarah",
+        "isim maushul",
+        "huruf jar"
+      ],
+      "jawaban": "isim dhamir",
+      "penjelasan": "Isim dhamir berfungsi sebagai kata ganti (seperti هُوَ، هِيَ، أَنَا، نَحْنُ)."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Ciri praktis huruf yang benar di bawah ini adalah…",
+      "pilihan": [
+        "1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat",
+        "selalu 4 huruf atau lebih",
+        "bisa menerima tanwin di akhir",
+        "memiliki alif lam (الـ)"
+      ],
+      "jawaban": "1 huruf, 2 huruf (satu sukun), atau maksimal 3 huruf bertasydid/berhuruf 'illat",
+      "penjelasan": "Ciri ini memudahkan siswa mengenali huruf di teks gundul."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat هَلْ سَافَرَ أَبُوكَ؟, kata هَلْ adalah…",
+      "pilihan": [
+        "huruf istifham",
+        "isim istifham",
+        "huruf 'athaf",
+        "huruf jar"
+      ],
+      "jawaban": "huruf istifham",
+      "penjelasan": "هَلْ dan أَ adalah huruf istifham yang dijawab نَعَمْ atau لَا."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Manakah kalimat yang mengandung huruf qasam?",
+      "pilihan": [
+        "بِاللّٰهِ أَنَا صَادِقٌ",
+        "كَتَبْتُ بِالْقَلَمِ",
+        "ذَهَبْتُ إِلَى الْمَدْرَسَةِ",
+        "جَاءَ زَيْدٌ وَعَمْرٌو"
+      ],
+      "jawaban": "بِاللّٰهِ أَنَا صَادِقٌ",
+      "penjelasan": "بِاللّٰهِ bermakna 'demi Allah' (sumpah)."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Pasangan isim isyarah dan isim maushul yang tepat untuk 1 perempuan adalah…",
+      "pilihan": [
+        "هٰذِهِ dan الَّتِي",
+        "هٰذَا dan الَّذِي",
+        "هٰؤُلَاءِ dan الَّذِينَ",
+        "هَاتَانِ dan اللَّاتِي"
+      ],
+      "jawaban": "هٰذِهِ dan الَّتِي",
+      "penjelasan": "Keduanya sama-sama untuk mufrad muannats."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat لَنْ يَكْسَلَ الطَّالِبُ, huruf لَنْ berfungsi sebagai…",
+      "pilihan": [
+        "'amil nawashib",
+        "'amil jawazim",
+        "huruf jar",
+        "huruf 'athaf"
+      ],
+      "jawaban": "'amil nawashib",
+      "penjelasan": "لَنْ menashabkan fi'il mudhari' يَكْسَلَ."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir isim: خَرَجَ زَيْدٌ مِنَ الْبَيْت...",
+      "pilihan": [
+        "الْبَيْتِ",
+        "الْبَيْتَ",
+        "الْبَيْتُ"
+      ],
+      "jawaban": "الْبَيْتِ",
+      "penjelasan": "Didahului huruf jar مِنْ, sehingga akhir isim dibaca kasrah (الْبَيْتِ)."
+    },
+    {
+      "level": 11,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir fi'il: لَمْ … أَحْمَدُ إِلَى السُّوقِ",
+      "pilihan": [
+        "يَذْهَبْ",
+        "يَذْهَبَ",
+        "يَذْهَبُ"
+      ],
+      "jawaban": "يَذْهَبْ",
+      "penjelasan": "Didahului 'amil jazem لَمْ, sehingga fi'il mudhari' berakhir sukun (يَذْهَبْ)."
+    },
+    {
+      "level": 12,
+      "tipe": "benar_salah",
+      "tanya": "Jumlah keseluruhan huruf jar beserta huruf qasam adalah 9 + 3 = 12.",
+      "jawaban": true,
+      "penjelasan": "9 huruf jar + 3 huruf qasam (وَ، بِـ، تَـ) = 12."
+    },
+    {
+      "level": 12,
+      "tipe": "benar_salah",
+      "tanya": "Kata كَيْفَ dan مَتَى termasuk huruf istifham, bukan isim istifham.",
+      "jawaban": false,
+      "penjelasan": "Keduanya adalah isim istifham; huruf istifham hanya هَلْ dan أَ."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata yang digunakan untuk menunjuk sesuatu yang dekat atau jauh disebut…",
+      "pilihan": [
+        "isim isyarah",
+        "isim dhamir",
+        "isim maushul",
+        "huruf 'athaf"
+      ],
+      "jawaban": "isim isyarah",
+      "penjelasan": "Contoh: هٰذَا، هٰذِهِ، ذٰلِكَ، تِلْكَ."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Dhamir munfashil rafa' yang berarti 'kalian banyak perempuan' adalah…",
+      "pilihan": [
+        "أَنْتُنَّ",
+        "أَنْتُمْ",
+        "هُنَّ",
+        "هُمْ"
+      ],
+      "jawaban": "أَنْتُنَّ",
+      "penjelasan": "أَنْتُنَّ = kalian (jamak pr); هُنَّ = mereka (jamak pr)."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Manakah kata tanya yang menanyakan waktu?",
+      "pilihan": [
+        "مَتَى",
+        "أَيْنَ",
+        "كَيْفَ",
+        "هَلْ"
+      ],
+      "jawaban": "مَتَى",
+      "penjelasan": "مَتَى berarti 'kapan'."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat أَحَبُّ مَنْ يَصْدُقُ, fungsi مَنْ adalah…",
+      "pilihan": [
+        "isim maushul",
+        "isim istifham",
+        "huruf jar",
+        "'amil jazem"
+      ],
+      "jawaban": "isim maushul",
+      "penjelasan": "Bermakna 'orang yang jujur' (penghubung untuk yang berakal)."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Huruf 'athaf yang bermakna 'segera/langsung berurutan' adalah…",
+      "pilihan": [
+        "فَـ",
+        "ثُمَّ",
+        "أَوْ",
+        "بَلْ"
+      ],
+      "jawaban": "فَـ",
+      "penjelasan": "فَـ menunjukkan tartib dan ta'qib (tanpa jeda lama)."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Manakah kelompok yang semuanya merupakan 'amil jawazim dasar?",
+      "pilihan": [
+        "لَمْ، لَمَّا، لَا النَّاهِيَة",
+        "أَنْ، لَنْ",
+        "مِنْ، إِلَى، عَلَى",
+        "وَ، فَـ، ثُمَّ"
+      ],
+      "jawaban": "لَمْ، لَمَّا، لَا النَّاهِيَة",
+      "penjelasan": "Ketiganya menjazemkan fi'il mudhari'."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir isim: الْقَلَمُ عَلَى الْمَكْتَب...",
+      "pilihan": [
+        "الْمَكْتَبِ",
+        "الْمَكْتَبَ",
+        "الْمَكْتَبُ"
+      ],
+      "jawaban": "الْمَكْتَبِ",
+      "penjelasan": "Didahului huruf jar عَلَى, sehingga akhir isim dibaca kasrah."
+    },
+    {
+      "level": 12,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir fi'il: لَنْ … الطِّفْلُ الدَّرْسَ",
+      "pilihan": [
+        "يَفْهَمَ",
+        "يَفْهَمُ",
+        "يَفْهَمْ"
+      ],
+      "jawaban": "يَفْهَمَ",
+      "penjelasan": "Didahului 'amil nashab لَنْ, maka fi'il mudhari' berakhir fathah (يَفْهَمَ)."
+    },
+    {
+      "level": 13,
+      "tipe": "benar_salah",
+      "tanya": "Pada kalimat لَا تَشْرَبْ وَاقِفًا dan جَاءَ زَيْدٌ لَا عَمْرٌو, huruf لَا memiliki fungsi yang berbeda.",
+      "jawaban": true,
+      "penjelasan": "Yang pertama la nahiyah ('amil jazem), yang kedua huruf 'athaf."
+    },
+    {
+      "level": 13,
+      "tipe": "benar_salah",
+      "tanya": "Isim maushul الَّذِينَ cocok dipakai untuk kata الطَّالِبَاتُ (banyak siswi).",
+      "jawaban": false,
+      "penjelasan": "الطَّالِبَاتُ jamak muannats, sehingga memakai اللَّاتِي (bukan الَّذِينَ)."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata sambung bermakna 'yang' yang memerlukan shilah (penjelas) disebut…",
+      "pilihan": [
+        "isim maushul",
+        "isim isyarah",
+        "isim dhamir",
+        "huruf 'athaf"
+      ],
+      "jawaban": "isim maushul",
+      "penjelasan": "Tanpa shilah, makna isim maushul belum lengkap."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Manakah kata yang termasuk huruf qasam sekaligus menjarkan lafadz Allah?",
+      "pilihan": [
+        "تَـ",
+        "فَـ",
+        "أَ",
+        "لَنْ"
+      ],
+      "jawaban": "تَـ",
+      "penjelasan": "Ta' qasam (تَاللّٰهِ) khusus masuk pada lafadz Allah."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat أَيْنَ بَيْتُكَ؟, kata أَيْنَ tergolong…",
+      "pilihan": [
+        "isim istifham",
+        "huruf istifham",
+        "huruf jar",
+        "isim isyarah"
+      ],
+      "jawaban": "isim istifham",
+      "penjelasan": "أَيْنَ adalah isim istifham penanya tempat."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Dhamir munfashil rafa' untuk 'kami/kita' adalah…",
+      "pilihan": [
+        "نَحْنُ",
+        "أَنَا",
+        "هُمْ",
+        "أَنْتُمْ"
+      ],
+      "jawaban": "نَحْنُ",
+      "penjelasan": "نَحْنُ untuk dua orang atau lebih pihak pertama."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Huruf 'athaf yang bermakna 'bahkan/melainkan' pada kalimat ralat adalah…",
+      "pilihan": [
+        "بَلْ",
+        "وَ",
+        "ثُمَّ",
+        "أَوْ"
+      ],
+      "jawaban": "بَلْ",
+      "penjelasan": "بَلْ memalingkan hukum dari kata sebelumnya."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Manakah titenan bentuk huruf yang benar untuk kata إِلَى dan عَلَى?",
+      "pilihan": [
+        "3 huruf hijaiyah disertai huruf 'illat di akhir",
+        "1 huruf hijaiyah saja",
+        "2 huruf hijaiyah bertasydid",
+        "4 huruf hijaiyah"
+      ],
+      "jawaban": "3 huruf hijaiyah disertai huruf 'illat di akhir",
+      "penjelasan": "Keduanya berakhiran alif maqshurah (huruf 'illat)."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir isim: صَلَّيْتُ فِي الْمَسْجِد...",
+      "pilihan": [
+        "الْمَسْجِدِ",
+        "الْمَسْجِدَ",
+        "الْمَسْجِدُ"
+      ],
+      "jawaban": "الْمَسْجِدِ",
+      "penjelasan": "Didahului huruf jar فِي, maka akhir isim dibaca kasrah."
+    },
+    {
+      "level": 13,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir fi'il: لَا … عَلَى الْحَائِطِ",
+      "pilihan": [
+        "تَكْتُبْ",
+        "تَكْتُبَ",
+        "تَكْتُبُ"
+      ],
+      "jawaban": "تَكْتُبْ",
+      "penjelasan": "Didahului la nahiyah ('amil jazem), maka fi'il mudhari' berakhir sukun (تَكْتُبْ)."
+    },
+    {
+      "level": 14,
+      "tipe": "benar_salah",
+      "tanya": "Huruf jar memiliki sifat majrur, sehingga isim yang jatuh sesudahnya wajib dibaca jar.",
+      "jawaban": true,
+      "penjelasan": "Untuk isim mufrad, tanda jarnya umumnya kasrah."
+    },
+    {
+      "level": 14,
+      "tipe": "benar_salah",
+      "tanya": "Isim isyarah أُولٰئِكَ digunakan untuk menunjuk satu benda dekat.",
+      "jawaban": false,
+      "penjelasan": "أُولٰئِكَ untuk jamak berakal jauh ('mereka itu')."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Definisi: huruf yang masuk ke fi'il mudhari' dan menjadikannya sukun (untuk shahih akhir) disebut…",
+      "pilihan": [
+        "'amil jawazim",
+        "'amil nawashib",
+        "huruf jar",
+        "huruf qasam"
+      ],
+      "jawaban": "'amil jawazim",
+      "penjelasan": "Contoh dasarnya: لَمْ، لَمَّا، لَا النَّاهِيَة."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Pasangan isim maushul yang tepat untuk mutsanna mudzakkar dan muannats (rafa') adalah…",
+      "pilihan": [
+        "اللَّذَانِ dan اللَّتَانِ",
+        "الَّذِي dan الَّتِي",
+        "الَّذِينَ dan اللَّاتِي",
+        "هٰذَانِ dan هَاتَانِ"
+      ],
+      "jawaban": "اللَّذَانِ dan اللَّتَانِ",
+      "penjelasan": "اللَّذَانِ (2 lk) dan اللَّتَانِ (2 pr)."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat هُمَا طَالِبَانِ مُجْتَهِدَانِ, jenis kata هُمَا adalah…",
+      "pilihan": [
+        "isim dhamir munfashil rafa'",
+        "isim isyarah",
+        "isim maushul",
+        "huruf 'athaf"
+      ],
+      "jawaban": "isim dhamir munfashil rafa'",
+      "penjelasan": "هُمَا bermakna 'mereka berdua'."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Kalimat tanya manakah yang menggunakan HURUF istifham?",
+      "pilihan": [
+        "أَجَاءَ الْأُسْتَاذُ؟",
+        "مَتَى جَاءَ الْأُسْتَاذُ؟",
+        "كَيْفَ جَاءَ الْأُسْتَاذُ؟",
+        "أَيْنَ الْأُسْتَاذُ؟"
+      ],
+      "jawaban": "أَجَاءَ الْأُسْتَاذُ؟",
+      "penjelasan": "Hamzah (أَ) adalah huruf istifham; tiga lainnya adalah isim istifham."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Manakah kalimat yang mengandung huruf 'athaf sekaligus huruf jar?",
+      "pilihan": [
+        "ذَهَبَ زَيْدٌ وَعَمْرٌو إِلَى السُّوقِ",
+        "هُوَ طَالِبٌ نَشِيطٌ",
+        "لَمْ يَحْضُرْ زَيْدٌ",
+        "هٰذَا كِتَابٌ"
+      ],
+      "jawaban": "ذَهَبَ زَيْدٌ وَعَمْرٌو إِلَى السُّوقِ",
+      "penjelasan": "وَ = huruf 'athaf; إِلَى = huruf jar."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Manakah huruf yang berfungsi menashabkan fi'il mudhari'?",
+      "pilihan": [
+        "أَنْ",
+        "لَمْ",
+        "لَمَّا",
+        "عَنْ"
+      ],
+      "jawaban": "أَنْ",
+      "penjelasan": "أَنْ termasuk 'amil nawashib; لَمْ/لَمَّا = jawazim; عَنْ = huruf jar."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir isim: نَظَرْتُ إِلَى الْكِتَاب...",
+      "pilihan": [
+        "الْكِتَابِ",
+        "الْكِتَابَ",
+        "الْكِتَابُ"
+      ],
+      "jawaban": "الْكِتَابِ",
+      "penjelasan": "Didahului huruf jar إِلَى, maka isim mufrad dibaca kasrah."
+    },
+    {
+      "level": 14,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir fi'il: يُرِيدُ زَيْدٌ أَنْ … الدَّرْسَ",
+      "pilihan": [
+        "يَقْرَأَ",
+        "يَقْرَأُ",
+        "يَقْرَأْ"
+      ],
+      "jawaban": "يَقْرَأَ",
+      "penjelasan": "Didahului 'amil nashab أَنْ, maka fi'il mudhari' dibaca fathah (يَقْرَأَ)."
+    },
+    {
+      "level": 15,
+      "tipe": "benar_salah",
+      "tanya": "Kata مَا bisa berfungsi sebagai isim istifham ('apa?') maupun isim maushul ('apa yang').",
+      "jawaban": true,
+      "penjelasan": "Fungsinya ditentukan oleh susunan dan konteks kalimat."
+    },
+    {
+      "level": 15,
+      "tipe": "benar_salah",
+      "tanya": "Pada kalimat ذٰلِكَ الْكِتَابُ الَّذِي قَرَأْتُهُ, tidak terdapat isim isyarah maupun isim maushul.",
+      "jawaban": false,
+      "penjelasan": "ذٰلِكَ adalah isim isyarah dan الَّذِي adalah isim maushul."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Manakah kombinasi klasifikasi yang BENAR?",
+      "pilihan": [
+        "بِـ = jar/qasam; ثُمَّ = 'athaf; أَنَا = dhamir; الَّتِي = maushul",
+        "لَنْ = jazem; لَمْ = nashab; هَلْ = isim; ذٰلِكَ = jar",
+        "كَيْفَ = huruf jar; هُمْ = isyarah; تَـ = 'athaf",
+        "رُبَّ = dhamir; مَتَى = maushul; نَحْنُ = jawazim"
+      ],
+      "jawaban": "بِـ = jar/qasam; ثُمَّ = 'athaf; أَنَا = dhamir; الَّتِي = maushul",
+      "penjelasan": "Seluruh pasangan pada opsi pertama benar sesuai kaidah Nahwu 1."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Pada kalimat هِيَ الطَّالِبَةُ الَّتِي نَجَحَتْ, terdapat dua isim yang menyerupai huruf, yaitu…",
+      "pilihan": [
+        "isim dhamir dan isim maushul",
+        "isim isyarah dan huruf jar",
+        "huruf istifham dan 'amil jazem",
+        "huruf 'athaf dan huruf qasam"
+      ],
+      "jawaban": "isim dhamir dan isim maushul",
+      "penjelasan": "هِيَ (isim dhamir) dan الَّتِي (isim maushul)."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Definisi: kata yang menanyakan sesuatu dengan jawaban berupa نَعَمْ atau لَا (pada هَلْ) disebut…",
+      "pilihan": [
+        "huruf istifham",
+        "huruf 'athaf",
+        "isim isyarah",
+        "'amil nawashib"
+      ],
+      "jawaban": "huruf istifham",
+      "penjelasan": "هَلْ digunakan untuk meminta pembenaran ya/tidak."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Kalimat manakah yang memakai huruf 2 aksara (salah satu sukun) sebagai 'amil jazem?",
+      "pilihan": [
+        "لَمْ يَرْجِعْ أَبِي",
+        "لَنْ يَرْجِعَ أَبِي",
+        "رَجَعَ أَبِي إِلَى الْبَيْتِ",
+        "ذٰلِكَ بَيْتُ أَبِي"
+      ],
+      "jawaban": "لَمْ يَرْجِعْ أَبِي",
+      "penjelasan": "لَمْ terdiri dari 2 huruf dengan mim sukun dan berfungsi menjazemkan mudhari'."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Pilih kalimat dengan pasangan isim isyarah yang tepat:",
+      "pilihan": [
+        "هٰؤُلَاءِ طُلَّابٌ مُجْتَهِدُونَ",
+        "هٰذَا طَالِبَةٌ مُجْتَهِدَةٌ",
+        "تِلْكَ كِتَابٌ جَدِيدٌ",
+        "هٰذِهِ وَلَدٌ ذَكِيٌّ"
+      ],
+      "jawaban": "هٰؤُلَاءِ طُلَّابٌ مُجْتَهِدُونَ",
+      "penjelasan": "هٰؤُلَاءِ tepat untuk jamak berakal (طُلَّابٌ)."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Tiga isim yang menyerupai huruf (mabni) yang dipelajari pada Nahwu 1 adalah…",
+      "pilihan": [
+        "isim dhamir, isim isyarah, isim maushul",
+        "huruf jar, huruf qasam, huruf 'athaf",
+        "'amil nawashib, 'amil jawazim, istifham",
+        "fi'il madhi, mudhari', amr"
+      ],
+      "jawaban": "isim dhamir, isim isyarah, isim maushul",
+      "penjelasan": "Ketiganya dibahas di Lv 7–10 sebagai tambahan materi setelah huruf."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir isim: أَخَذْتُ الْعِلْمَ مِنَ الْمُعَلِّم...",
+      "pilihan": [
+        "الْمُعَلِّمِ",
+        "الْمُعَلِّمَ",
+        "الْمُعَلِّمُ"
+      ],
+      "jawaban": "الْمُعَلِّمِ",
+      "penjelasan": "Didahului huruf jar مِنْ, sehingga isim mufrad dibaca kasrah (الْمُعَلِّمِ)."
+    },
+    {
+      "level": 15,
+      "tipe": "pilihan",
+      "tanya": "Penerapan harakat akhir fi'il: دَخَلَ الْوَقْتُ وَلَمَّا … زَيْدٌ",
+      "pilihan": [
+        "يَخْرُجْ",
+        "يَخْرُجَ",
+        "يَخْرُجُ"
+      ],
+      "jawaban": "يَخْرُجْ",
+      "penjelasan": "Didahului 'amil jazem لَمَّا, sehingga fi'il mudhari' berakhir sukun (يَخْرُجْ)."
+    }
+  ]
+}
