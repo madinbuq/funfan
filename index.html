@@ -137,6 +137,11 @@ button.ubin{margin:0;padding:10px 6px;color:#fff;border:0;border-bottom:6px soli
 .promo-atur a.btn-link,.promo-atur button.btn-donasi{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0;padding:12px 14px;border-radius:14px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;box-sizing:border-box}
 .promo-atur a.btn-link{background:var(--a);border:2px solid var(--a2);color:#fff}
 .promo-atur button.btn-donasi{background:var(--card);border:2px solid var(--gold);color:var(--ink)}
+.atur-waktu{margin:10px 0 12px;padding:10px 12px;border:2px solid var(--line);border-radius:14px;background:var(--card)}
+.atur-waktu-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:.92rem;margin-bottom:6px}
+.atur-waktu-head b{color:var(--a)}
+.atur-waktu input[type=range]{width:100%;margin:4px 0;accent-color:var(--a);cursor:pointer}
+.atur-waktu-skala{display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted)}
 
 </style></head><body><main id="app">Memuat…</main>
 <script>
@@ -292,7 +297,8 @@ function profil(ubah){
   },'utama');
 }
 const node=(tag,cls,text,induk=app)=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;induk.append(e);return e};
-const atur=read('atur')||{gelap:matchMedia('(prefers-color-scheme:dark)').matches,suara:true,getar:true};
+const WAKTU_OPSI=[{label:'Santai',detik:0,kali:1,ket:'Tanpa waktu · ×1'},{label:'Mudah',detik:30,kali:1,ket:'30 dtk · ×1'},{label:'Normal',detik:20,kali:1.25,ket:'20 dtk · ×1.25'},{label:'Tantangan',detik:10,kali:1.5,ket:'10 dtk · ×1.5'}];
+const atur=Object.assign({gelap:matchMedia('(prefers-color-scheme:dark)').matches,suara:true,getar:true,waktu:3},read('atur')||{});
 const tema=()=>document.documentElement.dataset.tema=atur.gelap?'gelap':'terang';
 let audio;
 function bunyi(benar){
@@ -355,6 +361,22 @@ function pengaturan(){
     const isi=()=>{s.textContent=atur[k]?'Aktif':'Mati';b.setAttribute('aria-pressed',atur[k])};
     b.onclick=()=>{atur[k]=!atur[k];save('atur',atur);tema();isi();bunyi(true)};isi();
   });
+  const boxW=node('div','atur-waktu','',laci);
+  const headW=node('div','atur-waktu-head','',boxW);
+  node('span','','⏱ Hitung Mundur',headW);
+  const lblW=node('b','','',headW);
+  const rng=node('input','','',boxW);
+  rng.type='range';rng.min='0';rng.max='3';rng.step='1';
+  rng.value=String(Math.min(3,Math.max(0,Number(atur.waktu ?? 3))));
+  rng.setAttribute('aria-label','Mode hitung mundur');
+  const skala=node('div','atur-waktu-skala','',boxW);
+  ['Santai','Mudah','Normal','Tantangan'].forEach(n=>node('span','',n,skala));
+  const updW=()=>{
+    const o=WAKTU_OPSI[Number(rng.value)]||WAKTU_OPSI[3];
+    lblW.textContent=o.label+' ('+o.ket+')';
+  };
+  rng.oninput=()=>{atur.waktu=Number(rng.value);save('atur',atur);updW()};
+  updW();
   node('button','','Tutup',laci).onclick=()=>tutup();
   const promo=node('div','promo-atur','',laci);
   node('small','','Coba aplikasi lain dari kami:',promo);
@@ -548,7 +570,7 @@ function start(p,lv,t){
     return;
   }
   const sesi=ambilJeda(u,p,t);
-  const awalTimer=q=>q&&q.tipe==='isian'?20:10;
+  const awalTimer=q=>{const o=WAKTU_OPSI[Number(atur.waktu??3)]||WAKTU_OPSI[3];if(!o.detik)return 0;return o.detik+(q&&q.tipe==='isian'?10:0);};
   let soal,salah,i,skor,nyawa,hint,detikSimpan=null,batasSimpan=null;
   if(sesi&&Array.isArray(sesi.soal)&&sesi.soal.length===semua.length&&sesi.i<sesi.soal.length&&sesi.nyawa>0){
     soal=sesi.soal;salah=sesi.salah||[];i=sesi.i;skor=sesi.skor;nyawa=sesi.nyawa;hint=sesi.hint;
@@ -583,7 +605,7 @@ function start(p,lv,t){
     if(i===soal.length||nyawa===0){
       hapusJeda(u,p,t);
       const aktif=me(),nilai=Math.round(skor/soal.length*100);
-      aktif.poin+=skor*10;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);
+      const modeW=WAKTU_OPSI[Number(atur.waktu??3)]||WAKTU_OPSI[3];const bonusPoin=Math.round(skor*10*modeW.kali);aktif.poin+=bonusPoin;aktif.main++;aktif.best[p.id]=Math.max(nilai,aktif.best[p.id]??0);
       const berhasil=nyawa>0;
       if(berhasil){
         (aktif.tahap??={})[p.id]=Math.max(lulus(aktif,p),t);
@@ -594,7 +616,7 @@ function start(p,lv,t){
       simpan();
       el('h1',nyawa?`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`:`💀\nGame Over\nNilai ${nilai}`);
       el('p',`${p.judul}, Level ${t} dari ${tahap.length}, percobaan ke-${ke}`,'kartu');
-      el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${skor*10} poin`,'kartu');
+      el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${bonusPoin} poin${modeW.kali>1?` (${modeW.label} ×${modeW.kali})`:''}`,'kartu');
       if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
       const next=berhasil&&t<tahap.length?t+1:t;
       btn(next>t?`Lanjut ke Level ${next}`:`Ulangi Level ${t}`,()=>start(p,lv,next),'utama');btn('Lihat peta & riwayat',balik);return;
@@ -670,27 +692,32 @@ function start(p,lv,t){
     tombolHint.disabled=!hint||!bantu;
     // timer: 10 detik; waktu habis memecahkan 1 nyawa lalu memberi 5 detik
     const kunci=s.tipe==='susun'?s.urutan.join(' '):s.tipe==='benar_salah'?(s.jawaban?'Benar':'Salah'):s.jawaban;
-    const defT=awalTimer(s);let detik=sisaDetik??defT,batas=sisaBatas??defT,angka=0;
+    const defT=awalTimer(s);let detik=defT?(sisaDetik??defT):0,batas=defT?(sisaBatas??defT):0,angka=0;
     const waktu=document.createElement('div'),isi=document.createElement('i'),label=document.createElement('b');
     waktu.className='waktu';waktu.append(isi,label);atas.after(waktu);
-    const gambar=()=>{
-      const n=Math.ceil(detik-.001);isi.style.width=detik/batas*100+'%';label.textContent='⏱ '+n;
-      waktu.classList.toggle('genting',n<=3);if(n!==angka){if(n<=3&&n>0)desis(1100,900,.08,.15);angka=n}
-    };
-    gambar();
-    mulaiJam=()=>{
-      clearInterval(jam);
-      if(sudahSelesai)return;
-      jam=setInterval(()=>{
-        if(document.hidden||sedangJeda)return;
-        detik-=.1;sisaDetik=detik;sisaBatas=batas;
-        if(detik<=.001){
-          if(nyawa===1){detik=sisaDetik=0;gambar();return done(false,kunci)}
-          nyawa--;tampil();pecah('Waktu habis! +5 detik');detik=sisaDetik=batas=sisaBatas=5;
-        }
-        gambar();
-      },100);
-    };
+    if(!defT){
+      waktu.classList.remove('genting');isi.style.width='100%';label.textContent='∞ Tanpa waktu';
+      mulaiJam=()=>{clearInterval(jam)};
+    }else{
+      const gambar=()=>{
+        const n=Math.ceil(detik-.001);isi.style.width=detik/batas*100+'%';label.textContent='⏱ '+n;
+        waktu.classList.toggle('genting',n<=3);if(n!==angka){if(n<=3&&n>0)desis(1100,900,.08,.15);angka=n}
+      };
+      gambar();
+      mulaiJam=()=>{
+        clearInterval(jam);
+        if(sudahSelesai)return;
+        jam=setInterval(()=>{
+          if(document.hidden||sedangJeda)return;
+          detik-=.1;sisaDetik=detik;sisaBatas=batas;
+          if(detik<=.001){
+            if(nyawa===1){detik=sisaDetik=0;gambar();return done(false,kunci)}
+            nyawa--;tampil();pecah('Waktu habis! +5 detik');detik=sisaDetik=batas=sisaBatas=5;
+          }
+          gambar();
+        },100);
+      };
+    }
     mulaiJam();
   }
   show();
