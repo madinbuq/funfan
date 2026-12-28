@@ -462,20 +462,47 @@ const hapusJedaPelajaran=(u,p)=>{
   Object.keys(s).forEach(k=>{if(k.startsWith(pref))delete s[k]});
   save('jeda_sesi',s);
 };
+const fmtDur=dtk=>{
+  const s=Math.max(0,Math.round(Number(dtk)||0));
+  const m=Math.floor(s/60),d=s%60;
+  return m?`${m}m ${String(d).padStart(2,'0')}d`:`${d}d`;
+};
 function kirimRiwayatWA(u,p,total,sudah,riwayat){
   if(!riwayat.length)return toast('Belum ada riwayat untuk dikirim.');
+  const totalDur=riwayat.reduce((a,r)=>a+(Number(r.durasi)||0),0);
+  const totalUlang=riwayat.filter(r=>r.ke>1).length;
+  const modeMap={};
+  riwayat.forEach(r=>{const m=r.mode||'—';modeMap[m]=(modeMap[m]||0)+1});
+  const modeRingkas=Object.entries(modeMap).map(([m,n])=>`${m} (${n}x)`).join(', ');
+  const perLv=new Map();
+  riwayat.forEach(r=>{
+    const cur=perLv.get(r.tahap)||{coba:0,dur:0,best:0,lulus:false,mode:r.mode||'—'};
+    cur.coba=Math.max(cur.coba,r.ke||1);
+    cur.dur+=Number(r.durasi)||0;
+    if(r.nilai>=cur.best){cur.best=r.nilai;cur.mode=r.mode||cur.mode}
+    if(r.lulus)cur.lulus=true;
+    perLv.set(r.tahap,cur);
+  });
   const baris=[
     `*Laporan Progres Fun Fann*`,
     `Nama: ${u.nama}`,
     `Pelajaran: ${p.judul}`,
     `Progres: ${sudah}/${total} level lulus`,
     `Nilai terbaik: ${u.best[p.id]??0} | Total poin: ${u.poin}`,
+    `Total percobaan: ${riwayat.length}x (${totalUlang}x mengulang)`,
+    `Total durasi: ${totalDur?fmtDur(totalDur):'—'}`,
+    `Mode dimainkan: ${modeRingkas}`,
     ``,
-    `*Riwayat Terakhir:*`
+    `*Ringkasan per Level:*`
   ];
+  [...perLv.entries()].sort((a,b)=>a[0]-b[0]).forEach(([lv,d])=>{
+    baris.push(`- Lv ${lv}: nilai ${d.best} (${d.lulus?'Lulus':'Belum'}) • ${d.coba}x coba • ${d.dur?fmtDur(d.dur):'—'} • ${d.mode}`);
+  });
+  baris.push(``,`*Riwayat Terakhir:*`);
   riwayat.slice(0,15).forEach(r=>{
     const wkt=new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'short',timeStyle:'short'});
-    baris.push(`- Lv ${r.tahap} (ke-${r.ke}): ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'Lulus':'Game over'} • ${wkt}`);
+    const info=[r.mode||'',r.durasi?fmtDur(r.durasi):''].filter(Boolean).join(' • ');
+    baris.push(`- Lv ${r.tahap} (ke-${r.ke}): ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'Lulus':'Game over'}${info?' • '+info:''} • ${wkt}`);
   });
   if(riwayat.length>15)baris.push(`...dan ${riwayat.length-15} riwayat sebelumnya.`);
   const url=`https://wa.me/?text=${encodeURIComponent(baris.join('\n'))}`;
@@ -532,7 +559,7 @@ function layarTahap(p,lv){
   node('h2','','Riwayat',barisR);
   node('button','btn-wa','📲 Kirim riwayat',barisR).onclick=()=>kirimRiwayatWA(u,p,total,sudah,riwayat);
   if(!riwayat.length)node('p','kartu','Belum ada riwayat.');
-  riwayat.slice(0,20).forEach(r=>node('p','kartu catat',`Level ${r.tahap}, percobaan ke-${r.ke}: nilai ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'✅ Lulus':'💀 Game over'}\n${new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})}`));
+  riwayat.slice(0,20).forEach(r=>{const extra=[r.mode?`Mode ${r.mode}`:'',r.durasi?`Durasi ${fmtDur(r.durasi)}`:''].filter(Boolean).join(' • ');node('p','kartu catat',`Level ${r.tahap}, percobaan ke-${r.ke}: nilai ${r.nilai} (${r.benar}/${r.jml}) ${r.lulus?'✅ Lulus':'💀 Game over'}${extra?'\n'+extra:''}\n${new Date(r.waktu).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})}`)});
 }
 function desis(dari,ke,lama,keras){
   if(!atur.suara)return;
@@ -571,32 +598,33 @@ function start(p,lv,t){
   }
   const sesi=ambilJeda(u,p,t);
   const awalTimer=q=>{const o=WAKTU_OPSI[Number(atur.waktu??3)]||WAKTU_OPSI[3];if(!o.detik)return 0;return o.detik+(q&&q.tipe==='isian'?10:0);};
-  let soal,salah,i,skor,nyawa,hint,detikSimpan=null,batasSimpan=null;
+  let soal,salah,i,skor,nyawa,hint,detikSimpan=null,batasSimpan=null,durasiLalu=0,mulaiAktif=Date.now();
   if(sesi&&Array.isArray(sesi.soal)&&sesi.soal.length===semua.length&&sesi.i<sesi.soal.length&&sesi.nyawa>0){
     soal=sesi.soal;salah=sesi.salah||[];i=sesi.i;skor=sesi.skor;nyawa=sesi.nyawa;hint=sesi.hint;
-    detikSimpan=sesi.detik??null;batasSimpan=sesi.batas??null;
+    detikSimpan=sesi.detik??null;batasSimpan=sesi.batas??null;durasiLalu=Number(sesi.durasi)||0;
     toast(`Melanjutkan dari soal ${i+1}`);
   }else{
     soal=shuffle(semua);salah=[];i=0;skor=0;nyawa=3;hint=3;
   }
-  let sudahSelesai=false,sisaDetik=detikSimpan,sisaBatas=batasSimpan,sedangJeda=false,mulaiJam=()=>{};
+  let sudahSelesai=false,sisaDetik=detikSimpan,sisaBatas=batasSimpan,sedangJeda=false,mulaiJam=()=>{};const ambilDurasi=()=>durasiLalu+(sedangJeda?0:Math.max(0,(Date.now()-mulaiAktif)/1000));
   const keluarBersih=()=>{hapusJeda(u,p,t);balik()};
   function bukaJeda(){
     if(sedangJeda||i===soal.length||nyawa===0)return;
+    durasiLalu=ambilDurasi();
     sedangJeda=true;
     clearInterval(jam);
     if(!sudahSelesai){
-      simpanJeda(u,p,t,{soal,salah,i,skor,nyawa,hint,detik:Math.max(1,sisaDetik),batas:sisaBatas,waktu:Date.now()});
+      simpanJeda(u,p,t,{soal,salah,i,skor,nyawa,hint,detik:Math.max(1,sisaDetik),batas:sisaBatas,durasi:durasiLalu,waktu:Date.now()});
     }
     history.pushState({n:posisi()+1},'');
     const tirai=node('div','modal','',document.body),kotak=node('div','dialog','',tirai);
     kotak.setAttribute('role','dialog');
     const tutupJeda=aksi=>{sedangJeda=false;tirai.aksi=aksi;history.back()};
-    tirai.onclick=e=>{if(e.target===tirai)tutupJeda(()=>mulaiJam())};
-    tirai.aksi=()=>{sedangJeda=false;mulaiJam()};
+    tirai.onclick=e=>{if(e.target===tirai)tutupJeda(()=>{mulaiAktif=Date.now();mulaiJam()})};
+    tirai.aksi=()=>{sedangJeda=false;mulaiAktif=Date.now();mulaiJam()};
     node('h2','','⏸ Dijeda',kotak);
     node('p','',`Progres tersimpan di soal ${i+1} dari ${soal.length}.`,kotak);
-    node('button','utama','▶ Lanjutkan',kotak).onclick=()=>tutupJeda(()=>mulaiJam());
+    node('button','utama','▶ Lanjutkan',kotak).onclick=()=>tutupJeda(()=>{mulaiAktif=Date.now();mulaiJam()});
     node('button','','💾 Keluar & simpan',kotak).onclick=()=>tutupJeda(()=>{balik();toast('Level dijeda, progres tersimpan')});
   }
   function show(){
@@ -612,11 +640,11 @@ function start(p,lv,t){
         const n=((aktif.nilaiTahap??={})[p.id]??={});n[t]=Math.max(nilai,n[t]??0);
       }
       const ke=((aktif.coba??={})[p.id+'#'+t]=(aktif.coba[p.id+'#'+t]||0)+1);
-      aktif.riwayat=[{id:p.id,tahap:t,ke,nilai,benar:skor,jml:soal.length,lulus:berhasil,waktu:Date.now()},...(aktif.riwayat||[])].slice(0,200);
+      const totalDetik=Math.round(ambilDurasi());aktif.riwayat=[{id:p.id,tahap:t,ke,nilai,benar:skor,jml:soal.length,lulus:berhasil,mode:modeW.label,durasi:totalDetik,waktu:Date.now()},...(aktif.riwayat||[])].slice(0,200);
       simpan();
       el('h1',nyawa?`${'⭐'.repeat(bintang(nilai))||'💪'}\nNilai ${nilai}`:`💀\nGame Over\nNilai ${nilai}`);
       el('p',`${p.judul}, Level ${t} dari ${tahap.length}, percobaan ke-${ke}`,'kartu');
-      el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${bonusPoin} poin${modeW.kali>1?` (${modeW.label} ×${modeW.kali})`:''}`,'kartu');
+      el('p',`${aktif.avatar} ${aktif.nama}: ${skor} dari ${soal.length} benar, +${bonusPoin} poin • Mode ${modeW.label}${modeW.kali>1?` ×${modeW.kali}`:''} • Durasi ${fmtDur(totalDetik)}`,'kartu');
       if(salah.length){el('h2','Pelajari lagi');salah.forEach(x=>el('p',x,'kartu').dir='auto')}
       const next=berhasil&&t<tahap.length?t+1:t;
       btn(next>t?`Lanjut ke Level ${next}`:`Ulangi Level ${t}`,()=>start(p,lv,next),'utama');btn('Lihat peta & riwayat',balik);return;
