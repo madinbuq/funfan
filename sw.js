@@ -1,6 +1,6 @@
 // Naikkan angka versi setiap kali ada file yang diubah.
 const PREFIX = 'fun-fann-';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v3';
 const ASSETS = [
   './',
   './index.html',
